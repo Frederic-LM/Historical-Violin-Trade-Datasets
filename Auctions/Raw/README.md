@@ -78,9 +78,10 @@ yearbooks), named once in `../COVERAGE.md`. Only facts are taken from them, neve
 | `Credit-Municipal/` | 2018–2026 | 9 | 134 | 122 | the house's results documents on interencheres.com, read 14 Nov 2026 |
 | `De-Baecque/` | 2021–2025 | 6 | 71 | 71 | the house's results documents on interencheres.com (lot and hammer only), read 14 Nov 2026 |
 | `Gardiner-Houlgate/` | 2019–2026 | 32 | 13 101 | 10 056 | musicalinstrument-auctions.co.uk results pages, read 20 Oct 2026, and the printed catalogues |
-| `Ingles-Hayday/` | 2020–2026 | 12 | 2 229 | 1 669 | ingleshayday.com results pages, read 17 Oct 2026 |
+| `Ingles-Hayday/` | 2020–2026 | 13 | 2 441 | 1 877 | ingleshayday.com results pages, read 17 Oct 2026 |
 | `Millon-Apollium/` | 2022–2026 | 7 | 574 | 567 | millon.com results pages (past sales), read 15 Nov 2026 |
 | `Phillips/` | 1975–1998 | 132 | 32 833 | 24 545 | the author's printed catalogues and price lists |
+| `Rennes-Encheres/` | 2025–2026 | 2 | 59 | 50 | bretagne-encheres.com results pages, read 22 Nov 2026 |
 | `Skinner/` | 2005–2021 | 28 | 10 235 | 8 771 | skinnerinc.com results archive, read 19 Oct 2026 |
 | `Sothebys/` | 1968–2005 | 45 | 10 827 | 8 739 | the author's printed catalogues, price lists and results sheets |
 | `T2-Auctions/` | 2016–2023 | 40 | 159 | 159 | the house's own results (Tarisio's online sales; part only) |

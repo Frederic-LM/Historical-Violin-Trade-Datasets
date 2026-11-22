@@ -189,6 +189,7 @@ Ingles-Hayday,Ingles-Hayday/2024-10_Ingles-Hayday_1025.csv,1025,,2024-10,2024-10
 Ingles-Hayday,Ingles-Hayday/2025-03_Ingles-Hayday_1026.csv,1026,,2025-03,2025-03,,United Kingdom,GBP,English,168,133,35,0,0,price with fees,Primary,Primary,20 % + VAT on the premium
 Ingles-Hayday,Ingles-Hayday/2025-10_Ingles-Hayday_1027.csv,1027,,2025-10,2025-10,,United Kingdom,GBP,English,252,148,103,0,0,price with fees,Primary,Primary,20 % + VAT on the premium
 Ingles-Hayday,Ingles-Hayday/2026-03_Ingles-Hayday_1028.csv,1028,,2026-03,2026-03,,United Kingdom,GBP,English,220,169,50,0,0,price with fees,Primary,Primary,20 % + VAT on the premium
+Ingles-Hayday,Ingles-Hayday/2026-10-27_Ingles-Hayday_1029.csv,1029,,2026-10-27,2026-10-27,,United Kingdom,GBP,English,212,208,0,0,0,price with fees,Primary,Primary,20 % + VAT on the premium
 Millon-Apollium,Millon-Apollium/2022-11-30_Millon-Apollium.csv,,Instruments Du Quatuor,2022-11-30,2022-11-30,,France,EUR,French,117,117,0,0,0,hammer,Primary,Primary,
 Millon-Apollium,Millon-Apollium/2023-05-28_Millon-Apollium.csv,,Masters Instruments De Musique - Musicora,2023-05-28,2023-05-28,,France,EUR,French,42,42,0,0,0,hammer,Primary,Primary,
 Millon-Apollium,Millon-Apollium/2024-05-29_Millon-Apollium.csv,,,2024-05-29,2024-05-29,,France,EUR,French,45,45,0,0,0,hammer and price with fees,Primary,"Primary, Secondary",
@@ -328,6 +329,8 @@ Phillips,Phillips/1995-05-11_Phillips_29830_prices.csv,29830,,1995-05-11,1995-05
 Phillips,Phillips/1995-06-19_Phillips_catalogue.csv,,Musical Instruments,1995-06-19,1995-06-19,,United Kingdom,"GBP, USD",English,242,57,0,0,185,hammer and price with fees,"Primary, Secondary","Cross-checked, Secondary","15 % up to GBP 30 000, 10 % above, + VAT on the premium"
 Phillips,Phillips/1998-05-12_Phillips_30547.csv,30547,Musical Instruments,1998-05-12,1998-05-12,,United Kingdom,GBP,English,197,197,0,0,0,hammer,,Primary,15 % + VAT on the premium
 Phillips,Phillips/1998-06-30_Phillips_catalogue.csv,,Musical Instruments,1998-06-30,1998-06-30,,United Kingdom,GBP,English,56,43,0,0,13,hammer and price with fees,"Primary, Secondary","Cross-checked, Secondary",15 % + VAT on the premium
+Rennes-Encheres,Rennes-Encheres/2025-06-23_Rennes-Encheres.csv,,Instruments de musique,2025-06-23,2025-06-23,,France,EUR,French,23,19,4,0,0,hammer,Primary,Primary,
+Rennes-Encheres,Rennes-Encheres/2026-10-28_Rennes-Encheres.csv,,Instruments de musique,2026-10-28,2026-10-28,,France,EUR,French,36,31,5,0,0,hammer,Primary,Primary,
 Skinner,Skinner/2005-05-08_Skinner_2274.csv,2274,Fine Musical Instruments,2005-05-08,2005-05-08,,United States,USD,English,433,395,38,0,0,hammer and price with fees,Primary,Primary,17.5 %
 Skinner,Skinner/2005-10-16_Skinner_2287.csv,2287,Fine Musical Instruments,2005-10-16,2005-10-16,,United States,USD,English,331,301,30,0,0,hammer and price with fees,Primary,Primary,17.5 %
 Skinner,Skinner/2006-10-15_Skinner_2333.csv,2333,Fine Musical Instruments,2006-10-15,2006-10-15,,United States,USD,English,330,305,25,0,0,hammer and price with fees,Primary,Primary,17.5 %

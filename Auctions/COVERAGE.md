@@ -1,6 +1,6 @@
-# Where the auction data come from (data v1.197)
+# Where the auction data come from (data v1.198)
 
-114 479 sold lots of violin-family instruments and bows, from 96 auction houses. Each lot is in one of three groups:
+114 663 sold lots of violin-family instruments and bows, from 96 auction houses. Each lot is in one of three groups:
 
 - **primary**: the house's own results page, results document or catalogue;
 - **secondary, cross-checked**: the lot comes from another source, and a second source agrees (or the house's own price list gives the price);
@@ -8,11 +8,11 @@
 
 | Group | Lots | Share |
 |---|---:|---:|
-| primary | 73 451 | 64 % |
+| primary | 73 637 | 64 % |
 | secondary, cross-checked | 16 857 | 15 % |
-| secondary, placed | 24 171 | 21 % |
+| secondary, placed | 24 169 | 21 % |
 
-Lots counted in the price analysis: 78 964 (rules in the method).
+Lots counted in the price analysis: 79 068 (rules in the method).
 
 ## Secondary sources
 
@@ -50,12 +50,12 @@ The author's notes; Tarisio's archive; Amati's records; Maestronet; the *Illustr
 | 2022 | 2 653 | 91 % | 0 % | 9 % |
 | 2023 | 2 926 | 89 % | 3 % | 8 % |
 | 2024 | 2 594 | 93 % | 0 % | 7 % |
-| 2025 | 2 854 | 90 % | 4 % | 6 % |
-| 2026 | 1 569 | 97 % | 0 % | 3 % |
+| 2025 | 2 871 | 91 % | 4 % | 6 % |
+| 2026 | 1 736 | 97 % | 0 % | 3 % |
 
 ## By house
 
-Houses with 50 lots or more, and every house whose own documents we hold; 65 smaller houses hold 481 lots more.
+Houses with 50 lots or more, and every house whose own documents we hold; 64 smaller houses hold 439 lots more.
 
 | House | Lots | Primary | Years with the house's documents | Secondary, cross-checked | Secondary, placed |
 |---|---:|---:|---|---:|---:|
@@ -68,7 +68,7 @@ Houses with 50 lots or more, and every house whose own documents we hold; 65 sma
 | Christie's | 6 493 | 34 % | 1984–1985, 1987–1991, 2007–2012, 2014, 2024–2025 | 38 % | 28 % |
 | Brompton's | 3 412 | 0 % | - | 38 % | 62 % |
 | Bongartz's | 3 274 | 0 % | - | 8 % | 92 % |
-| Ingles & Hayday | 2 954 | 56 % | 2020–2026 | 33 % | 11 % |
+| Ingles & Hayday | 3 090 | 58 % | 2020–2026 | 31 % | 10 % |
 | Gardiner Houlgate | 1 983 | 34 % | 2020–2026 | 7 % | 59 % |
 | Millon & Associés | 1 488 | 38 % | 2022–2026 | 3 % | 59 % |
 | Amati | 1 476 | 100 % | 2018–2026 | 0 % | 0 % |
@@ -82,6 +82,7 @@ Houses with 50 lots or more, and every house whose own documents we hold; 65 sma
 | De Baecque | 139 | 51 % | 2021, 2023–2025 | 0 % | 49 % |
 | Sunrise | 120 | 0 % | - | 0 % | 100 % |
 | Freeman's | 92 | 0 % | - | 58 % | 42 % |
+| Rennes | 90 | 56 % | 2025–2026 | 0 % | 44 % |
 | Butterfield & Butterfield | 83 | 0 % | - | 37 % | 63 % |
 | Arteal | 67 | 0 % | - | 0 % | 100 % |
 | Il Ponte | 63 | 0 % | - | 0 % | 100 % |
