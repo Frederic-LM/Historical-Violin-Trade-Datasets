@@ -85,7 +85,7 @@ yearbooks), named once in `../COVERAGE.md`. Only facts are taken from them, neve
 | `Skinner/` | 2005–2021 | 28 | 10 235 | 8 771 | skinnerinc.com results archive, read 19 Oct 2026 |
 | `Sothebys/` | 1968–2005 | 45 | 10 827 | 8 739 | the author's printed catalogues, price lists and results sheets |
 | `T2-Auctions/` | 2016–2023 | 40 | 159 | 159 | the house's own results (Tarisio's online sales; part only) |
-| `Tarisio/` | 1999–2026 | 162 | 14 482 | 14 482 | the house's own results archive |
+| `Tarisio/` | 1999–2026 | 162 | 14 727 | 14 727 | the house's own results archive |
 | `Tarn/` | 2017 | 2 | 61 | 61 | the house's results documents on interencheres.com, read 14 Nov 2026 |
 | `Vichy-Encheres/` | 1994–2026 | 84 | 52 952 | 41 010 | the house's results documents (also on interencheres.com), lot lists and catalogues (also the author's typed catalogues) |
 

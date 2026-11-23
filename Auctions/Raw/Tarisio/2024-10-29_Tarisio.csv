@@ -1,33 +1,91 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
-,,2024-10-29,102,"Lupot, Nicolas",,,,sold,,249170,USD,Primary,Primary,Violin
-,,2024-10-29,105,"Ceruti, Giovanni Battista",,,,sold,,229703,USD,Primary,Primary,Violin
-,,2024-10-29,15,"Hoddinott, John",,,,sold,,7787,USD,Primary,Primary,Cello
-,,2024-10-29,16,"Deleplanque, Gérard J.",,,,sold,,15314,USD,Primary,Primary,Cello
-,,2024-10-29,17,"Carletti, Natale",,,,sold,,38284,USD,Primary,Primary,Cello
-,,2024-10-29,18,"Fendt, Bernard Simon I",,,,sold,,54506,USD,Primary,Primary,Cello
-,,2024-10-29,19,"Morassi, Gio Battista",,,,sold,,84225,USD,Primary,Primary,Cello
-,,2024-10-29,20,"Goffriller, Francesco",,,,sold,,428261,USD,Primary,Primary,Cello
-,,2024-10-29,33,"Feiler, Walter Richard",,,,sold,,2959,USD,Primary,Primary,Viola
-,,2024-10-29,35,"Gartner, Eugen",,,,sold,,4672,USD,Primary,Primary,Viola
-,,2024-10-29,36,"Esposti, Piergiuseppe",,,,sold,,4672,USD,Primary,Primary,Viola
-,,2024-10-29,37,"Girardin, Fabrice",,,,sold,,6229,USD,Primary,Primary,Viola
-,,2024-10-29,38,"Betts, John I",,,,sold,,8422,USD,Primary,Primary,Viola
+,,2024-10-29,1,"Finkel, Siegfried",A CELLO BOW BY SIEGFRIED FINKEL,,,sold,2200,2640,GBP,Primary,Primary,Cello Bow
+,,2024-10-29,10,"Hill & Sons, W. E. Firm",A CELLO BOW BY SYDNEY YEOMAN FOR W. E. HILL & SONS,,,sold,4750,5700,GBP,Primary,Primary,Cello Bow
+,,2024-10-29,100,"Ornati, Giuseppe","A VIOLIN BY GIUSEPPE ORNATI, MILAN, 1951",,,sold,70000,84000,GBP,Primary,Primary,Violin
+,,2024-10-29,102,"Lupot, Nicolas","A VIOLIN BY NICOLAS LUPOT, PARIS, c. 1810",,,sold,160000,192000,GBP,Primary,Primary,Violin
+,,2024-10-29,105,"Ceruti, Giovanni Battista","A VIOLIN BY GIOVANNI BATTISTA CERUTI, CREMONA, 1805",,,sold,150000,177000,GBP,Primary,Primary,Violin
+,,2024-10-29,11,"Ouchard, Bernard",A CELLO BOW BY BERNARD OUCHARD,,,sold,7000,8260,GBP,Primary,Primary,Cello Bow
+,,2024-10-29,12,"Voirin, François Nicolas",A CELLO BOW BY FRANÇOIS NICOLAS VOIRIN,,,sold,15000,17700,GBP,Primary,Primary,Cello Bow
+,,2024-10-29,14,"Beckman, Sven","A HALF-SIZED CELLO, PROBABLY BY SVEN BECKMAN, STOCKHOLM, c. 1760",,,sold,5000,6000,GBP,Primary,Primary,Cello
+,,2024-10-29,15,"Hoddinott, John","A CELLO BY JOHN HODDINOTT, WIMBORNE, 1963",,,sold,5000,6000,GBP,Primary,Primary,Cello
+,,2024-10-29,16,"Deleplanque, Gérard J.","A CELLO BY GÉRARD JOSEPH DELEPLANQUE, LILLE, c. 1770",,,sold,10000,11800,GBP,Primary,Primary,Cello
+,,2024-10-29,17,"Carletti, Natale","A CELLO BY NATALE CARLETTI, PIEVE DI CENTO, 1920",,,sold,25000,29500,GBP,Primary,Primary,Cello
+,,2024-10-29,18,"Fendt, Bernard Simon I","A CELLO BY BERNARD SIMON FENDT, LONDON, EARLY 19th CENTURY",,,sold,35000,42000,GBP,Primary,Primary,Cello
+,,2024-10-29,19,"Morassi, Gio Batta","A CELLO BY GIO BATTA MORASSI, CREMONA, 1971",,,sold,55000,64900,GBP,Primary,Primary,Cello
+,,2024-10-29,2,"Hill & Sons, W. E. Firm",A CELLO BOW BY ALBERT LEESON FOR W. E. HILL & SONS,,,sold,1600,1920,GBP,Primary,Primary,Cello Bow
+,,2024-10-29,20,"Goffriller, Francesco","A CELLO BY FRANCESCO GOFFRILLER, UDINE, c. 1720-30",,,sold,275000,330000,GBP,Primary,Primary,Cello
+,,2024-10-29,21,"Finkel, Johannes S.",A VIOLA BOW BY JOHANNES FINKEL,,,sold,1500,1800,GBP,Primary,Primary,Viola Bow
+,,2024-10-29,22,"Thibouville-Lamy, Jérôme Firm","A VIOLA BOW, WORKSHOP OF JEROME THIBOUVILLE LAMY",,,sold,1200,1440,GBP,Primary,Primary,Viola Bow
+,,2024-10-29,23,"Wilson, Garner",A VIOLA BOW BY GARNER WILSON,,,sold,1500,1800,GBP,Primary,Primary,Viola Bow
+,,2024-10-29,25,"Morizot, Louis frères",A VIOLA BOW BY LOUIS MORIZOT frères,,,sold,2200,2640,GBP,Primary,Primary,Viola Bow
+,,2024-10-29,26,"Morrow, Robert",A VIOLA BOW BY ROBERT MORROW,,,sold,3000,3600,GBP,Primary,Primary,Viola Bow
+,,2024-10-29,27,"Grandchamp, Eric",A VIOLA BOW BY ERIC GRANDCHAMP,,,sold,4250,5100,GBP,Primary,Primary,Viola Bow
+,,2024-10-29,28,"Clasquin, Célestin Émile",A VIOLA BOW BY CÉLESTIN ÉMILE CLASQUIN,,,sold,3500,4200,GBP,Primary,Primary,Viola Bow
+,,2024-10-29,29,"Ouchard, Bernard",A VIOLA BOW BY BERNARD OUCHARD,,,sold,4000,4800,GBP,Primary,Primary,Viola Bow
+,,2024-10-29,3,"Nürnberger, Albert",A CELLO BOW BY ALBERT NÜRNBERGER,,,sold,3500,4200,GBP,Primary,Primary,Cello Bow
+,,2024-10-29,30,"Tubbs, William",A VIOLA BOW BY WILLIAM TUBBS,,,sold,4000,4800,GBP,Primary,Primary,Viola Bow
+,,2024-10-29,31,"Tubbs, James",A VIOLA BOW BY JAMES TUBBS,,,sold,6000,7200,GBP,Primary,Primary,Viola Bow
+,,2024-10-29,33,"Feiler, Walter Richard","A VIOLA BY WALTER FEILER, BAD BRAMBACH, 1972",,,sold,1900,2280,GBP,Primary,Primary,Viola
+,,2024-10-29,34,,"A VIOLA, ENGLISH SCHOOL, MID-19TH CENTURY",,,sold,4500,5400,GBP,Primary,Primary,Viola
+,,2024-10-29,35,"Gartner, Eugen","A VIOLA BY EUGEN GÄRTNER, STUTTGART, 1906",,,sold,3000,3600,GBP,Primary,Primary,Viola
+,,2024-10-29,36,"Esposti, Piergiuseppe","A VIOLA BY PIERGIUSEPPE ESPOSTI, CREMONA, 1979",,,sold,3000,3600,GBP,Primary,Primary,Viola
+,,2024-10-29,37,Fabrice Girardin,"A VIOLA BY FABRICE GIRARDIN, LA CHAUX-DE-FONDS, 1979",,,sold,4000,4800,GBP,Primary,Primary,Viola
+,,2024-10-29,38,"Betts, John I","A VIOLA BY JOHN BETTS, LONDON, c. 1800",,,sold,5500,6490,GBP,Primary,Primary,Viola
+,,2024-10-29,39,"Farotto, Celestino","A VIOLA BY CELESTINO FAROTTO, MILAN, c. 1960",,,sold,12000,14400,GBP,Primary,Primary,Viola
+,,2024-10-29,4,"Pfretzschner, Richard Hermann",A CELLO BOW BY HERMANN RICHARD PFRETZSCHNER,,,sold,2400,2880,GBP,Primary,Primary,Cello Bow
 ,,2024-10-29,41,"Morassi, Gio Battista",,,,sold,,30627,USD,Primary,Primary,Viola
-,,2024-10-29,70,"Vincent, Alfred",,,,sold,,3522,USD,Primary,Primary,Violin
+,,2024-10-29,42,,A VIOLIN BOW,,,sold,1700,2040,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,43,Le Maire,"A VIOLIN BOW, MADE FOR AND SOLD BY LE MAIRE",,,sold,1400,1680,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,44,"Nürnberger, Albert",A VIOLIN BOW BY ALBERT NÜRNBERGER,,,sold,1000,1180,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,45,"Clutterbuck, John",A VIOLIN BOW BY JOHN CLUTTERBUCK,,,sold,3000,3600,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,46,"Nürnberger, Albert",A VIOLIN BOW BY ALBERT NÜRNBERGER,,,sold,1700,2040,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,47,"Ouchard, Émile François",A VIOLIN BOW BY EMILE FRANÇOIS OUCHARD,,,sold,4250,5100,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,5,"Grünke, Richard",A CELLO BOW BY RICHARD GRÜNKE,,,sold,3750,4500,GBP,Primary,Primary,Cello Bow
+,,2024-10-29,50,"Sadka, Paul",A VIOLIN BOW BY PAUL SADKA,,,sold,6000,7200,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,52,"Hill & Sons, W. E. Firm",A VIOLIN BOW BY W. E. HILL & SONS,,,sold,3000,3600,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,53,"Morizot, Louis frères",A VIOLIN BOW BY LOUIS MORIZOT frères,,,sold,5500,6600,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,54,,"A VIOLIN BOW, DODD FAMILY",,,sold,3000,3540,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,55,"Hill & Sons, W. E. Firm",A VIOLIN BOW BY W. E. HILL AND SONS,,,sold,3250,3900,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,56,"Tubbs, James",A VIOLIN BOW BY JAMES TUBBS,,,sold,6500,7800,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,57,"Tubbs, James",A VIOLIN BOW BY JAMES TUBBS,,,sold,6000,7200,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,58,"Millant, Jean-Jacques",A VIOLIN BOW BY JEAN-JACQUES MILLANT,,,sold,4000,4800,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,59,"Voirin, François Nicolas",A VIOLIN BOW BY FRANÇOIS NICOLAS VOIRIN,,,sold,9500,11400,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,6,"Lapierre, Marcel Charles",A CELLO BOW BY MARCEL LAPIERRE,,,sold,3250,3900,GBP,Primary,Primary,Cello Bow
+,,2024-10-29,61,"Martin, Jean-Joseph",A VIOLIN BOW BY JEAN-JOSEPH MARTIN,,,sold,7000,8260,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,62,"Sartory, Eugène Nicolas",A VIOLIN BOW BY EUGÈNE NICOLAS SARTORY,,,sold,10000,12000,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,63,"Vigneron, Joseph Arthur père",A VIOLIN BOW BY JOSEPH ARTHUR VIGNERON PÈRE,,,sold,9000,10800,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,64,"Lamy, Joseph Alfred père",A VIOLIN BOW BY JOSEPH ALFRED LAMY père,,,sold,11000,13200,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,65,"Voirin, François Nicolas",A VIOLIN BOW BY FRANÇOIS NICOLAS VOIRIN,,,sold,13000,15600,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,66,"Voirin, François Nicolas",A VIOLIN BOW BY FRANÇOIS NICOLAS VOIRIN,,,sold,12000,14160,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,67,"Martin, Jean-Joseph",A VIOLIN BOW BY JEAN-JOSEPH MARTIN,,,sold,8500,10030,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,69,"Sartory, Eugène Nicolas",A VIOLIN BOW BY EUGÈNE NICOLAS SARTORY,,,sold,22000,26400,GBP,Primary,Primary,Violin Bow
+,,2024-10-29,7,"Dodd, John I",A CELLO BOW BY JOHN DODD,,,sold,3500,4200,GBP,Primary,Primary,Cello Bow
+,,2024-10-29,70,"Vincent, Alfred","A VIOLIN BY ALFRED VINCENT, BRIGHTON, 1943",,,sold,2300,2714,GBP,Primary,Primary,Violin
 ,,2024-10-29,71,"Dow, William Henry",,,,sold,,4672,USD,Primary,Primary,Violin
 ,,2024-10-29,72,"Ficker, Johann Christian II",,,,sold,,4672,USD,Primary,Primary,Violin
-,,2024-10-29,73,"Bailly, Jenny",,,,sold,,6619,USD,Primary,Primary,Violin
-,,2024-10-29,74,"Cross, Nathaniel",,,,sold,,10901,USD,Primary,Primary,Violin
-,,2024-10-29,75,"Bauer, Jean",,,,sold,,6229,USD,Primary,Primary,Violin
-,,2024-10-29,76,"Kaul, Paul",,,,sold,,7397,USD,Primary,Primary,Violin
-,,2024-10-29,77,"Albanelli, Franco",,,,sold,,9344,USD,Primary,Primary,Violin
-,,2024-10-29,78,"Scott, Joseph",,,,sold,,10123,USD,Primary,Primary,Violin
-,,2024-10-29,81,"Curletto, Anselmo",,,,sold,,21802,USD,Primary,Primary,Violin
-,,2024-10-29,82,"Hill & Sons, W. E. Firm",,,,sold,,17130,USD,Primary,Primary,Violin
-,,2024-10-29,83,"Bernardel, Auguste Sébastien Philippe père",,,,sold,,20245,USD,Primary,Primary,Violin
-,,2024-10-29,86,"Varagnolo, Ferruccio",,,,sold,,21802,USD,Primary,Primary,Violin
+,,2024-10-29,73,"Bailly, Jenny","A VIOLIN BY JENNY BAILLY, PARIS, c. 1920",,,sold,4250,5100,GBP,Primary,Primary,Violin
+,,2024-10-29,74,"Cross, Nathaniel","A VIOLIN BY NATHANIEL CROSS, LONDON, c. 1720",,,sold,7000,8400,GBP,Primary,Primary,Violin
+,,2024-10-29,75,"Bauer, Jean","A VIOLIN BY JEAN BAUER, ANGERS, 1969",,,sold,4000,4800,GBP,Primary,Primary,Violin
+,,2024-10-29,76,"Kaul, Paul","A VIOLIN BY PAUL KAUL, PARIS, 1934",,,sold,4750,5700,GBP,Primary,Primary,Violin
+,,2024-10-29,77,"Albanelli, Franco","A VIOLIN BY FRANCO ALBANELLI, BOLOGNA, 1998",,,sold,6000,7200,GBP,Primary,Primary,Violin
+,,2024-10-29,78,"Scott, Joseph","A VIOLIN BY JOSEPH SCOTT, HALTCLIFF, c. 1780",,,sold,6500,7800,GBP,Primary,Primary,Violin
+,,2024-10-29,79,"Altavilla, Armando","A VIOLIN BY ARMANDO ALTAVILLA, NAPLES, c. 1936",,,sold,10000,12000,GBP,Primary,Primary,Violin
+,,2024-10-29,8,"Knopf, Johann Wilhelm",A CELLO BOW BY JOHANN WILHELM KNOPF,,,sold,3000,3600,GBP,Primary,Primary,Cello Bow
+,,2024-10-29,80,"Caressa, Albert","A VIOLIN BY ALBERT CARESSA, PARIS, 1926",,,sold,9000,10800,GBP,Primary,Primary,Violin
+,,2024-10-29,81,"Curletto, Anselmo","A VIOLIN BY ANSELMO CURLETTO, TURIN, 1949",,,sold,14000,16800,GBP,Primary,Primary,Violin
+,,2024-10-29,82,"Hill & Sons, W. E. Firm","A VIOLIN BY W. E. HILL & SONS, LONDON, 1913",,,sold,11000,13200,GBP,Primary,Primary,Violin
+,,2024-10-29,83,"Bernardel, Auguste Sébastien Philippe père","A VIOLIN BY AUGUSTE SÉBASTIEN PHILIPPE BERNARDEL père, PARIS, 1831",,,sold,13000,15600,GBP,Primary,Primary,Violin
+,,2024-10-29,85,,"A VIOLIN, LATE 19TH CENTURY, VENTAPANE SCHOOL",,,sold,12000,14400,GBP,Primary,Primary,Violin
+,,2024-10-29,86,"Varagnolo, Ferruccio","A VIOLIN BY FERRUCCIO VARAGNOLO, MILAN, 1911",,,sold,14000,16800,GBP,Primary,Primary,Violin
 ,,2024-10-29,87,"Chaudière, Frédéric",,,,sold,,22970,USD,Primary,Primary,Violin
-,,2024-10-29,89,"Gadda, Gaetano",,,,sold,,29589,USD,Primary,Primary,Violin
-,,2024-10-29,90,"Aldric, Jean-François",,,,sold,,38284,USD,Primary,Primary,Violin
-,,2024-10-29,92,"Testore, Carlo Antonio",,,,sold,,93439,USD,Primary,Primary,Violin
-,,2024-10-29,99,"Panormo, Vincenzo Trusiano",,,,sold,,91881,USD,Primary,Primary,Violin
+,,2024-10-29,88,"Hel, Pierre Jean Henri","A VIOLIN BY PIERRE JEAN HENRI HEL, LILLE, 1925",,,sold,18000,21240,GBP,Primary,Primary,Violin
+,,2024-10-29,89,"Gadda, Gaetano","A VIOLIN BY GAETANO GADDA, MANTUA, c. 1927",,,sold,19000,22800,GBP,Primary,Primary,Violin
+,,2024-10-29,9,"Nehr, Jean-Pascal",A CELLO BOW BY JEAN-PASCAL NEHR,,,sold,3750,4500,GBP,Primary,Primary,Cello Bow
+,,2024-10-29,90,"Aldric, Jean-François","A VIOLIN BY JEAN-FRANÇOIS ALDRIC, PARIS, c. 1810",,,sold,25000,29500,GBP,Primary,Primary,Violin
+,,2024-10-29,91,"Morassi, Gio Batta","A VIOLIN BY GIO BATTA MORASSI, CREMONA, 1974",,,sold,25000,29500,GBP,Primary,Primary,Violin
+,,2024-10-29,92,"Testore, Carlo Antonio","A VIOLIN BY CARLO ANTONIO TESTORE, MILAN, 1737",,,sold,60000,72000,GBP,Primary,Primary,Violin
+,,2024-10-29,93,"Sgarabotto, Gaetano","A VIOLIN BY GAETANO SGARABOTTO, EARLY 20TH CENTURY",,,sold,30000,35400,GBP,Primary,Primary,Violin
+,,2024-10-29,96,,"A VIOLIN OF THE PANORMO SCHOOL, ASCRIBED TO VINCENZO PANORMO, c. 1790",,,sold,20000,23600,GBP,Primary,Primary,Violin
+,,2024-10-29,97,,"A VIOLIN, LANDOLFI SCHOOL, c. 1760",,,sold,40000,47200,GBP,Primary,Primary,Violin
+,,2024-10-29,98,"Capicchioni, Marino","A VIOLIN BY MARINO CAPICCHIONI, RIMINI, 1962",,,sold,50000,60000,GBP,Primary,Primary,Violin
+,,2024-10-29,99,"Panormo, Vincenzo Trusiano","A VIOLIN BY VINCENZO PANORMO, PARIS, 1779",,,sold,60000,70800,GBP,Primary,Primary,Violin

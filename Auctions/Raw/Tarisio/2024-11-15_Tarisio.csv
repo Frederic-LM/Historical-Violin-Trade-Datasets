@@ -1,52 +1,163 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
-,,2024-11-15,129,"Sipe, John",,,,sold,,1920,USD,Primary,Primary,Violin
-,,2024-11-15,134,"Moya, Hidalgo",,,,sold,,4720,USD,Primary,Primary,Violin
-,,2024-11-15,135,"Gould, John Alfred",,,,sold,,11800,USD,Primary,Primary,Violin
-,,2024-11-15,136,"Nicolas, Didier l'aîné",,,,sold,,3540,USD,Primary,Primary,Violin
-,,2024-11-15,138,"Conti, Ivano",,,,sold,,3835,USD,Primary,Primary,Violin
-,,2024-11-15,139,"Villaume, Gustave",,,,sold,,4500,USD,Primary,Primary,Violin
-,,2024-11-15,141,"Nebel, Hans Sr.",,,,sold,,3900,USD,Primary,Primary,Violin
-,,2024-11-15,143,"Aerts, Rene",,,,sold,,11800,USD,Primary,Primary,Violin
-,,2024-11-15,146,"Kaul, Paul",,,,sold,,6000,USD,Primary,Primary,Violin
-,,2024-11-15,149,"Zani, Aldo",,,,sold,,9000,USD,Primary,Primary,Violin
-,,2024-11-15,150,"Roth, Ernst Heinrich",,,,sold,,7800,USD,Primary,Primary,Violin
-,,2024-11-15,151,"White, Asa Warren",,,,sold,,8400,USD,Primary,Primary,Violin
-,,2024-11-15,153,"Dieudonné, Amédée",,,,sold,,7670,USD,Primary,Primary,Violin
-,,2024-11-15,154,"McKean, James",,,,sold,,7080,USD,Primary,Primary,Violin
-,,2024-11-15,155,"Hoffman-Simmel, Andrea",,,,sold,,8400,USD,Primary,Primary,Violin
-,,2024-11-15,157,"Pilát, Paul (Pál) I",,,,sold,,10030,USD,Primary,Primary,Violin
-,,2024-11-15,158,"Calace, Raffaele I",,,,sold,,7200,USD,Primary,Primary,Violin
-,,2024-11-15,161,"Lanaro, Umberto",,,,sold,,7800,USD,Primary,Primary,Violin
-,,2024-11-15,163,"Girardi, Mario",,,,sold,,10800,USD,Primary,Primary,Violin
-,,2024-11-15,164,"Möller, Max Sr.",,,,sold,,8400,USD,Primary,Primary,Violin
-,,2024-11-15,165,"Stefanini, Giuseppe",,,,sold,,12980,USD,Primary,Primary,Violin
-,,2024-11-15,166,"Mermillot, Maurice",,,,sold,,8400,USD,Primary,Primary,Violin
-,,2024-11-15,168,"Sindelar, Frank",,,,sold,,9440,USD,Primary,Primary,Violin
-,,2024-11-15,169,"Matsuda, Tetsuo",,,,sold,,19200,USD,Primary,Primary,Violin
-,,2024-11-15,170,Caressa & Français Firm,,,,sold,,9600,USD,Primary,Primary,Violin
-,,2024-11-15,171,"Guastalla, Dante",,,,sold,,11800,USD,Primary,Primary,Violin
-,,2024-11-15,174,"Miremont, Claude Augustin",,,,sold,,14400,USD,Primary,Primary,Violin
-,,2024-11-15,175,"Blanchard, Paul Francois",,,,sold,,11800,USD,Primary,Primary,Violin
-,,2024-11-15,180,"Gemünder, George I",,,,sold,,20400,USD,Primary,Primary,Violin
-,,2024-11-15,183,"Gemünder, George I",,,,sold,,39000,USD,Primary,Primary,Violin
-,,2024-11-15,187,"Castello, Paolo",,,,sold,,39000,USD,Primary,Primary,Violin
-,,2024-11-15,191,"Bernardel, Auguste Sébastien Philippe père",,,,sold,,29500,USD,Primary,Primary,Violin
-,,2024-11-15,192,"Sgarabotto, Pietro",,,,sold,,45000,USD,Primary,Primary,Violin
-,,2024-11-15,194,"Alf, Gregg",,,,sold,,56050,USD,Primary,Primary,Violin
-,,2024-11-15,196,"Bisiach, Leandro I",,,,sold,,59000,USD,Primary,Primary,Violin
-,,2024-11-15,197,"Pique, François-Louis",,,,sold,,66000,USD,Primary,Primary,Violin
-,,2024-11-15,198,"Zygmuntowicz, Samuel",,,,sold,,180000,USD,Primary,Primary,Violin
-,,2024-11-15,199,"Gagliano, Giuseppe",,,,sold,,228000,USD,Primary,Primary,Violin
-,,2024-11-15,201,"Stradivari, Antonio",,,,sold,,3480000,USD,Primary,Primary,Violin
+,,2024-11-15,1,"Dotschkail, Reinhold","Stamped, “R. Dotschkail”. Round stick. Silver mounted. 81.5 grams",,,sold,900,1080,USD,Primary,Primary,Cello Bow
+,,2024-11-15,10,"Sadka, Paul","Stamped, ""Paul Sadka à Paris."" Round stick. Silver mounted. 78.5 grams (tinsel lapping)",,,sold,3000,3600,USD,Primary,Primary,Cello Bow
+,,2024-11-15,100,"Nürnberger, Johann Christoph",Unstamped. Round stick. Silver mounted. The button not original. 58.0 grams. Note:The button not original.,,,sold,4250,5015,USD,Primary,Primary,Violin Bow
+,,2024-11-15,101,"Salchow, Isaac","Stamped, ""I. Salchow."" Round stick. Silver mounted. 61.5 grams",,,sold,7000,8400,USD,Primary,Primary,Violin Bow
+,,2024-11-15,102,"Nürnberger, Albert","Stamped, ""Albert Nürnberger."" Octagonal stick. Gold mounted. 62.0 grams",,,sold,4000,4800,USD,Primary,Primary,Violin Bow
+,,2024-11-15,103,,"Stamped twice, ""Peccatte."" Round stick. Silver mounted. 60.0 grams",,,sold,8000,9600,USD,Primary,Primary,Violin Bow
+,,2024-11-15,104,"Gillet, Louis Henri","Stamped, ""L. Gillet."" Octagonal stick. Silver mounted. 61.0 grams",,,sold,5000,6000,USD,Primary,Primary,Violin Bow
+,,2024-11-15,105,"Hill & Sons, W. E. Firm","Stamped, ""W. E. Hill & Sons."" Round stick. Gold mounted. 60.0 grams",,,sold,7500,9000,USD,Primary,Primary,Violin Bow
+,,2024-11-15,106,"Ouchard, Émile-Auguste","Stamped, ""Emile Ouchard."" Round stick. Silver mounted. 60.0 grams",,,sold,10000,12000,USD,Primary,Primary,Violin Bow
+,,2024-11-15,107,,Unstamped. Round stick in amourette. Nickel mounted. 62.5 grams,,,sold,6000,7080,USD,Primary,Primary,Violin Bow
+,,2024-11-15,108,"Tubbs, James","Stamped, ""Jas Tubbs."" Round stick. Silver mounted. 59.5 grams",,,sold,7500,9000,USD,Primary,Primary,Violin Bow
+,,2024-11-15,11,"Fuchs, Pierre-Yves","Stamped, ""Pierre Yves Fuchs"" and to the lower facet, ""1410."" Octagonal stick. Silver mounted. 79.0 grams",,,sold,6500,7800,USD,Primary,Primary,Cello Bow
+,,2024-11-15,110,"Vigneron, Joseph Arthur père","Stamped, ""A. Vigneron à Paris."" Octagonal stick. Silver mounted. 57.5 grams",,,sold,8500,10200,USD,Primary,Primary,Violin Bow
+,,2024-11-15,111,"Lamy, Georges-Léon dit 2d fils","Stamped, ""A. Lamy à Paris."" Round stick. Silver mounted. 60.5 grams",,,sold,7000,8260,USD,Primary,Primary,Violin Bow
+,,2024-11-15,112,"Lamy, Georges-Léon dit 2d fils","Stamped, ""A. Lamy à Paris."" Octagonal stick. Silver mounted. 67.5 grams",,,sold,7000,8400,USD,Primary,Primary,Viola Bow
+,,2024-11-15,113,"Maire, Nicolas I",Unstamped. Round stick. The silver mounted frog and button not original. 60.5 grams,,,sold,11000,13200,USD,Primary,Primary,Violin Bow
+,,2024-11-15,114,"Simon, Nicolas FR",Unstamped. Round stick. Silver mounted. 60.0 grams,,,sold,12000,14400,USD,Primary,Primary,Violin Bow
+,,2024-11-15,115,"Fétique, Jules","Stamped, ""Albert Caressa Paris."" Round stick. Silver mounted frog. The nickel button not original. 61.0 grams",,,sold,10000,11800,USD,Primary,Primary,Violin Bow
+,,2024-11-15,116,"Sartory, Eugène Nicolas","Stamped, “E. Sartory a Paris”. Round stick. The silver-mounted frog and button not original. 63.5 grams",,,sold,10000,12000,USD,Primary,Primary,Violin Bow
+,,2024-11-15,119,"Tubbs, James","ex-Isaac Stern, ex-Eugène Ysaÿe. Stamped, ""Jas Tubbs."" Stamped to the slide, ""La Symphonie des Amateurs Tournaisiens à Mr. Eugène Ysaÿe."" Round stick. Gold Mounted. 61.0 grams",,,sold,32500,39000,USD,Primary,Primary,Violin Bow
+,,2024-11-15,122,"Maline, Nicolas I","Stamped, ""Maline."" Round stick. Silver mounted. 62.5 grams",,,sold,19000,22420,USD,Primary,Primary,Violin Bow
+,,2024-11-15,124,"Lupot, François II","Stamped, ""Lupot."" Octagonal stick. Silver mounted. 55.5 grams",,,sold,30000,36000,USD,Primary,Primary,Violin Bow
+,,2024-11-15,126,"Sartory, Eugène Nicolas","Stamped, ""E. Sartory à Paris."" Round stick. Silver mounted. 60.5 grams",,,sold,27500,33000,USD,Primary,Primary,Violin Bow
+,,2024-11-15,127,"Pajeot, Étienne",Unstamped. Round stick. Silver mounted. 57.5 grams,,,sold,40000,47200,USD,Primary,Primary,Violin Bow
+,,2024-11-15,128,,"Labeled, ""Fait sous la direction de, Marc Laberte. Maítre luthier, Mirecourt France, (Vosges) No. 955"" and ""Grand prix, Paris 1931, Exposition coloniale"" and ""Jean Baptiste Vuillaume à Paris, 3 rue demours - ternes."" LOB: 36.0 cm",,,sold,2100,2520,USD,Primary,Primary,Violin
+,,2024-11-15,129,"Sipe, John","Labeled, ""John Sipe Fecit Charlotte In Onore Della Celebrazione Bi-Centenaria Delle 13 Colonie No. 4 Georgia 17761976."" Signed to the label. Branded twice to the lower rib, ""J. Sipe."" Made in celebration of the American bicentennial. LOB: 36.3 cm",,,sold,1600,1920,USD,Primary,Primary,Violin
+,,2024-11-15,13,,"Stamped ""A. Lamy à Paris"". Round stick. Silver mounted. 78.5 grams",,,sold,3000,3540,USD,Primary,Primary,Cello Bow
+,,2024-11-15,130,"Collin-Mézin, Charles Jean-Baptiste III","Labeled, ""'Lex Victorieux' type grand Soliste par Ch. J. -B Collin - Mézin 1949 Maitre Luthier No. 109 Grand Prix Exposition Universelle 1900 Paris."" Signed to the label. Stamped to the label, ""Made in France."" LOB: 35.6 cm",,,sold,2000,2400,USD,Primary,Primary,Violin
+,,2024-11-15,132,"Collin-Mézin, Charles Jean-Baptiste III","Labeled, ""Ch. J. B. Collin-Mézin, Luthier,  grand prix exposition universelle 1900, Paris 1926 No. 24."" Stamped to the label, ""Made in France."" LOB: 36.0 cm",,,sold,2100,2520,USD,Primary,Primary,Violin
+,,2024-11-15,133,"Collin-Mézin, Charles Jean-Baptiste III","Labeled, ""Ch. J. B. Collin Mézin 1929 Luthier N. 24 Grand Prix - Exposition Universelle 1900 Paris 1929 No. 24."" Stamped to the label, ""Made in France."" Inscribed to the inside back, ""361."" LOB: 35.5 cm",,,sold,3000,3600,USD,Primary,Primary,Violin
+,,2024-11-15,134,"Moya, Hidalgo","Labeled, ""Ad modam Joseph Guarnerius G. H. S., Hidalgo Moya ad gloriam dei fecit anno, domini 1916."" Signed to the label. LOB: 35.2 cm",,,sold,4000,4720,USD,Primary,Primary,Violin
+,,2024-11-15,135,"Gould, John Alfred","Labeled, ""Made by John A. Gould, 1891 Artistic Violin Maker & Repairer 43 West Street Room 57 Boston."" LOB: 35.8 cm",,,sold,10000,11800,USD,Primary,Primary,Violin
+,,2024-11-15,136,"Nicolas, Didier l'aîné","Branded to the inside back, ""A la Ville de Cremonne D. Nicolas Ainé 1777."" Labeled, ""Belfort Reparé à Lorient, 1854."" LOB: 36.3 cm",,,sold,3000,3540,USD,Primary,Primary,Violin
+,,2024-11-15,137,,"Labeled, ""Instruments de Solistes Charles Bailly Maitre Luthier Expert Année 1941 No. 292 No. 1793"" and, ""Lutherie Artistique entiérement faite à la main avec de vieux bois."" Signed to the label. Branded to the lower rib, ""Charles Bailly."" LOB: 35.9 cm",,,sold,3000,3540,USD,Primary,Primary,Violin
+,,2024-11-15,138,"Conti, Ivano","Labeled, ""Ivano Conti Cremonesi, Faciebat Anno 1987."" LOB: 36.1 cm",,,sold,3250,3835,USD,Primary,Primary,Violin
+,,2024-11-15,139,"Villaume, Gustave","Labeled, ""Gustave Villaume Anée 1947 Nancy No. SA Trois premieres prix aux Cours professionnels Mirecourt 1911-12-13 Médaille d'Argent."" Branded below the button, ""Gustave Villaume a Nancy."" LOB: 35.9 cm",,,sold,3750,4500,USD,Primary,Primary,Violin
+,,2024-11-15,14,"Thomassin, Louis Joseph","Stamped, ""Thomassin à Paris."" Round stick. Silver mounted. The frog chevalled. 78.0 grams",,,sold,5500,6600,USD,Primary,Primary,Cello Bow
+,,2024-11-15,140,,"Labeled, ""Luthier d'Art Christian Olivier & Paul Bisch Ex-Ouvrier des Maisons Caressa et Francais Luthiers du Conservatoire de Paris Rue Turbigo, Metro Temple, Paris, Année 1926 Paris Nov."" Signed to the label. Branded below the button and to the lower rib, ""Christian Olivier Paris."" LOB: 35.9 cm",,,sold,3250,3835,USD,Primary,Primary,Violin
+,,2024-11-15,141,"Nebel, Hans Sr.","Labeled, ""Hans Nebel Mittenwalder Beigenbau Nr. Anno 1958."" LOB: 35.7 cm",,,sold,3250,3900,USD,Primary,Primary,Violin
+,,2024-11-15,143,"Aerts, Rene","Unlabeled. Branded to the lower rib, ""René Aerts, Bruxelles."" Signed to the outside back by Eugène Ysaÿe, Mischa Elman, Jacques Thibaud and Fritz Kreisler. LOB: 35.8 cm",,,sold,10000,11800,USD,Primary,Primary,Violin
+,,2024-11-15,146,"Kaul, Paul","Labeled, ""Paul Kaul, Paris An 1929.""Signed to the label. Branded twice to the inside back, ""Paul Kaul."" LOB: 36.2 cm",,,sold,5000,6000,USD,Primary,Primary,Violin
+,,2024-11-15,147,,"Labeled, ""Oskar C. Meinel Markneukirchen 1938 Germany Reproduction of Antonius Stradivarius Cremona 1719."" LOB: 35.7 cm",,,sold,4000,4800,USD,Primary,Primary,Violin
+,,2024-11-15,149,"Zani, Aldo","Labeled, ""Aldo Zani Fece Cesena 1974."" Inscribed to the inside top, ""Zani Aldo 1974."" Inscribed to the upper block, ""Zani Aldo 1974."" Labeled to the inner rib, ""Zani Cesena 1974"" and, ""Cesena 1974."" LOB: 35.8 cm",,,sold,7500,9000,USD,Primary,Primary,Violin
+,,2024-11-15,15,"Voirin, François Nicolas","Stamped, ""F. N. Voirin à Paris."" Octagonal stick. Silver mounted. 69.0 grams",,,sold,7000,8400,USD,Primary,Primary,Viola Bow
+,,2024-11-15,150,"Roth, Ernst Heinrich","Labeled, ""Ernst Heinrich Roth Markneukirchen 1928 Reproduction of Antonius Stradivarius Cremona 1725."" Branded to the inside back, ""Ernst Heinrich Roth Markneukirchen C 18."" LOB: 35.7 cm",,,sold,6500,7800,USD,Primary,Primary,Violin
+,,2024-11-15,151,"White, Asa Warren","Labeled, ""Made by A. W. White (Boston) 1872 No. 49 Octr."" LOB: 36.0 cm",,,sold,7000,8400,USD,Primary,Primary,Violin
+,,2024-11-15,152,,"Labeled, ""Made in the Workshop of William E. Hill & Sons London 1935."" LOB: 35.7 cm",,,sold,4000,4800,USD,Primary,Primary,Violin
+,,2024-11-15,153,"Dieudonné, Amédée","Labeled, ""Fait à Mirecourt par le Maître Luthier Amédée Dieudonné No. 1183 en 1949."" Inscribed to the label, ""...Au...Feraoluony..."" Inscribed to the inside top and inside back, ""A Dieudonné Anno 1949."" LOB: 35.9 cm",,,sold,6500,7670,USD,Primary,Primary,Violin
+,,2024-11-15,154,"McKean, James","ex-Gabriel Banat. Labeled, ""James N. McKean New York 1981."" Inscribed to the inside back and inside top, ""JNM 1981."" LOB: 35.8 cm",,,sold,6000,7080,USD,Primary,Primary,Violin
+,,2024-11-15,155,"Hoffman-Simmel, Andrea","ex-Gabriel Banat. Labeled, ""Andrea Hoffman New York 1992 22."" Inscribed to the inside top, ""Andrea Hoffman New York 1992."" LOB: 35.5 cm",,,sold,7000,8400,USD,Primary,Primary,Violin
+,,2024-11-15,157,"Pilát, Paul (Pál) I","Labeled, ""Pilat Pál CS es Kir. Szab. Hangszer Keszito Budapest Vl. Andrassy Ut 42sz Op. 210 1917."" Branded to the inside back and upper block, ""Pilat P. Budapest."" LOB: 35.8 cm",,,sold,8500,10030,USD,Primary,Primary,Violin
+,,2024-11-15,158,"Calace, Raffaele I","Labeled, ""Raffaele Calace Anno 1930 No. 1122 Napoli."" Branded to the button, ""Calace Napoli."" LOB: 35.8 cm",,,sold,6000,7200,USD,Primary,Primary,Violin
+,,2024-11-15,159,,"Labeled, ""Aegidius Kloz in Mittenwald an der Iser. 1776."" LOB: 36.1 cm",,,sold,5000,5900,USD,Primary,Primary,Violin
+,,2024-11-15,16,"Vigneron, André 'Vigneron fils'","Stamped, ""A. Vigneron à Paris."" Round stick. Silver mounted. 84.5 grams",,,sold,7000,8400,USD,Primary,Primary,Cello Bow
+,,2024-11-15,160,,"Labeled, ""Mario Gadda di Mantova figlio ed allievo di Gaetano fece in Mantova anno 1969 Modello Personale."" Branded to the inside back, upper block, and lower rib, ""Gadda Mario."" LOB: 35.5 cm",,,sold,6000,7080,USD,Primary,Primary,Violin
+,,2024-11-15,161,"Lanaro, Umberto","Labeled, ""Umberto Lanaro fece in Padova anno 1968."" Signed to the label. Branded to the inside back. Inscribed to the inside back, ""Umberto Lanaro."" Inscribed to the inside top, ""Umberto Lanaro fece in... 18-7-1968..."" LOB: 35.8 cm",,,sold,6500,7800,USD,Primary,Primary,Violin
+,,2024-11-15,163,"Girardi, Mario","Labeled, ""Mario Girardi fece Anno 1953 Trieste."" Signed to the label. LOB: 35.8 cm",,,sold,9000,10800,USD,Primary,Primary,Violin
+,,2024-11-15,164,"Moller, Max Sr.","Labeled, ""Max Möller Amsterdam vervaardigde deze viool in 1947 naar de Amati van den Heer W. Ter Meulen."" LOB: 35.6 cm",,,sold,7000,8400,USD,Primary,Primary,Violin
+,,2024-11-15,165,"Stefanini, Giuseppe","Labeled, ""M.o Liutaio Giuseppe Stefanini fece anno 1988 - Firenze Florence."" Signed to the label. Cornerless model. Marquetry inlay to back. LOB: 35.8 cm",,,sold,11000,12980,USD,Primary,Primary,Violin
+,,2024-11-15,166,"Mermillot, Maurice","Labeled, ""Maurice Mermillot, a Paris No. 18 Rue Moret, No. 1890 Exposition Universelle de Paris 1889 Medaille d'Argent."" LOB: 35.8 cm",,,sold,7000,8400,USD,Primary,Primary,Violin
+,,2024-11-15,168,"Sindelar, Frank","Labeled, ""Frank Sindelar Violin Maker Chicago, Ill."" Branded to the lower rib, ""73."" LOB: 36.3 cm",,,sold,8000,9440,USD,Primary,Primary,Violin
+,,2024-11-15,169,"Matsuda, Tetsuo","Labeled, ""Tetsuo Matsuda fecit Barrington Anno 2006."" LOB: 35.3 cm",,,sold,16000,19200,USD,Primary,Primary,Violin
+,,2024-11-15,170,Caressa & Français Firm,"Labeled, ""Caressa & Français Luthiers du Conservatoire de Musique No. 614 Paris 1920."" Branded twice to the inside back and twice to the inside top, ""Carresa et Français Paris."" LOB: 35.8 cm",,,sold,8000,9600,USD,Primary,Primary,Violin
+,,2024-11-15,171,"Guastalla, Dante","Labeled, ""Guastalla Dante Liutaio Allievo di Stefano Scarampella Faubricatore e Riparatore Instrumnti ad arco in Reggiolo-Em. 1939."" Signed to the label. Branded and signed to the inside back, upper block and inside top, ""Guastalla Dante e Alfredo Liutaio in Reggiolo-Emilia Italia."" LOB: 35.7 cm",,,sold,10000,11800,USD,Primary,Primary,Violin
+,,2024-11-15,173,,"Labeled, ""Premiata Liuteria Italiana Scuola Cremonese di Riccardo Antoniazzi Copia di Guarnerius Fatto nel Laboratorio di Antonio Monzino e figlio in Milano nell'anno 1910."" Signed to the label. LOB: 35.5 cm",,,sold,16000,19200,USD,Primary,Primary,Violin
+,,2024-11-15,174,"Miremont, Claude Augustin","Labeled, ""C. A. Mirmont, New York, Broadway, 542 Année 1859."" Signed to the label. Inscribed to the inside top, ""Repaired by Arthur P. Pratt July 28 1907 Yonkers N. Y."" LOB: 35.7 cm",,,sold,12000,14400,USD,Primary,Primary,Violin
+,,2024-11-15,175,"Blanchard, Paul Francois","Labeled, ""Fait par Paul Blanchard à Lyon en 1886 No. 133 P. B."" Branded to the upper block, ""P. Blanchard a Lyon."" Inscribed to the inside top, ""Fait à Lyon par P Blanchard."" Inscribed to the inside back, ""P. Blanchard à Lyon."" LOB: 35.6 cm",,,sold,10000,11800,USD,Primary,Primary,Violin
+,,2024-11-15,176,"Blanchi, Alberto Luigi","Labeled, ""Albertus Aloysius Blanchi Augustini filius fecit Nicæa Civitas Anno 1912."" Branded to the inside back, twice to the inside top, and to the lower rib, ""Blanchi a Nice."" LOB: 35.8 cm",,,sold,10000,11800,USD,Primary,Primary,Violin
+,,2024-11-15,180,"Gemünder, George I","Labeled, ""George Gemünder fecit, Astoria, L. I., Anno 1875."" Branded to the inside back, ""G. Gemunder."" LOB: 35.8 cm",,,sold,17000,20400,USD,Primary,Primary,Violin
+,,2024-11-15,182,"Hel, Pierre Jean Henri","Labeled, ""Pierre Hel luthier du, Conservatoire à, Lille en l'an 1922."" Inscribed to the inside back and top, ""Fait par Pierre Hel Luthier à Lille année 1922 no. 213."" Branded to the lower rib, ""P. Hel a Lille."" Branded below the button, ""PH."" LOB: 35.8 cm",,,sold,15000,17700,USD,Primary,Primary,Violin
+,,2024-11-15,183,"Gemünder, George I","Labeled, ""George Gemünder fecit, Astoria, L. I., Anno 1878."" Inscribed to the inside top, ""G. Gemunder Astoria, N. Y. 1882."" LOB: 35.5 cm",,,sold,32500,39000,USD,Primary,Primary,Violin
+,,2024-11-15,184,"Hel, Pierre Joseph","Labeled, ""Joseph Hel Luthier à Lille 1893."" Stamped to the inside back and top, ""Exposition Universelle Paris 1865 Médaille d'Or."" Inscribed to the inside back and top, ""Fait par J. Hel a Lille 1893 No. 349 J. Hel."" LOB: 35.9 cm",,,sold,16000,18880,USD,Primary,Primary,Violin
+,,2024-11-15,185,"Sgarbi, Antonio","Labeled, ""Antonio Sgarbi da Finale-Emilia, fece in Roma Anno 1899."" The head later. LOB: 35.6 cm",,,sold,14000,16800,USD,Primary,Primary,Violin
+,,2024-11-15,186,,"Labeled, ""Lofredus Cappa fecit Alutus anno 1692."" The head later. LOB: 35.6 cm",,,sold,27500,32450,USD,Primary,Primary,Violin
+,,2024-11-15,187,"Castello, Paolo","Labeled, ""Joseph Dal'aglio fecit in Mantua Anno 1823"" and, ""Restore by Horacio Pineiro 2005."" LOB: 35.7 cm",,,sold,32500,39000,USD,Primary,Primary,Violin
+,,2024-11-15,19,"Henry, Joseph","Stamped, ""Peccatte."" Round stick. Silver mounted. The frog chevalled. 78.0 grams",,,sold,55000,66000,USD,Primary,Primary,Cello Bow
+,,2024-11-15,190,,"Labeled, ""Joseph Antonius Rocca fecit Taurini anno Domini 18."" LOB: 35.6 cm",,,sold,25000,29500,USD,Primary,Primary,Violin
+,,2024-11-15,191,"Bernardel, Auguste Sébastien Philippe père","Labeled, ""Bernardel, Luthier Eleve de Lupot Rue Croix des Petits Champs No. 23 a Paris 1837 Medaille obtenu à l'Exposition de 1834."" Inscribed to the inside back, ""Bernardel Luthier Rue Croix des Petits Champs no. 23 a Paris 1837."" LOB: 36.0 cm",,,sold,25000,29500,USD,Primary,Primary,Violin
+,,2024-11-15,192,"Sgarabotto, Pietro","Labeled, ""Petrus Sgarabotto Mediolani fecit Parmae anno Domini 1976 Schubert. Ave Maria. S. Accardo."" Inscribed to the upper block, ""S. P. 1976."" Inscribed to the inner rib, ""Pietro Sgarabotto 1976.""Illustrated in and sold with two books, ""Gaetano e Pietro Sgarabotto Liutai - Violin Makers 1878-1990"" (pg. 136) and, ""Pietro Sgarabotto Parma 1976."" LOB: 35.6 cm",,,sold,37500,45000,USD,Primary,Primary,Violin
+,,2024-11-15,193,,"Labeled, ""Carlo Ferdinando Landolfi nella Contrada di Santa Margarita al Segno della Sirena Milano 17."" LOB: 35.5 cm",,,sold,37500,45000,USD,Primary,Primary,Violin
+,,2024-11-15,194,"Alf, Gregg","Labeled, ""Gregg T. Alf fecit Ann Arbor anno 1996 GA9816."" Signed to the label. Inscribed to the inside back, ""Gregg T. Alf Ann Arbor 2-21-96 GA9816."" LOB: 35.6 cm",,,sold,47500,56050,USD,Primary,Primary,Violin
+,,2024-11-15,195,,"Labeled, ""Franciscus Gobetti Fecit Venetiis 1714."" LOB: 35.0 cm",,,sold,38136,45000,USD,Primary,Primary,Violin
+,,2024-11-15,196,"Bisiach, Leandro I","Labeled, ""Jo. Bapt. Guadagnini Cremonesis alumnus Antonii Stradivari fecit Taurini 1783 Leandro Bisach fece Milano anno 1898."" LOB: 35.4 cm",,,sold,50000,59000,USD,Primary,Primary,Violin
+,,2024-11-15,197,"Pique, François-Louis","Labeled, ""Nicola Lupot à Paris 1824."" LOB: 36.0 cm",,,sold,55000,66000,USD,Primary,Primary,Violin
+,,2024-11-15,198,"Zygmuntowicz, Samuel","Labeled, ""Samuel Zygmuntovich [sic] in New York 1984 Exact Copy of:"" and, ""Antonius Stradiuarius Cremonensis Faciebat Anno 1715."" Branded to the inside back, ""S. Zygmuntowicz N. Y."" Inscribed to the inner rib, ""S. Zygmuntowicz N. Y. 1984 #20."" LOB: 35.4 cm",,,sold,150000,180000,USD,Primary,Primary,Violin
+,,2024-11-15,199,"Gagliano, Giuseppe","Labeled, ""Joseph Gagliano Filius Nicolai et Nepos Januarius Fecit Neapoli 1775."" LOB: 35.6 cm",,,sold,190000,228000,USD,Primary,Primary,Violin
+,,2024-11-15,2,"Dotschkail, Reinhold","Stamped, “R. Dotschkail”. Octagonal stick. Silver mounted. 80.0 grams",,,sold,1000,1200,USD,Primary,Primary,Cello Bow
+,,2024-11-15,20,Kurt Jones,"Labeled, ""Joseph Guarnerius Filius Andreæ Fecit Cremonæ, sub Titulo S. Theresię 1710 Kurt Robert Jones 2000."" Inscribed to the inside top, ""Kurt R. Jones 2000."" LOB: 74.4 cm",,,sold,8000,9600,USD,Primary,Primary,Cello
+,,2024-11-15,201,"Stradivari, Antonio","Labeled, ""Antonius Stradiuarius Cremonensis, faciebat anno 1711."" The back, ribs and head made by Stradivari in c. 1666. The top purposely remade by the maker in c. 1716.The opening bid is $2,000,000. LOB: 35.4 cm",,,sold,2900000,3480000,USD,Primary,Primary,Violin
 ,,2024-11-15,21,"Reuter, Gunther",,,,sold,,9600,USD,Primary,Primary,Cello
-,,2024-11-15,22,"Merciolle, Jules",,,,sold,,10030,USD,Primary,Primary,Cello
-,,2024-11-15,24,"Zani, Aldo",,,,sold,,20400,USD,Primary,Primary,Cello
-,,2024-11-15,25,"L'Humbert, Emile",,,,sold,,15340,USD,Primary,Primary,Cello
-,,2024-11-15,29,"Fendt, Bernard Simon I",,,,sold,,76700,USD,Primary,Primary,Cello
-,,2024-11-15,40,"Nebel, Martin",,,,sold,,2950,USD,Primary,Primary,Viola
-,,2024-11-15,42,"Socquet, Louis",,,,sold,,10200,USD,Primary,Primary,Viola
-,,2024-11-15,43,"Reményi, Michael (Mihály)",,,,sold,,5015,USD,Primary,Primary,Viola
-,,2024-11-15,44,"Matsuda, Tetsuo",,,,sold,,15600,USD,Primary,Primary,Viola
-,,2024-11-15,48,"Sderci, Igino",,,,sold,,29500,USD,Primary,Primary,Viola
-,,2024-11-15,50,"Morassi, Gio Battista",,,,sold,,35400,USD,Primary,Primary,Viola
-,,2024-11-15,51,"Storioni, Lorenzo",,,,sold,,132000,USD,Primary,Primary,Viola
+,,2024-11-15,22,"Merciolle, Jules","Labeled, ""Jules Merciolle Luthier à Paris 3 Rue des Petits Ecuries Année 1912."" Branded below the button, ""J. Merciolle a Paris."" LOB: 76.0 cm",,,sold,8500,10030,USD,Primary,Primary,Cello
+,,2024-11-15,23,,"Labeled, ""Buthod, Luthier Elève du Sr. Vuillaume, à Paris"" and, ""Virtuose U. T. L."" LOB: 76.4 cm",,,sold,14000,16800,USD,Primary,Primary,Cello
+,,2024-11-15,24,"Zani, Aldo","Labeled, ""Aldo Zani Fece Cesena 1976."" Signed to the label. Inscribed to the inner ribs, inside top, and upper block, ""Aldo Zani Cesena 1976."" Inscribed to the lower block and inside back, ""Zani 1976."" LOB: 74.9 cm",,,sold,17000,20400,USD,Primary,Primary,Cello
+,,2024-11-15,25,"L'Humbert, Emile","Labeled, ""Emile l'Humbert Luthier Rue de Passy 34 Paris Année 1922 No. 38."" Signed to the label. LOB: 75.6 cm",,,sold,13000,15340,USD,Primary,Primary,Cello
+,,2024-11-15,28,,"Labeled, ""David Tecchler Fecit Rome Anno Dni 1724."" Dimensions altered. LOB: 74.0 cm",,,sold,80000,96000,USD,Primary,Primary,Cello
+,,2024-11-15,29,"Fendt, Bernard Simon I","Labeled, ""T. Dodd, Violin, Violoncello & Bowmaker New Street Covent Garden 6219."" LOB: 73.4 cm",,,sold,65000,76700,USD,Primary,Primary,Violin
+,,2024-11-15,3,"Pfretzschner, Hermann Richard","Stamped, ""H. R. Pfretzschner."" Octagonal stick. Silver mounted. 77.5 grams",,,sold,1500,1800,USD,Primary,Primary,Cello Bow
+,,2024-11-15,30,"Dotschkail, Reinhold","Stamped, “R. Dotschkail”. Round stick. Silver mounted. 69.0 grams",,,sold,1300,1560,USD,Primary,Primary,Viola Bow
+,,2024-11-15,31,"Dotschkail, Reinhold","Stamped, “R. Dotschkail”. Round stick. Silver mounted. 72.0 grams",,,sold,1100,1320,USD,Primary,Primary,Viola Bow
+,,2024-11-15,32,"Dotschkail, Reinhold","Stamped, “R. Dotschkail”. Round stick. Silver mounted. 69.0 grams",,,sold,1300,1560,USD,Primary,Primary,Viola Bow
+,,2024-11-15,33,"Schuster, Albert","Stamped, ""Albert Schuster."" Round stick. Silver mounted. 69.0 grams",,,sold,1000,1180,USD,Primary,Primary,Viola Bow
+,,2024-11-15,34,"Steenburger, Randy","Stamped, ""R. L. Steenburgen."" Octagonal stick. Silver mounted. 70.0 grams. Note:Stamped, ""R. L. Steenburgen.""A VIOLA BOW BY RANDY STEENBURGEN",,,sold,1500,1770,USD,Primary,Primary,Viola Bow
+,,2024-11-15,35,"Lotte, Roger François","Faintly stamped, ""...Lotte France."" Round stick. Silver mounted. 69.0 grams",,,sold,2100,2520,USD,Primary,Primary,Viola Bow
+,,2024-11-15,36,"Hill & Sons, W. E. Firm","Stamped, ""Hill."" Round stick. Silver mounted. The aluminum button original. 73.5 grams",,,sold,1500,1800,USD,Primary,Primary,Viola Bow
+,,2024-11-15,37,"Morizot, Louis frères","Stamped, ""Dupuy à Paris."" Octagonal stick. Silver mounted. 69.0 grams",,,sold,7500,9000,USD,Primary,Primary,Viola Bow
+,,2024-11-15,38,"Copley, Arthur Henry","Faintly stamped, ""W. E. Hill & Sons."" Round stick. Silver mounted. 72.5 grams",,,sold,4000,4800,USD,Primary,Primary,Viola Bow
+,,2024-11-15,39,"Tubbs, James",Stamped illegibly. Round stick. Silver mounted. 68.5 grams,,,sold,7500,8850,USD,Primary,Primary,Viola Bow
+,,2024-11-15,4,"Stagg, John W.","Stamped, ""John W. Stagg."" Octagonal stick. Silver mounted. 79.5 grams",,,sold,1900,2242,USD,Primary,Primary,Cello Bow
+,,2024-11-15,40,"Nebel, Martin","Labeled, ""Martin Nebel Philadelphia 1969."" LOB: 42.4 cm",,,sold,2500,2950,USD,Primary,Primary,Viola
+,,2024-11-15,41,,"Labeled, ""Silvano Rebessi Allievo di Capellini Cremona 1979."" LOB: 42.9 cm",,,sold,4250,5100,USD,Primary,Primary,Viola
+,,2024-11-15,42,"Socquet, Louis","Unlabeled. Branded below the button, ""Socquet A Paris."" LOB: 40.2 cm",,,sold,8500,10200,USD,Primary,Primary,Viola
+,,2024-11-15,43,"Reményi, Michael (Mihály)","Labeled, ""Reményi Mihály, Mühegegü Készitö, Budapest, 1910 Op. 277."" Branded to the inside back and lower rib, ""Reményi M. Budapest."" Branded below the button, ""RM."" LOB: 40.2 cm",,,sold,4250,5015,USD,Primary,Primary,Viola
+,,2024-11-15,44,"Matsuda, Tetsuo","Labeled, ""Tetsuo Matsuda Fecit Chicago 1995."" Inscribed to the inside back, ""Tetsuo da Hadachi Skokie 1995."" Inscribed to the upper block, ""395."" LOB: 41.2 cm",,,sold,13000,15600,USD,Primary,Primary,Viola
+,,2024-11-15,48,"Sderci, Igino","Labeled, ""Iginius Sderci fecit Florentia Anno 1959."" Inscribed to the inside back, ""Fatta a Firenze da Igino Sderci."" LOB: 41.9 cm",,,sold,25000,29500,USD,Primary,Primary,Viola
+,,2024-11-15,49,"Sgarabotto, Pietro","Labeled, ""Petrus Sgarabotto Mediolani fecit Parmæ anno Domini 1947 Viola. Giovanna D'Arco - SG.""."" Inscribed to the upper and lower block, ""S.P. 1/2. 46"" and to the inside top, ""Giovanna D'Arco S. P."" LOB: 41.9 cm",,,sold,25000,29500,USD,Primary,Primary,Viola
+,,2024-11-15,5,"Pfretzschner, Hermann Richard","Stamped, ""H. R. Pfretzschner."" Octagonal stick. Silver mounted. 76.0 grams",,,sold,3250,3900,USD,Primary,Primary,Cello Bow
+,,2024-11-15,50,"Morassi, Gio Batta","Labeled, ""Scuola Cremonese Gio Batta Morassi Utinensis fecit Cremonæ anno 1972 No. 286."" Signed to the label. Branded three times to the inside back, ""G. Morassi."" LOB: 41.1 cm",,,sold,30000,35400,USD,Primary,Primary,Viola
+,,2024-11-15,51,"Storioni, Lorenzo","Labeled, ""Laurentius Storioni fecit, Cremonæ 1773."" LOB: 39.2 cm",,,sold,110000,132000,USD,Primary,Primary,Viola
+,,2024-11-15,53,"Lotte, François","Stamped, ""Rene Bailly."" Round stick. Nickel mounted. 57.5 grams",,,sold,1600,1920,USD,Primary,Primary,Violin Bow
+,,2024-11-15,54,"Morizot, Louis frères","Stamped, ""L. Morizot."" Round stick. Nickel mounted. 60.0 grams",,,sold,2000,2400,USD,Primary,Primary,Violin Bow
+,,2024-11-15,55,"Meyer, Finn","Stamped, ""Finn Meyer."" Octagonal stick. Silver mounted. 58.5 grams",,,sold,550,660,USD,Primary,Primary,Violin Bow
+,,2024-11-15,56,"Lotte, Roger François","Stamped, ""Rene Bailly."" Round stick. Nickel mounted. 63.0 grams",,,sold,1600,1920,USD,Primary,Primary,Violin Bow
+,,2024-11-15,57,"Laberte, Marc André Joseph","Stamped, ""V. J. Ferelli."" Round stick. Nickel mounted. 59.0 grams",,,sold,1700,2040,USD,Primary,Primary,Violin Bow
+,,2024-11-15,58,"Schuster, Adolf Curt","Stamped, ""Adolf G. Schuster."" Round stick. Silver mounted. 60.0 grams",,,sold,1000,1200,USD,Primary,Primary,Violin Bow
+,,2024-11-15,59,"Pfretzschner, Hermann Richard","Stamped, ""H. R. Pfretzschner."" Octagonal stick. Silver mounted. 64.0 grams",,,sold,1300,1560,USD,Primary,Primary,Violin Bow
+,,2024-11-15,6,"Young, David Russell","Stamped, ""David Russell Young."" Round stick. Silver mounted. 82.0 grams",,,sold,2000,2360,USD,Primary,Primary,Cello Bow
+,,2024-11-15,60,,"Stamped, ""Berndt."" Round stick. Silver mounted. 57.0 grams",,,sold,1400,1680,USD,Primary,Primary,Violin Bow
+,,2024-11-15,61,,"Stamped, ""M. Moller Amsterdam"" and to the slide, ""Den Heer W. Ter Meulen met dank voor zijn fraaie schilderij."" Octagonal stick. Gold mounted. 60.5 grams",,,sold,1600,1920,USD,Primary,Primary,Violin Bow
+,,2024-11-15,62,,"Stamped, ""J. B. Aniano New York."" Octagonal stick. Silver mounted. 64.5 grams",,,sold,1200,1416,USD,Primary,Primary,Violin Bow
+,,2024-11-15,63,"Ouchard, Émile François","Stamped, ""Tourte."" Round stick. Nickel mounted. 60.5 grams",,,sold,4500,5400,USD,Primary,Primary,Violin Bow
+,,2024-11-15,64,"Bazin, Charles Louis",Unstamped. Round stick. Nickel mounted. 62.0 grams,,,sold,2200,2640,USD,Primary,Primary,Violin Bow
+,,2024-11-15,65,"Liu, Lloyd","Stamped, ""L. Liu."" Round stick. Silver mounted. 61.5 grams",,,sold,1500,1800,USD,Primary,Primary,Violin Bow
+,,2024-11-15,66,"Morizot, Louis frères","Stamped, ""L. Morizot."" Octagonal stick. Silver mounted. 61.5 grams",,,sold,2000,2400,USD,Primary,Primary,Violin Bow
+,,2024-11-15,67,"Kagan, Gerald","ex-Gabriel Banat. Stamped, ""G. Kagan N. Y."" Octagonal stick. Gold mounted. 58.5 grams",,,sold,3250,3900,USD,Primary,Primary,Violin Bow
+,,2024-11-15,68,"Morizot, Louis frères","Stamped, ""L. Morizot."" Round stick. Silver mounted. 62.0 grams",,,sold,2100,2520,USD,Primary,Primary,Violin Bow
+,,2024-11-15,69,,"Faintly stamped, ""Albert Nürnberger."" Octagonal stick. The silver mounted frog and button possibly later. 60.0 grams",,,sold,1500,1770,USD,Primary,Primary,Violin Bow
+,,2024-11-15,70,,"Stamped, ""Hart & Son."" Round stick. Silver mounted. 60.0 grams",,,sold,1000,1180,USD,Primary,Primary,Violin Bow
+,,2024-11-15,71,"Lotte, François","Stamped, ""Lupot."" Round stick. Nickel mounted. 56.5 grams",,,sold,1600,1920,USD,Primary,Primary,Violin Bow
+,,2024-11-15,72,,"Stamped, ""Tourte."" Round stick. Silver mounted. 58.0 grams",,,sold,1600,1920,USD,Primary,Primary,Violin Bow
+,,2024-11-15,73,"Thibouville-Lamy, Jérôme Firm",Unstamped. Round stick. Nickel mounted. 57.0 grams,,,sold,1000,1180,USD,Primary,Primary,Violin Bow
+,,2024-11-15,74,"Ouchard, Émile François","Stamped, ""Collin Mezin."" Round stick. Nickel mounted. 57.5 grams",,,sold,3250,3900,USD,Primary,Primary,Violin Bow
+,,2024-11-15,75,"Morizot, Louis frères","Stamped, ""L. Morizot"" and to the lower facet, ""France."" Round stick. Silver mounted. 61.0 grams",,,sold,2000,2400,USD,Primary,Primary,Violin Bow
+,,2024-11-15,76,"Bazin, François Xavier",Unstamped. Round stick. Nickel mounted. 61.0 grams,,,sold,2200,2596,USD,Primary,Primary,Violin Bow
+,,2024-11-15,77,"Copley, Arthur Henry","Stamped, ""H & S."" Octagonal stick. Silver mounted. 60.0 grams",,,sold,1900,2280,USD,Primary,Primary,Violin Bow
+,,2024-11-15,79,"Schuster, Adolf Curt","Stamped ""Adolf C. Schuster"" and to the lower facet, ""Germany."" Round stick. Gold mounted. 60.0 grams",,,sold,2000,2400,USD,Primary,Primary,Violin Bow
+,,2024-11-15,8,"Gillet, Louis Henri","Stamped, ""Dupuy à Paris."" Octagonal stick. Silver mounted. 80.0 grams",,,sold,8500,10200,USD,Primary,Primary,Cello Bow
+,,2024-11-15,80,"Devillers, Martin","Stamped, ""Martin Devillers."" Round stick. Silver mounted. 60.5 grams",,,sold,2750,3300,USD,Primary,Primary,Violin Bow
+,,2024-11-15,81,"Vann, Michael","Stamped, ""Michael Vann."" Round stick. Gold mounted. 63.5 grams",,,sold,3000,3600,USD,Primary,Primary,Violin Bow
+,,2024-11-15,82,"Piernot, Marie Louis","Stamped, ""Léon Bernardel."" Round stick. Silver mounted. 57.0 grams",,,sold,3750,4500,USD,Primary,Primary,Violin Bow
+,,2024-11-15,83,,Unstamped. Round stick in exotic hardwood. Nickel mounted. 61.0 grams,,,sold,2000,2360,USD,Primary,Primary,Violin Bow
+,,2024-11-15,84,"Nürnberger, Johann Christoph",Unstamped. Round stick. Silver mounted. 63.0 grams,,,sold,2750,3300,USD,Primary,Primary,Violin Bow
+,,2024-11-15,86,"Scarbrow, Arthur","Stamped, ""Hill"" and to the lower facet, ""England."" Round stick. Silver mounted. 62.5 grams",,,sold,2750,3300,USD,Primary,Primary,Violin Bow
+,,2024-11-15,87,,Unstamped. Round stick. Nickel mounted. 60.0 grams,,,sold,2500,2950,USD,Primary,Primary,Violin Bow
+,,2024-11-15,88,"Napier, Frank Donald","Stamped, ""W. E. Hill & Sons."" Round stick. Silver mounted. 62.0 grams",,,sold,3000,3600,USD,Primary,Primary,Violin Bow
+,,2024-11-15,9,"Bausch, Ludwig Christian August","Stamped to the bottom facet, ""L. Bausch Liepzig."" Round stick. Silver mounted. Button possibly not original. 80.0 grams",,,sold,5500,6490,USD,Primary,Primary,Cello Bow
+,,2024-11-15,90,"Gaulard, François Jude","Stamped, ""Gaulard."" Octagonal stick. Silver mounted. 59.0 grams",,,sold,15000,18000,USD,Primary,Primary,Violin Bow
+,,2024-11-15,91,"Kowalski, Cody","Stamped, ""Cody Kowalski."" Round stick. Silver mounted. 58.0 grams",,,sold,7000,8260,USD,Primary,Primary,Violin Bow
+,,2024-11-15,92,,Unstamped. Round stick in amourette. Nickel mounted. 59.0 grams,,,sold,4000,4800,USD,Primary,Primary,Violin Bow
+,,2024-11-15,93,"Bausch, Ludwig Christian August","Stamped to the bottom facet, ""L. Bausch Leipzig."" Octagonal stick. Gold mounted. 59.0 grams",,,sold,7000,8400,USD,Primary,Primary,Violin Bow
+,,2024-11-15,96,"Chardon, André","Stamped, ""Chanot Chardon"" and ""CCC."" Round stick. Silver mounted. 60.5 grams",,,sold,5000,6000,USD,Primary,Primary,Violin Bow
+,,2024-11-15,97,"Tubbs, James","Stamped, ""Jas Tubbs."" Round stick. Silver mounted. 58.5 grams",,,sold,6000,7200,USD,Primary,Primary,Violin Bow
+,,2024-11-15,98,,Unstamped. Octagonal stick. Gold mounted. 59.0 grams,,,sold,4250,5100,USD,Primary,Primary,Violin Bow

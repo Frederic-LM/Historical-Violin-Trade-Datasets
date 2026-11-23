@@ -1,6 +1,6 @@
-# Where the auction data come from (data v1.198)
+# Where the auction data come from (data v1.199)
 
-114 663 sold lots of violin-family instruments and bows, from 96 auction houses. Each lot is in one of three groups:
+114 882 sold lots of violin-family instruments and bows, from 96 auction houses. Each lot is in one of three groups:
 
 - **primary**: the house's own results page, results document or catalogue;
 - **secondary, cross-checked**: the lot comes from another source, and a second source agrees (or the house's own price list gives the price);
@@ -8,11 +8,11 @@
 
 | Group | Lots | Share |
 |---|---:|---:|
-| primary | 73 637 | 64 % |
+| primary | 73 882 | 64 % |
 | secondary, cross-checked | 16 857 | 15 % |
-| secondary, placed | 24 169 | 21 % |
+| secondary, placed | 24 143 | 21 % |
 
-Lots counted in the price analysis: 79 068 (rules in the method).
+Lots counted in the price analysis: 79 229 (rules in the method).
 
 ## Secondary sources
 
@@ -49,7 +49,7 @@ The author's notes; Tarisio's archive; Amati's records; Maestronet; the *Illustr
 | 2021 | 2 502 | 81 % | 5 % | 14 % |
 | 2022 | 2 653 | 91 % | 0 % | 9 % |
 | 2023 | 2 926 | 89 % | 3 % | 8 % |
-| 2024 | 2 594 | 93 % | 0 % | 7 % |
+| 2024 | 2 813 | 94 % | 0 % | 6 % |
 | 2025 | 2 871 | 91 % | 4 % | 6 % |
 | 2026 | 1 736 | 97 % | 0 % | 3 % |
 
@@ -61,7 +61,7 @@ Houses with 50 lots or more, and every house whose own documents we hold; 64 sma
 |---|---:|---:|---|---:|---:|
 | Vichy Enchères | 22 180 | 91 % | 2004–2026 | 0 % | 9 % |
 | Phillips | 18 563 | 75 % | 1975–1978, 1980–1990, 1998 | 12 % | 13 % |
-| Tarisio | 15 008 | 95 % | 1999–2026 | 1 % | 4 % |
+| Tarisio | 15 227 | 95 % | 1999–2026 | 1 % | 3 % |
 | Sotheby's | 14 339 | 25 % | 1968–1969, 1972–1973, 1975–1980, 1983–1984, 1992, 2002, 2005 | 45 % | 29 % |
 | Bonhams | 9 283 | 82 % | 1995–1998, 2001–2015 | 11 % | 8 % |
 | Skinner | 9 116 | 67 % | 2005–2019, 2021 | 15 % | 17 % |
