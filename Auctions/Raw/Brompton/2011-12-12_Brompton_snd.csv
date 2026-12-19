@@ -1,5 +1,5 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
-,,2011-12-12,1,,"Collin-Mézin, Charles Jean-Baptiste père",,,sold,,4560,GBP,Secondary,Secondary,Violin
+,,2011-12-12,1,,"Collin-Mézin, Charles Jean-Baptiste père",,,sold,,4560,GBP,Secondary,Cross-checked,Violin
 ,,2011-12-12,2,,"Colin, Jean Baptiste",,,sold,,1680,GBP,Secondary,Cross-checked,Violin
 ,,2011-12-12,6,,"Couturieux, Michel",,,sold,,360,GBP,Secondary,Cross-checked,Violin
 ,,2011-12-12,13,,"Buthod, Charles",,,sold,,780,GBP,Secondary,Cross-checked,Violin
@@ -40,10 +40,10 @@
 ,,2011-12-12,168,,"Bazin, Charles Louis",,,sold,,840,GBP,Secondary,Cross-checked,Violin Bow
 ,,2011-12-12,169,,"Thibouville-Lamy, Jérôme Firm",,,sold,,480,GBP,Secondary,Cross-checked,Violin Bow
 ,,2011-12-12,169A,,"Henry, Eugène",,,sold,,1320,GBP,Secondary,Cross-checked,Violin Bow
-,,2011-12-12,172,,"Morizot, Charles Louis",,,sold,,960,GBP,Secondary,Secondary,Violin Bow
+,,2011-12-12,172,,"Morizot, Charles Louis",,,sold,,960,GBP,Secondary,Cross-checked,Violin Bow
 ,,2011-12-12,180,,"Passa, Frank",,,sold,,1020,GBP,Secondary,Cross-checked,Violin Bow
 ,,2011-12-12,181,,"Colas, Prosper",,,sold,,384,GBP,Secondary,Cross-checked,Violin Bow
-,,2011-12-12,186,,"Morizot, Louis frères",,,sold,,504,GBP,Secondary,Secondary,Violin Bow
+,,2011-12-12,186,,"Morizot, Louis frères",,,sold,,504,GBP,Secondary,Cross-checked,Violin Bow
 ,,2011-12-12,193,,"Fleury, H.",,,sold,,288,GBP,Secondary,Cross-checked,Violin Bow
 ,,2011-12-12,206,,"Wilson, Garner",,,sold,,720,GBP,Secondary,Secondary,Viola Bow
 ,,2011-12-12,208,,"Nürnberger, Albert",,,sold,,1320,GBP,Secondary,Cross-checked,Viola Bow

@@ -1,45 +1,45 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
-,,1995-06-21,26,,"Hill & Sons, W. E. Firm",,,sold,,920,GBP,Secondary,Cross-checked,Violin Bow
-,,1995-06-21,27,,"van der Meer, Karel",,,sold,,1150,GBP,Secondary,Cross-checked,Cello Bow
-,,1995-06-21,28,,"Fétique, Victor François",,,sold,,5520,GBP,Secondary,Cross-checked,Violin Bow
-,,1995-06-21,29,,"Tubbs, James",,,sold,,3220,GBP,Secondary,Cross-checked,Violin Bow
+,,1995-06-21,26,,HILL W. E. & SONS,,,sold,,920,GBP,Secondary,Cross-checked,Violin Bow
+,,1995-06-21,27,,VAN DER MEER KAREL,,,sold,,1150,GBP,Secondary,Cross-checked,Cello Bow
+,,1995-06-21,28,,FÉTIQUE VICTOR,,,sold,,5520,GBP,Secondary,Cross-checked,Violin Bow
+,,1995-06-21,29,,TUBBS JAMES,,,sold,,3220,GBP,Secondary,Cross-checked,Violin Bow
 ,,1995-06-21,31,,"Hel, Pierre Jean Henri",,,sold,,3680,GBP,Secondary,Cross-checked,Violin Bow
-,,1995-06-21,32,,"Fétique, Victor François",,,sold,,6325,GBP,Secondary,Cross-checked,Violin Bow
-,,1995-06-21,35,,"Wilson, Garner",,,sold,,460,GBP,Secondary,Cross-checked,Violin Bow
-,,1995-06-21,38,,"Morizot, Louis Joseph père",,,sold,,690,GBP,Secondary,Cross-checked,Violin Bow
-,,1995-06-21,39,,"Dölling, Heinz",,,sold,,1150,GBP,Secondary,Cross-checked,Violin Bow
-,,1995-06-21,42,,"Wilson, Garner",,,sold,,1150,GBP,Secondary,Cross-checked,Cello Bow
-,,1995-06-21,45,,"Hill & Sons, W. E. Firm",,,sold,,1495,GBP,Secondary,Cross-checked,Violin Bow
-,,1995-06-21,46,,"Tubbs, James",,,sold,,3450,GBP,Secondary,Cross-checked,Violin Bow
-,,1995-06-21,47,,"Fétique, Marcel Gaston",,,sold,,3680,GBP,Secondary,Cross-checked,Violin Bow
-,,1995-06-21,50,,"Lamy, Alfred dit neveu",,,sold,,2070,GBP,Secondary,Cross-checked,Violin Bow
-,,1995-06-21,59,,"Maire, Nicolas Rémy",,,sold,,11500,GBP,Secondary,Cross-checked,Viola Bow
-,,1995-06-21,60,,"Voirin, François Nicolas",,,sold,,2070,GBP,Secondary,Cross-checked,Cello Bow
-,,1995-06-21,62,,"Sartory, Eugène Nicolas",,,sold,,6325,GBP,Secondary,Cross-checked,Violin Bow
-,,1995-06-21,65,,"Reiter, Johann",,,sold,,1150,GBP,Secondary,Cross-checked,Viola
-,,1995-06-21,73,,"Forster, William II or Sr",,,sold,,11500,GBP,Secondary,Cross-checked,Viola
-,,1995-06-21,74,,"Hawkes, Hawkes & Sons",,,sold,,5175,GBP,Secondary,Cross-checked,Bass
-,,1995-06-21,75,,"Vuillaume, Jean-Baptiste",,,sold,,12650,GBP,Secondary,Cross-checked,Viola
-,,1995-06-21,85,,"Bailly, Paul",,,sold,,19550,GBP,Secondary,Cross-checked,Cello
-,,1995-06-21,86,,"Hardie, Matthew",,,sold,,9775,GBP,Secondary,Cross-checked,Cello
-,,1995-06-21,90,,"Robinson, William",,,sold,,805,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,32,,FÉTIQUE VICTOR,,,sold,,6325,GBP,Secondary,Cross-checked,Violin Bow
+,,1995-06-21,35,,WILSON GARNER,,,sold,,460,GBP,Secondary,Cross-checked,Violin Bow
+,,1995-06-21,38,,MORIZOT LOUIS,,,sold,,690,GBP,Secondary,Cross-checked,Violin Bow
+,,1995-06-21,39,,DÖLLING HEINZ,,,sold,,1150,GBP,Secondary,Cross-checked,Violin Bow
+,,1995-06-21,42,,WILSON GARNER,,,sold,,1150,GBP,Secondary,Cross-checked,Cello Bow
+,,1995-06-21,45,,HILL W. E. & SONS,,,sold,,1495,GBP,Secondary,Cross-checked,Violin Bow
+,,1995-06-21,46,,TUBBS JAMES,,,sold,,3450,GBP,Secondary,Cross-checked,Violin Bow
+,,1995-06-21,47,,FÉTIQUE MARCEL,,,sold,,3680,GBP,Secondary,Cross-checked,Violin Bow
+,,1995-06-21,50,,LAMY ALFRED JOSEPH,,,sold,,2070,GBP,Secondary,Cross-checked,Violin Bow
+,,1995-06-21,59,,MAIRE NICOLAS,,,sold,,11500,GBP,Secondary,Cross-checked,Viola Bow
+,,1995-06-21,60,,VOIRIN FRANÇOIS NICOLAS,,,sold,,2070,GBP,Secondary,Cross-checked,Cello Bow
+,,1995-06-21,62,,SARTORY EUGÈNE,,,sold,,6325,GBP,Secondary,Cross-checked,Violin Bow
+,,1995-06-21,65,,REITER JOHANN,,,sold,,1150,GBP,Secondary,Cross-checked,Viola
+,,1995-06-21,73,,FORSTER WILLIAM,,,sold,,11500,GBP,Secondary,Cross-checked,Viola
+,,1995-06-21,74,,HAWKES & SON,,,sold,,5175,GBP,Secondary,Cross-checked,Bass
+,,1995-06-21,75,,VUILLAUME JEAN BAPTISTE,,,sold,,12650,GBP,Secondary,Cross-checked,Viola
+,,1995-06-21,85,,BAILLY PAUL,,,sold,,19550,GBP,Secondary,Cross-checked,Cello
+,,1995-06-21,86,,HARDIE MATTHEW,,,sold,,9775,GBP,Secondary,Cross-checked,Cello
+,,1995-06-21,90,,ROBINSON WILLIAM,,,sold,,805,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-21,96,,"Monzino and Sons, Antonio",,,sold,,1840,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,98,,"Collin-Mézin, Charles Jean-Baptiste III",,,sold,,805,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,104,,"Collin-Mézin, Charles Jean-Baptiste III",,,sold,,2070,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,114,,"Heyligers, Mathijs",,,sold,,4830,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,117,,"Neuner, Mathias II",,,sold,,3450,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,121,,"Grancino, Giovanni Battista I",,,sold,,45500,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,122,,"Hjorth & Sons, Emil",,,sold,,4025,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,130,,"Widhalm, Leopold I",,,sold,,6900,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,132,,"Vaccari, Raffaele",,,sold,,5750,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,140,,"Vaccari, Raffaele",,,sold,,6900,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,141,,"Gaida, Giovanni",,,sold,,12650,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,144,,"Sgarabotto, Pietro",,,sold,,8625,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,145,,"Grulli, Pietro",,,sold,,8625,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,146,,"Genovese, Riccardo",,,sold,,10350,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,148,,"Silvestre, Pierre & Hippolyte",,,sold,,16100,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,149,,"Vuillaume, Jean-Baptiste",,,sold,,47700,GBP,Secondary,Cross-checked,Violin
-,,1995-06-21,152,,"Balestrieri, Tommaso",,,sold,,78500,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,98,,COLLIN-MÉZIN CHARLES JEAN BAPT. I,,,sold,,805,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,104,,COLLIN-MÉZIN CHARLES JEAN BAPT. I,,,sold,,2070,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,114,,HEYLIGERS MATHIJS A.,,,sold,,4830,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,117,,NEUNER MATHIAS,,,sold,,3450,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,121,,GRANCINO GIOVANNI,,,sold,,45500,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,122,,HJORTH EMIL,,,sold,,4025,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,130,,WIDHALM LEOPOLD,,,sold,,6900,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,132,,VACCARI RAFFAELE,,,sold,,5750,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,140,,VACCARI RAFFAELE,,,sold,,6900,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,141,,GAIDA GIOVANNI,,,sold,,12650,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,144,,SGARABOTTO PIETRO,,,sold,,8625,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,145,,GRULLI PIETRO,,,sold,,8625,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,146,,GENOVESE RICCARDO,,,sold,,10350,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,148,,SILVESTRE PIERRE & HIPPOLYTE,,,sold,,16100,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,149,,VUILLAUME JEAN BAPTISTE,,,sold,,47700,GBP,Secondary,Cross-checked,Violin
+,,1995-06-21,152,,BALESTRIERI TOMMASO,,,sold,,78500,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-21,,,"Ceruti, Enrico",,,sold,,6440,USD,Secondary,Secondary,Violin
 ,,1995-06-21,,,"Contino, Alfredo",,,sold,,4416,USD,Secondary,Secondary,Violin
 ,,1995-06-21,,,"Hill,",,,sold,,7728,USD,Secondary,Secondary,Violin

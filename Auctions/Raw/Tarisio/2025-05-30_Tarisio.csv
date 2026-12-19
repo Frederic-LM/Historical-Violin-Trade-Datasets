@@ -1,120 +1,150 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
-,,2025-05-30,2,"Dotschkail, Reinhold",,,,sold,,1440,USD,Primary,Primary,Cello Bow
-,,2025-05-30,3,"Colas, Prosper",,,,sold,,2400,USD,Primary,Primary,Cello Bow
-,,2025-05-30,6,"Tepho, Georges",,,,sold,,3540,USD,Primary,Primary,Cello Bow
+,,2025-05-30,1,Keith W. Hovis And Walter C. Hagen,A CELLO BOW BY KEITH W. HOVIS AND WALTER C. HAGEN,,,sold,800,944,USD,Primary,Primary,Cello Bow
+,,2025-05-30,2,Reinhold Dotschkail,A CELLO BOW BY REINHOLD DOTSCHKAIL,,,sold,1200,1440,USD,Primary,Primary,Cello Bow
+,,2025-05-30,3,Prosper Colas,A CELLO BOW BY PROSPER COLAS,,,sold,2000,2400,USD,Primary,Primary,Cello Bow
+,,2025-05-30,4,Heinrich Richard Knopf,A CELLO BOW BY HEINRICH RICHARD KNOPF,,,sold,2750,3300,USD,Primary,Primary,Cello Bow
+,,2025-05-30,5,,"A CELLO BOW, ASCRIBED TO ANDRÉ CHARDON",,,sold,7500,9000,USD,Primary,Primary,Cello Bow
+,,2025-05-30,6,Georges Tepho,A CELLO BOW BY GEORGES TEPHO,,,sold,3000,3540,USD,Primary,Primary,Cello Bow
+,,2025-05-30,7,,"A CELLO BOW, TUBBS SCHOOL",,,sold,4250,5100,USD,Primary,Primary,Cello Bow
 ,,2025-05-30,8,,"Beaury-Duhaut, Hélène",,,sold,,4130,USD,Secondary,Cross-checked,Cello Bow
-,,2025-05-30,9,,"Voirin, François Nicolas",,,sold,,8400,USD,Secondary,Cross-checked,Cello Bow
-,,2025-05-30,11,"Maline, Nicolas I",,,,sold,,14400,USD,Primary,Primary,Cello Bow
-,,2025-05-30,12,"Maline, Nicolas I",,,,sold,,18880,USD,Primary,Primary,Cello Bow
-,,2025-05-30,13,"Fétique, Jules",,,,sold,,14400,USD,Primary,Primary,Cello Bow
-,,2025-05-30,14,,"Collin-Mézin, Charles fils",,,sold,,21600,USD,Secondary,Cross-checked,Cello
-,,2025-05-30,15,"Ercoli, Luigi",,,,sold,,14400,USD,Primary,Primary,Cello
-,,2025-05-30,17,"Gilkes, Samuel",,,,sold,,59000,USD,Primary,Primary,Cello
-,,2025-05-30,20,"Dotschkail, Reinhold",,,,sold,,1200,USD,Primary,Primary,Viola Bow
-,,2025-05-30,21,"Dotschkail, Reinhold",,,,sold,,960,USD,Primary,Primary,Viola Bow
-,,2025-05-30,22,,"Wunderlich, Heiko",,,sold,,1416,USD,Secondary,Cross-checked,Viola Bow
-,,2025-05-30,24,"Ames, Robert",,,,sold,,1800,USD,Primary,Primary,Viola Bow
-,,2025-05-30,25,"Wilson, Garner",,,,sold,,3600,USD,Primary,Primary,Viola Bow
-,,2025-05-30,26,"Morizot, Louis frères",,,,sold,,2880,USD,Primary,Primary,Viola Bow
-,,2025-05-30,28,"Leeson, Albert",,,,sold,,2950,USD,Primary,Primary,Viola Bow
-,,2025-05-30,29,,"Hill & Sons, W. E. Firm",,,sold,,6000,USD,Secondary,Cross-checked,Viola Bow
-,,2025-05-30,30,"Wilson, Garner",,,,sold,,3600,USD,Primary,Primary,Viola Bow
-,,2025-05-30,32,"Gillet, Louis Henri",,,,sold,,12000,USD,Primary,Primary,Viola Bow
-,,2025-05-30,34,,"Whedbee, William",,,sold,,6000,USD,Secondary,Cross-checked,Viola
+,,2025-05-30,9,François Nicolas Voirin,A CELLO BOW BY FRANÇOIS NICOLAS VOIRIN,,,sold,7000,8400,USD,Primary,Primary,Cello Bow
+,,2025-05-30,11,Nicolas Maline,A CELLO BOW BY NICOLAS MALINE,,,sold,12000,14400,USD,Primary,Primary,Cello Bow
+,,2025-05-30,12,Nicolas Maline,A CELLO BOW BY NICOLAS MALINE,,,sold,16000,18880,USD,Primary,Primary,Cello Bow
+,,2025-05-30,13,Jules Fétique,A CELLO BOW BY JULES FÉTIQUE,,,sold,12000,14400,USD,Primary,Primary,Cello Bow
+,,2025-05-30,14,Charles Jean-Baptiste Collin-Mézin Fils,"A CELLO BY CHARLES JEAN-BAPTISTE COLLIN-MÉZIN fils, PARIS, 1928",,,sold,18000,21600,USD,Primary,Primary,Cello
+,,2025-05-30,15,Luigi Ercoli,"A CELLO BY LUIGI ERCOLI, PISTOIA, 2016",,,sold,12000,14400,USD,Primary,Primary,Cello
+,,2025-05-30,17,Samuel Gilkes,"A CELLO BY SAMUEL GILKES, LONDON, 1824",,,sold,50000,59000,USD,Primary,Primary,Cello
+,,2025-05-30,18,Marino Capicchioni,"A CELLO BY MARINO CAPICCHIONI, RIMINI, 1950",,,sold,70000,84000,USD,Primary,Primary,Cello
+,,2025-05-30,20,Reinhold Dotschkail,A VIOLA BOW BY REINHOLD DOTSCHKAIL,,,sold,1000,1200,USD,Primary,Primary,Viola Bow
+,,2025-05-30,21,Reinhold Dotschkail,A VIOLA BOW BY REINHOLD DOTSCHKAIL,,,sold,800,960,USD,Primary,Primary,Viola Bow
+,,2025-05-30,22,Heiko Wunderlich,A VIOLA BOW BY HEIKO WUNDERLICH,,,sold,1200,1416,USD,Primary,Primary,Viola Bow
+,,2025-05-30,23,The Firm Of Marc Laberte,A VIOLA BOW BY THE FIRM OF MARC LABERTE,,,sold,1600,1920,USD,Primary,Primary,Viola Bow
+,,2025-05-30,24,Robert Ames,A VIOLA BOW BY ROBERT AMES,,,sold,1500,1800,USD,Primary,Primary,Viola Bow
+,,2025-05-30,25,Garner Wilson,A VIOLA BOW BY GARNER WILSON,,,sold,3000,3600,USD,Primary,Primary,Viola Bow
+,,2025-05-30,26,Louis Morizot Frères,A VIOLA BOW BY LOUIS MORIZOT frères,,,sold,2400,2880,USD,Primary,Primary,Viola Bow
+,,2025-05-30,27,Siegfried Finkel,A VIOLA BOW BY SIEGFRIED FINKEL,,,sold,2100,2520,USD,Primary,Primary,Viola Bow
+,,2025-05-30,28,Albert Leeson For W. E. Hill & Sons,A VIOLA BOW BY ALBERT LEESON FOR W. E. HILL & SONS,,,sold,2500,2950,USD,Primary,Primary,Viola Bow
+,,2025-05-30,29,W. E. Hill & Sons,A VIOLA BOW BY W. E. HILL & SONS,,,sold,5000,6000,USD,Primary,Primary,Viola Bow
+,,2025-05-30,30,Garner Wilson,A VIOLA BOW BY GARNER WILSON,,,sold,3000,3600,USD,Primary,Primary,Viola Bow
+,,2025-05-30,31,Charles Claude Husson,A VIOLA BOW BY CHARLES CLAUDE HUSSON,,,sold,8000,9600,USD,Primary,Primary,Viola Bow
+,,2025-05-30,32,Louis Henri Gillet,A VIOLA BOW BY LOUIS HENRI GILLET,,,sold,10000,12000,USD,Primary,Primary,Viola Bow
+,,2025-05-30,34,William Whedbee,"A VIOLA BY WILLIAM WHEDBEE, CHICAGO, 1983",,,sold,5000,6000,USD,Primary,Primary,Viola
 ,,2025-05-30,35,,"McCluskie, Robert",,,sold,,4130,USD,Secondary,Cross-checked,Viola
-,,2025-05-30,38,"Keller, Helmuth",,,,sold,,14400,USD,Primary,Primary,Viola
-,,2025-05-30,39,,"Dungey, Christopher",,,sold,,13200,USD,Secondary,Cross-checked,Viola
-,,2025-05-30,42,"Sderci, Luciano",,,,sold,,16800,USD,Primary,Primary,Viola
-,,2025-05-30,46,"van der Meer, Karel",,,,sold,,660,USD,Primary,Primary,Violin Bow
-,,2025-05-30,47,"Dotschkail, Reinhold",,,,sold,,960,USD,Primary,Primary,Violin Bow
-,,2025-05-30,48,,"Meyer, Finn",,,sold,,944,USD,Secondary,Cross-checked,Violin Bow
+,,2025-05-30,38,Helmuth Keller,"A VIOLA BY HELMUTH KELLER, PHILADELPHIA, 1964",,,sold,12000,14400,USD,Primary,Primary,Viola
+,,2025-05-30,39,Chrisopher Dungey,"A VIOLA BY CHRISOPHER DUNGEY, LOUISVILLE, 1989",,,sold,11000,13200,USD,Primary,Primary,Viola
+,,2025-05-30,42,Luciano Sderci,"A VIOLA BY LUCIANO SDERCI, FLORENCE, 1962",,,sold,14000,16800,USD,Primary,Primary,Viola
+,,2025-05-30,46,Karel Van Der Meer,A VIOLIN BOW BY KAREL VAN DER MEER,,,sold,550,660,USD,Primary,Primary,Violin Bow
+,,2025-05-30,47,Reinhold Dotschkail,A VIOLIN BOW BY REINHOLD DOTSCHKAIL,,,sold,800,960,USD,Primary,Primary,Violin Bow
+,,2025-05-30,48,Finn Meyer,A VIOLIN BOW BY FINN MEYER,,,sold,800,944,USD,Primary,Primary,Violin Bow
+,,2025-05-30,49,,"A VIOLIN BOW, KNOPF FAMILY",,,sold,4000,4800,USD,Primary,Primary,Violin Bow
 ,,2025-05-30,51,"Dotschkail, Reinhold",,,,sold,,1020,USD,Primary,Primary,Violin Bow
-,,2025-05-30,52,"Dotschkail, Reinhold",,,,sold,,1200,USD,Primary,Primary,Violin Bow
-,,2025-05-30,54,"Bazin, Charles Louis",,,,sold,,5100,USD,Primary,Primary,Violin Bow
-,,2025-05-30,58,"Cuniot, Eugène ""Cuniot-Hury""",,,,sold,,2520,USD,Primary,Primary,Violin Bow
-,,2025-05-30,59,"Cuniot, Eugène ""Cuniot-Hury""",,,,sold,,2160,USD,Primary,Primary,Violin Bow
-,,2025-05-30,60,,"Quade, Roy G.",,,sold,,3300,USD,Secondary,Cross-checked,Violin Bow
-,,2025-05-30,61,"Morizot, Louis Joseph père",,,,sold,,6000,USD,Primary,Primary,Violin Bow
-,,2025-05-30,62,,"Hill & Sons, W. E. Firm",,,sold,,2280,USD,Secondary,Cross-checked,Violin Bow
-,,2025-05-30,63,"Bazin, Charles Louis",,,,sold,,4500,USD,Primary,Primary,Violin Bow
+,,2025-05-30,52,Reinhold Dotschkail,A VIOLIN BOW BY REINHOLD DOTSCHKAIL,,,sold,1000,1200,USD,Primary,Primary,Violin Bow
+,,2025-05-30,54,Charles Louis Bazin,A VIOLIN BOW BY CHARLES LOUIS BAZIN,,,sold,4250,5100,USD,Primary,Primary,Violin Bow
+,,2025-05-30,55,The Firm Of Jérôme Thibouville-Lamy,A VIOLIN BOW MADE BY THE FIRM OF JÉRÔME THIBOUVILLE-LAMY,,,sold,1000,1180,USD,Primary,Primary,Violin Bow
+,,2025-05-30,56,,"A VIOLIN BOW, MADE FOR PAUL SERDET",,,sold,1200,1416,USD,Primary,Primary,Violin Bow
+,,2025-05-30,57,Émile François Ouchard,"A VIOLIN BOW, PROBABLY BY ÉMILE FRANÇOIS OUCHARD",,,sold,5000,6000,USD,Primary,Primary,Violin Bow
+,,2025-05-30,58,Eugène Cuniot-Hury,A VIOLIN BOW BY EUGÈNE CUNIOT-HURY,,,sold,2100,2520,USD,Primary,Primary,Violin Bow
+,,2025-05-30,59,Eugène Cuniot-Hury,A VIOLIN BOW BY EUGÈNE CUNIOT-HURY,,,sold,1800,2160,USD,Primary,Primary,Violin Bow
+,,2025-05-30,60,Roy G. Quade,A VIOLIN BOW BY ROY G. QUADE,,,sold,2750,3300,USD,Primary,Primary,Violin Bow
+,,2025-05-30,61,Louis Morizot Père,A VIOLIN BOW BY LOUIS MORIZOT père,,,sold,5000,6000,USD,Primary,Primary,Violin Bow
+,,2025-05-30,62,W. E. Hill & Sons,A VIOLIN BOW BY W. E. HILL & SONS,,,sold,1900,2280,USD,Primary,Primary,Violin Bow
+,,2025-05-30,63,Charles Louis Bazin,A VIOLIN BOW BY CHARLES LOUIS BAZIN,,,sold,3750,4500,USD,Primary,Primary,Violin Bow
 ,,2025-05-30,65,"Nürnberger, Albert",,,,sold,,1770,USD,Primary,Primary,Violin Bow
-,,2025-05-30,66,"Nürnberger, Albert",,,,sold,,4500,USD,Primary,Primary,Violin Bow
-,,2025-05-30,67,"Nürnberger, Albert",,,,sold,,3000,USD,Primary,Primary,Violin Bow
-,,2025-05-30,69,"Gaudé, Joseph",,,,sold,,3600,USD,Primary,Primary,Violin Bow
-,,2025-05-30,70,"Pfretzschner, Hermann Richard",,,,sold,,2880,USD,Primary,Primary,Violin Bow
-,,2025-05-30,72,,"Acoulon, Alexandre Alfred",,,sold,,2400,USD,Secondary,Cross-checked,Violin Bow
-,,2025-05-30,73,"Ouchard, Émile François",,,,sold,,5100,USD,Primary,Primary,Violin Bow
-,,2025-05-30,74,"Morizot, Louis frères",,,,sold,,4500,USD,Primary,Primary,Violin Bow
-,,2025-05-30,75,,"Bristow, Stephen",,,sold,,2400,USD,Secondary,Cross-checked,Violin Bow
-,,2025-05-30,76,,"Bristow, Stephen",,,sold,,2950,USD,Secondary,Cross-checked,Violin Bow
-,,2025-05-30,77,"Tauziede, Jean-Luc",,,,sold,,2950,USD,Primary,Primary,Violin Bow
-,,2025-05-30,78,,"Hill & Sons, W. E. Firm",,,sold,,3600,USD,Secondary,Cross-checked,Violin Bow
-,,2025-05-30,79,"Barnes, Arthur John",,,,sold,,3000,USD,Primary,Primary,Violin Bow
+,,2025-05-30,66,Albert Nürnberger,A VIOLIN BOW BY ALBERT NÜRNBERGER,,,sold,3750,4500,USD,Primary,Primary,Violin Bow
+,,2025-05-30,67,Albert Nürnberger,A VIOLIN BOW BY ALBERT NÜRNBERGER,,,sold,2500,3000,USD,Primary,Primary,Violin Bow
+,,2025-05-30,68,Paul Goh,A VIOLIN BOW BY PAUL GOH,,,sold,3500,4200,USD,Primary,Primary,Violin Bow
+,,2025-05-30,69,Joseph Gaudé,A VIOLIN BOW BY JOSEPH GAUDÉ,,,sold,3000,3600,USD,Primary,Primary,Violin Bow
+,,2025-05-30,70,Herman Richard Pfretzschner,A VIOLIN BOW BY HERMAN RICHARD PFRETZSCHNER,,,sold,2400,2880,USD,Primary,Primary,Violin Bow
+,,2025-05-30,72,Alexandre Alfred Acoulon,A VIOLIN BOW BY ALEXANDRE ALFRED ACOULON,,,sold,2000,2400,USD,Primary,Primary,Violin Bow
+,,2025-05-30,73,Émile François Ouchard,A VIOLIN BOW BY ÉMILE FRANÇOIS OUCHARD,,,sold,4250,5100,USD,Primary,Primary,Violin Bow
+,,2025-05-30,74,Louis Morizot Frères,A VIOLIN BOW BY LOUIS MORIZOT frères,,,sold,3750,4500,USD,Primary,Primary,Violin Bow
+,,2025-05-30,75,Stephen Bristow,A VIOLIN BOW BY STEPHEN BRISTOW,,,sold,2000,2400,USD,Primary,Primary,Violin Bow
+,,2025-05-30,76,Stephen Bristow,A VIOLIN BOW BY STEPHEN BRISTOW,,,sold,2500,2950,USD,Primary,Primary,Violin Bow
+,,2025-05-30,77,Jean-Luc Tauziede,A VIOLIN BOW BY JEAN-LUC TAUZIEDE,,,sold,2500,2950,USD,Primary,Primary,Violin Bow
+,,2025-05-30,78,W. E. Hill & Sons,A VIOLIN BOW BY W. E. HILL & SONS,,,sold,3000,3600,USD,Primary,Primary,Violin Bow
+,,2025-05-30,79,Arthur Barnes For W. E. Hill & Sons,A VIOLIN BOW BY ARTHUR BARNES FOR W. E. HILL & SONS,,,sold,2500,3000,USD,Primary,Primary,Violin Bow
 ,,2025-05-30,81,"Wilson, Garner",,,,sold,,2714,USD,Primary,Primary,Violin Bow
-,,2025-05-30,82,"Ouchard, Émile François",,,,sold,,6600,USD,Primary,Primary,Violin Bow
-,,2025-05-30,84,"Nürnberger, Albert",,,,sold,,6600,USD,Primary,Primary,Violin Bow
-,,2025-05-30,85,"Nürnberger, Albert",,,,sold,,5310,USD,Primary,Primary,Violin Bow
-,,2025-05-30,86,"Knopf, Johann Wilhelm",,,,sold,,3600,USD,Primary,Primary,Violin Bow
-,,2025-05-30,89,"Andersen, Morgan",,,,sold,,6600,USD,Primary,Primary,Violin Bow
+,,2025-05-30,82,Émile François Ouchard,A VIOLIN BOW BY ÉMILE FRANÇOIS OUCHARD,,,sold,5500,6600,USD,Primary,Primary,Violin Bow
+,,2025-05-30,83,,"A VIOLIN BOW, SCHOOL OF JACOB EURY",,,sold,7000,8260,USD,Primary,Primary,Violin Bow
+,,2025-05-30,84,Albert Nürnberger,A VIOLIN BOW BY ALBERT NÜRNBERGER,,,sold,5500,6600,USD,Primary,Primary,Violin Bow
+,,2025-05-30,85,Albert Nürnberger,A VIOLIN BOW BY ALBERT NÜRNBERGER,,,sold,4500,5310,USD,Primary,Primary,Violin Bow
+,,2025-05-30,86,Johann Wilhelm Knopf,A VIOLIN BOW BY JOHANN WILHELM KNOPF,,,sold,3000,3600,USD,Primary,Primary,Violin Bow
+,,2025-05-30,89,Morgan Andersen,A VIOLIN BOW BY MORGAN ANDERSEN,,,sold,5500,6600,USD,Primary,Primary,Violin Bow
 ,,2025-05-30,91,"Ouchard, Bernard",,,,sold,,3540,USD,Primary,Primary,Violin Bow
-,,2025-05-30,93,"Tubbs, James",,,,sold,,14400,USD,Primary,Primary,Violin Bow
-,,2025-05-30,95,"Gillet, Louis Henri",,,,sold,,8400,USD,Primary,Primary,Violin Bow
-,,2025-05-30,97,,"Thomassin, Claude Auguste",,,sold,,6000,USD,Secondary,Cross-checked,Violin Bow
-,,2025-05-30,98,"Espey, Charles",,,,sold,,19200,USD,Primary,Primary,Violin Bow
-,,2025-05-30,99,"Lamy, Hippolyte Camille dit 1er fils",,,,sold,,13200,USD,Primary,Primary,Violin Bow
-,,2025-05-30,100,,"Lamy, Joseph Alfred père",,,sold,,9000,USD,Secondary,Cross-checked,Violin Bow
-,,2025-05-30,102,"Lamy, Georges-Léon dit 2d fils",,,,sold,,11400,USD,Primary,Primary,Violin Bow
-,,2025-05-30,104,"Tubbs, James",,,,sold,,8400,USD,Primary,Primary,Violin Bow
-,,2025-05-30,105,"Tubbs, James",,,,sold,,8400,USD,Primary,Primary,Violin Bow
-,,2025-05-30,107,,"Simon, Nicolas FR",,,sold,,21240,USD,Secondary,Cross-checked,Violin Bow
-,,2025-05-30,108,"Fétique, Victor François",,,,sold,,19200,USD,Primary,Primary,Violin Bow
-,,2025-05-30,109,"Rolland, Benoit",,,,sold,,42000,USD,Primary,Primary,Violin Bow
-,,2025-05-30,111,"Fétique, Jules",,,,sold,,26400,USD,Primary,Primary,Violin Bow
-,,2025-05-30,112,"Ouchard, Émile-Auguste",,,,sold,,19200,USD,Primary,Primary,Violin Bow
-,,2025-05-30,113,,"Sartory, Eugène Nicolas",,,sold,,19200,USD,Secondary,Cross-checked,Violin Bow
-,,2025-05-30,114,,"Sartory, Eugène Nicolas",,,sold,,20400,USD,Secondary,Cross-checked,Violin Bow
-,,2025-05-30,115,,"Sartory, Eugène Nicolas",,,sold,,28800,USD,Secondary,Cross-checked,Violin Bow
-,,2025-05-30,118,"Adam, Jean Dominique",,,,sold,,20060,USD,Primary,Primary,Violin Bow
-,,2025-05-30,119,,"Lamy, Joseph Alfred père",,,sold,,21600,USD,Secondary,Cross-checked,Violin Bow
-,,2025-05-30,122,,"Sartory, Eugène Nicolas",,,sold,,60000,USD,Secondary,Cross-checked,Violin Bow
-,,2025-05-30,123,"Tourte, François Xavier 'le Jeune'",,,,sold,,72000,USD,Primary,Primary,Violin Bow
-,,2025-05-30,125,,"Daniels, Perry",,,sold,,3900,USD,Secondary,Cross-checked,Violin
-,,2025-05-30,126,"Puskas, Joseph",,,,sold,,2520,USD,Primary,Primary,Violin
-,,2025-05-30,127,"Blondelet, Hugues Emile",,,,sold,,2760,USD,Primary,Primary,Violin
-,,2025-05-30,128,Laberte-Humbert Frères Firm,,,,sold,,6000,USD,Primary,Primary,Violin
-,,2025-05-30,130,"Nicolas, Joseph (fils)",,,,sold,,3245,USD,Primary,Primary,Violin
-,,2025-05-30,132,"Kessler, Paul",,,,sold,,4130,USD,Primary,Primary,Violin
-,,2025-05-30,134,"Bailly, Jenny",,,,sold,,6000,USD,Primary,Primary,Violin
+,,2025-05-30,93,James Tubbs,A VIOLIN BOW BY JAMES TUBBS,,,sold,12000,14400,USD,Primary,Primary,Violin Bow
+,,2025-05-30,95,Louis Henri Gillet,A VIOLIN BOW BY LOUIS HENRI GILLET,,,sold,7000,8400,USD,Primary,Primary,Violin Bow
+,,2025-05-30,97,Claude Auguste Thomassin,A VIOLIN BOW BY CLAUDE AUGUSTE THOMASSIN,,,sold,5000,6000,USD,Primary,Primary,Violin Bow
+,,2025-05-30,98,Charles Espey,A VIOLIN BOW BY CHARLES ESPEY,,,sold,16000,19200,USD,Primary,Primary,Violin Bow
+,,2025-05-30,99,Hippolyte Camille Lamy,A VIOLIN BOW BY HIPPOLYTE CAMILLE LAMY,,,sold,11000,13200,USD,Primary,Primary,Violin Bow
+,,2025-05-30,100,Joseph Alfred Lamy Père,A VIOLIN BOW BY JOSEPH ALFRED LAMY père,,,sold,7500,9000,USD,Primary,Primary,Violin Bow
+,,2025-05-30,102,Georges-Léon Lamy,A VIOLIN BOW BY GEORGES-LÉON LAMY,,,sold,9500,11400,USD,Primary,Primary,Violin Bow
+,,2025-05-30,104,James Tubbs,A VIOLIN BOW BY JAMES TUBBS,,,sold,7000,8400,USD,Primary,Primary,Violin Bow
+,,2025-05-30,105,James Tubbs,A VIOLIN BOW BY JAMES TUBBS,,,sold,7000,8400,USD,Primary,Primary,Violin Bow
+,,2025-05-30,107,Nicolas Simon Fr,A VIOLIN BOW BY NICOLAS SIMON FR,,,sold,18000,21240,USD,Primary,Primary,Violin Bow
+,,2025-05-30,108,Victor Fétique,A VIOLIN BOW BY VICTOR FÉTIQUE,,,sold,16000,19200,USD,Primary,Primary,Violin Bow
+,,2025-05-30,109,Benoit Rolland,A VIOLIN BOW BY BENOIT ROLLAND,,,sold,35000,42000,USD,Primary,Primary,Violin Bow
+,,2025-05-30,111,Jules Fétique,A VIOLIN BOW BY JULES FÉTIQUE,,,sold,22000,26400,USD,Primary,Primary,Violin Bow
+,,2025-05-30,112,Émile-Auguste Ouchard,A VIOLIN BOW BY ÉMILE-AUGUSTE OUCHARD,,,sold,16000,19200,USD,Primary,Primary,Violin Bow
+,,2025-05-30,113,Eugène Nicolas Sartory,A VIOLIN BOW BY EUGÈNE NICOLAS SARTORY,,,sold,16000,19200,USD,Primary,Primary,Violin Bow
+,,2025-05-30,114,Eugène Nicolas Sartory,A VIOLIN BOW BY EUGÈNE NICOLAS SARTORY,,,sold,17000,20400,USD,Primary,Primary,Violin Bow
+,,2025-05-30,115,Eugène Nicolas Sartory,A VIOLIN BOW BY EUGÈNE NICOLAS SARTORY,,,sold,24000,28800,USD,Primary,Primary,Violin Bow
+,,2025-05-30,116,François Nicolas Voirin,A VIOLIN BOW BY FRANÇOIS NICOLAS VOIRIN,,,sold,15000,18000,USD,Primary,Primary,Violin Bow
+,,2025-05-30,118,Jean Dominique & Jean 'Grand' Adam,A VIOLIN BOW BY JEAN DOMINIQUE & JEAN 'GRAND' ADAM,,,sold,17000,20060,USD,Primary,Primary,Violin Bow
+,,2025-05-30,119,Joseph Alfred Lamy Père,A VIOLIN BOW BY JOSEPH ALFRED LAMY père,,,sold,18000,21600,USD,Primary,Primary,Violin Bow
+,,2025-05-30,122,Eugène Nicolas Sartory,A VIOLIN BOW BY EUGÈNE NICOLAS SARTORY,,,sold,50000,60000,USD,Primary,Primary,Violin Bow
+,,2025-05-30,123,François Xavier Tourte,A VIOLIN BOW BY FRANÇOIS XAVIER TOURTE,,,sold,60000,72000,USD,Primary,Primary,Violin Bow
+,,2025-05-30,124,Robert Beacham,"A VIOLIN BY ROBERT BEACHAM, FARMINGTON, 2004",,,sold,2200,2640,USD,Primary,Primary,Violin
+,,2025-05-30,125,Perry Daniels,"A VIOLIN BY PERRY DANIELS, MINNEAPOLIS, 1997",,,sold,3250,3900,USD,Primary,Primary,Violin
+,,2025-05-30,126,Joseph Puskas,"A VIOLIN BY JOSEPH PUSKAS, LOS ANGELES, 1978",,,sold,2100,2520,USD,Primary,Primary,Violin
+,,2025-05-30,127,Hugues Emile Blondelet,"A VIOLIN BY HUGUES EMILE BLONDELET, PARIS, 1921",,,sold,2300,2760,USD,Primary,Primary,Violin
+,,2025-05-30,128,The Laberte-Humbert Frères Firm,"A VIOLIN BY THE LABERTE-HUMBERT FRÈRES FIRM, MIRECOURT, 1910",,,sold,5000,6000,USD,Primary,Primary,Violin
+,,2025-05-30,129,,"A VIOLIN, MIRECOURT, WORKSHOP OF HONORÉ DERAZEY, c. 1870",,,sold,2500,3000,USD,Primary,Primary,Violin
+,,2025-05-30,130,Joseph Nicolas Fils,"A VIOLIN BY JOSEPH NICOLAS fils, MIRECOURT, c. 1830",,,sold,2750,3245,USD,Primary,Primary,Violin
+,,2025-05-30,132,Paul Kessler,"A VIOLIN BY PAUL KESSLER, MARKNEUKIRCHEN, c. 1903",,,sold,3500,4130,USD,Primary,Primary,Violin
+,,2025-05-30,133,,"A VIOLIN, MITTENWALD, MID 18th CENTURY",,,sold,5000,5900,USD,Primary,Primary,Violin
+,,2025-05-30,134,Jenny Bailly,"A VIOLIN BY JENNY BAILLY, PARIS, c. 1910",,,sold,5000,6000,USD,Primary,Primary,Violin
 ,,2025-05-30,137,"Longiaru, Giovanni",,,,sold,,2950,USD,Primary,Primary,Violin
-,,2025-05-30,138,"Sgarbi, Giuseppe",,,,sold,,10200,USD,Primary,Primary,Small Violin
-,,2025-05-30,139,"Pilar, Vladimir",,,,sold,,4720,USD,Primary,Primary,Violin
+,,2025-05-30,138,Giuseppe Sgarbi,"A SMALL-SIZED VIOLIN BY GIUSEPPE SGARBI, MODENA, 1887",,,sold,8500,10200,USD,Primary,Primary,Small Violin
+,,2025-05-30,139,Vladimir Pilar,"A VIOLIN BY VLADIMIR PILAR, HRADEC KRÁLOVÉ, 1995",,,sold,4000,4720,USD,Primary,Primary,Violin
 ,,2025-05-30,140,Perry & Wilkinson Firm,,,,sold,,4200,USD,Primary,Primary,Violin
-,,2025-05-30,141,,"Caussin, Nicolas",,,sold,,4800,USD,Secondary,Cross-checked,Violin
-,,2025-05-30,142,"Ardoli, Massimo",,,,sold,,4800,USD,Primary,Primary,Violin
-,,2025-05-30,144,,"Dieudonné, Amédée",,,sold,,6000,USD,Secondary,Cross-checked,Violin
-,,2025-05-30,146,"Lanaro, Umberto",,,,sold,,6600,USD,Primary,Primary,Violin
-,,2025-05-30,148,"Conia, Stefano",,,,sold,,10200,USD,Primary,Primary,Violin
-,,2025-05-30,150,"Poller, Anton II",,,,sold,,6490,USD,Primary,Primary,Violin
+,,2025-05-30,141,Nicolas Caussin,"A VIOLIN BY NICOLAS CAUSSIN, NEUFCHATEAU, c. 1850",,,sold,4000,4800,USD,Primary,Primary,Violin
+,,2025-05-30,142,Massimo Ardoli,"A VIOLIN BY MASSIMO ARDOLI, CREMONA, 1985",,,sold,4000,4800,USD,Primary,Primary,Violin
+,,2025-05-30,143,Paul Bailly,"A VIOLIN, PROBABLY BY PAUL BAILLY, PARIS, c. 1890",,,sold,5000,6000,USD,Primary,Primary,Violin
+,,2025-05-30,144,Amédée Dieudonné,"A VIOLIN BY AMÉDÉE DIEUDONNÉ, MIRECOURT, 1937",,,sold,5000,6000,USD,Primary,Primary,Violin
+,,2025-05-30,146,Umberto Lanaro,"A VIOLIN BY UMBERTO LANARO, PADUA, 1964",,,sold,5500,6600,USD,Primary,Primary,Violin
+,,2025-05-30,148,Stefano Conia,"A VIOLIN BY STEFANO CONIA, CREMONA, 1973",,,sold,8500,10200,USD,Primary,Primary,Violin
+,,2025-05-30,149,Thomas Meuwissen,"A VIOLIN BY THOMAS MEUWISSEN, BRUSSELS, 2002",,,sold,7000,8400,USD,Primary,Primary,Violin
+,,2025-05-30,150,Anton Poller Ii,"A VIOLIN BY ANTON POLLER II, VIENNA, 1925",,,sold,5500,6490,USD,Primary,Primary,Violin
+,,2025-05-30,151,,"A VIOLIN, ALBANI FAMILY, BOLZANO, MID 18th CENTURY",,,sold,7000,8400,USD,Primary,Primary,Violin
 ,,2025-05-30,152,"Knorr, Paul",,,,sold,,11210,USD,Primary,Primary,Violin
-,,2025-05-30,153,"Vettori, Carlo",,,,sold,,10200,USD,Primary,Primary,Violin
+,,2025-05-30,153,Carlo Vettori,"A VIOLIN BY CARLO VETTORI, FLORENCE, 2000",,,sold,8500,10200,USD,Primary,Primary,Violin
 ,,2025-05-30,154,,"Daoglio, Mario",,,sold,,5310,USD,Secondary,Cross-checked,Violin
-,,2025-05-30,157,"Matsuda, Tetsuo",,,,sold,,20400,USD,Primary,Primary,Violin
-,,2025-05-30,158,,"Lee, Tschu Ho",,,sold,,10030,USD,Secondary,Cross-checked,Violin
-,,2025-05-30,159,"Hesketh, Thomas Earle",,,,sold,,9600,USD,Primary,Primary,Violin
-,,2025-05-30,160,"Wulme-Hudson, George",,,,sold,,28800,USD,Primary,Primary,Violin
-,,2025-05-30,163,,"Westerlund, Peter",,,sold,,18000,USD,Secondary,Cross-checked,Violin
-,,2025-05-30,165,"Gamberini, Claudio",,,,sold,,24780,USD,Primary,Primary,Violin
-,,2025-05-30,166,,"Collin-Mézin, Charles Jean-Baptiste père",,,sold,,16800,USD,Secondary,Cross-checked,Violin
-,,2025-05-30,168,,"Hill & Sons, W. E. Firm",,,sold,,14160,USD,Secondary,Cross-checked,Violin
-,,2025-05-30,169,"Morano, Arnaldo",,,,sold,,19200,USD,Primary,Primary,Violin
-,,2025-05-30,175,"Candi, Oreste",,,,sold,,18000,USD,Primary,Primary,Violin
-,,2025-05-30,178,"Gotti, Anselmo",,,,sold,,25960,USD,Primary,Primary,Violin
-,,2025-05-30,179,,Curtin & Alf,,,sold,,57000,USD,Secondary,Cross-checked,Violin
+,,2025-05-30,155,Leopold Widhalm Ii,"A VIOLIN BY LEOPOLD WIDHALM II, NÜRNBERG, 1793",,,sold,8500,10200,USD,Primary,Primary,Violin
+,,2025-05-30,157,Tetsuo Matsuda,"A VIOLIN BY TETSUO MATSUDA, BARRINGTON, 2013",,,sold,17000,20400,USD,Primary,Primary,Violin
+,,2025-05-30,158,Tschu Ho Lee,"A VIOLIN BY TSCHU HO LEE, CHICAGO, 2010",,,sold,8500,10030,USD,Primary,Primary,Violin
+,,2025-05-30,159,Thomas Earle Hesketh,"A VIOLIN BY THOMAS EARLE HESKETH, MANCHESTER, 1938",,,sold,8000,9600,USD,Primary,Primary,Violin
+,,2025-05-30,160,George Wulme-Hudson,"A VIOLIN BY GEORGE WULME-HUDSON, LONDON, c. 1937",,,sold,24000,28800,USD,Primary,Primary,Violin
+,,2025-05-30,163,Peter Westerlund,"A VIOLIN BY PETER WESTERLUND, NORBERG, 2007",,,sold,15000,18000,USD,Primary,Primary,Violin
+,,2025-05-30,165,Claudio Gamberini,"A VIOLIN BY CLAUDIO GAMBERINI, BOLOGNA, c. 1925",,,sold,21000,24780,USD,Primary,Primary,Violin
+,,2025-05-30,166,Jean-Baptiste Collin-Mezin Père,"A VIOLIN BY JEAN-BAPTISTE COLLIN-MEZIN père, PARIS, 1897",,,sold,14000,16800,USD,Primary,Primary,Violin
+,,2025-05-30,167,,"A VIOLIN, LATE 19th CENTURY, ATTRIBUTED TO FRANCESCO VERZELLA",,,sold,12000,14400,USD,Primary,Primary,Violin
+,,2025-05-30,168,W. E. Hill & Sons,"A VIOLIN BY W. E. HILL & SONS, LONDON, 1911",,,sold,12000,14160,USD,Primary,Primary,Violin
+,,2025-05-30,169,Arnaldo Morano,"A VIOLIN BY ARNALDO MORANO, TURIN, 1960",,,sold,16000,19200,USD,Primary,Primary,Violin
+,,2025-05-30,171,,"A VIOLIN, EARLY 19th CENTURY, ASCRIBED TO THE LUPOT SCHOOL",,,sold,15000,17700,USD,Primary,Primary,Violin
+,,2025-05-30,172,,"A VIOLIN, MID 20th CENTURY, ASCRIBED TO ROMEO ANTONIAZZI",,,sold,30000,35400,USD,Primary,Primary,Violin
+,,2025-05-30,174,,"A VIOLIN, c. 1900, ASCRIBED TO GIUSEPPE FIORINI",,,sold,18000,21600,USD,Primary,Primary,Violin
+,,2025-05-30,175,Oreste Candi,"A VIOLIN BY ORESTE CANDI, GENOA, 1916",,,sold,15000,18000,USD,Primary,Primary,Violin
+,,2025-05-30,176,,"A VIOLIN, LATE 18th CENTURY, VENETIAN SCHOOL",,,sold,20000,23600,USD,Primary,Primary,Violin
+,,2025-05-30,177,,"A VIOLIN, MID 18th CENTURY, ASCRIBED TO GIACOMO ZANOLI",,,sold,20000,23600,USD,Primary,Primary,Violin
+,,2025-05-30,178,Anselmo Gotti,"A VIOLIN BY ANSELMO GOTTI, FERRARA, 1922",,,sold,22000,25960,USD,Primary,Primary,Violin
+,,2025-05-30,179,Joseph Curtin & Gregg Alf,"A VIOLIN BY JOSEPH CURTIN & GREGG ALF, ANN ARBOR, 1991",,,sold,47500,57000,USD,Primary,Primary,Violin
 ,,2025-05-30,180,,"Bernardel, Auguste Sébastien Philippe père",,,sold,,24780,USD,Secondary,Cross-checked,Violin
-,,2025-05-30,181,,"Sderci, Igino",,,sold,,33000,USD,Secondary,Cross-checked,Violin
-,,2025-05-30,182,,"Morassi, Gio Battista",,,sold,,45000,USD,Secondary,Cross-checked,Violin
-,,2025-05-30,186,"Zanoli, Giacomo",,,,sold,,59000,USD,Primary,Primary,Violin
-,,2025-05-30,188,"Lupot, Nicolas",,,,sold,,118000,USD,Primary,Primary,Violin
+,,2025-05-30,181,Igino Sderci,"A VIOLIN BY IGINO SDERCI, FLORENCE, 1950",,,sold,27500,33000,USD,Primary,Primary,Violin
+,,2025-05-30,182,Giovanni Battista Morassi,"A VIOLIN BY GIOVANNI BATTISTA MORASSI, CREMONA, 1984",,,sold,37500,45000,USD,Primary,Primary,Violin
+,,2025-05-30,184,,"A VIOLIN, LATE 18th CENTURY, VINACCIA FAMILY",,,sold,30000,35400,USD,Primary,Primary,Violin
+,,2025-05-30,186,Giacomo Zanoli,"A VIOLIN BY GIACOMO ZANOLI, VERONA, c. 1750-1760",,,sold,50000,59000,USD,Primary,Primary,Violin
+,,2025-05-30,187,,"A VIOLIN, MID 18th CENTURY, ASCRIBED TO CARLO ANTONIO TESTORE",,,sold,55000,64900,USD,Primary,Primary,Violin
+,,2025-05-30,188,Nicolas Lupot,"A VIOLIN BY NICOLAS LUPOT, PARIS, c. 1813",,,sold,100000,118000,USD,Primary,Primary,Violin
 ,,2025-05-30,189,"Guarneri, Pietro of Mantua",,,,sold,,129800,USD,Primary,Primary,Violin
-,,2025-05-30,190,"Guadagnini, Giuseppe I",,,,sold,,156000,USD,Primary,Primary,Violin
-,,2025-05-30,191,"Guadagnini, Giovanni Battista",,,,sold,,944000,USD,Primary,Primary,Violin
+,,2025-05-30,190,Giuseppe Guadagnini I,"A VIOLIN BY GIUSEPPE GUADAGNINI I, COMO, c. 1781",,,sold,130000,156000,USD,Primary,Primary,Violin
+,,2025-05-30,191,Giovanni Battista Guadagnini,"A VIOLIN BY GIOVANNI BATTISTA GUADAGNINI, CREMONA, 1758",,,sold,800000,944000,USD,Primary,Primary,Violin

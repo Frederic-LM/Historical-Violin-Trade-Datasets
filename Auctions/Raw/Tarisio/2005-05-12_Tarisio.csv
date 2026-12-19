@@ -1,76 +1,11 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
-,,2005-05-12,17,"Lanini, Alfred Eugene",,,,sold,,1610,USD,Primary,Primary,Violin
-,,2005-05-12,32,"Herclik, Frantisek",,,,sold,,1955,USD,Primary,Primary,Violin
-,,2005-05-12,37,"Laberte, Marc André Joseph",,,,sold,,4025,USD,Primary,Primary,Violin
-,,2005-05-12,39,"Hidy, László",,,,sold,,2300,USD,Primary,Primary,Violin
-,,2005-05-12,42,"Millis, George E.",,,,sold,,1035,USD,Primary,Primary,Violin
-,,2005-05-12,43,"Kaye, Joseph",,,,sold,,1150,USD,Primary,Primary,Violin
-,,2005-05-12,44,"Atchley, Earsel Vivian",,,,sold,,1380,USD,Primary,Primary,Violin
-,,2005-05-12,48,"Rief, Anton",,,,sold,,2875,USD,Primary,Primary,Violin
-,,2005-05-12,50,"Collin-Mézin, Charles fils",,,,sold,,3450,USD,Primary,Primary,Violin
-,,2005-05-12,53,"Baracchi, Lanfranco",,,,sold,,5175,USD,Primary,Primary,Violin
-,,2005-05-12,54,"Derazey, Honoré (Jean-Joseph)",,,,sold,,4025,USD,Primary,Primary,Violin
-,,2005-05-12,55,"Mougenot, Léon Victor",,,,sold,,2875,USD,Primary,Primary,Violin
 ,,2005-05-12,57,,Ernst Heinrich (I) Roth,,,sold,,3358,GBP,Secondary,Secondary,Violin
-,,2005-05-12,69,"Beebe, Byron",,,,sold,,2300,USD,Primary,Primary,Violin
-,,2005-05-12,71,"Roth, Ernst Heinrich",,,,sold,,1840,USD,Primary,Primary,Violin
-,,2005-05-12,73,"Orlando, Salvatore",,,,sold,,2070,USD,Primary,Primary,Violin
-,,2005-05-12,74,"Catcheside, Thomas",,,,sold,,2530,USD,Primary,Primary,Violin
-,,2005-05-12,76,"Glass, Johann",,,,sold,,4313,USD,Primary,Primary,Violin
-,,2005-05-12,81,"Français, Lucien",,,,sold,,5175,USD,Primary,Primary,Violin
-,,2005-05-12,83,"Mougenot, Léon Victor",,,,sold,,2875,USD,Primary,Primary,Violin
-,,2005-05-12,85,"Peternella, Jago",,,,sold,,8050,USD,Primary,Primary,Violin
-,,2005-05-12,86,"Pulpaneck, Fritz",,,,sold,,4888,USD,Primary,Primary,Violin
 ,,2005-05-12,87,,MIGGE OTTO,,,sold,,4887,USD,Secondary,Secondary,Violin
 ,,2005-05-12,89,,SEIFERT & GROSSMAN,,,sold,,2875,USD,Secondary,Secondary,Violin
-,,2005-05-12,90,"Berger, Karl August",,,,sold,,3450,USD,Primary,Primary,Violin
-,,2005-05-12,91,"Dieudonné, Amédée",,,,sold,,4600,USD,Primary,Primary,Violin
-,,2005-05-12,92,"Richardson, Arthur",,,,sold,,4025,USD,Primary,Primary,Violin
-,,2005-05-12,93,"Smith, Thomas",,,,sold,,5750,USD,Primary,Primary,Violin
-,,2005-05-12,95,"Darche, Hilaire",,,,sold,,6900,USD,Primary,Primary,Violin
-,,2005-05-12,96,"Poirson, Elophe",,,,sold,,8050,USD,Primary,Primary,Violin
-,,2005-05-12,97,"Bissolotti, Francesco",,,,sold,,16100,USD,Primary,Primary,Violin
-,,2005-05-12,99,"Gemünder, George I",,,,sold,,11500,USD,Primary,Primary,Violin
-,,2005-05-12,110,"Fischer, Albert William",,,,sold,,403,USD,Primary,Primary,Violin Bow
 ,,2005-05-12,115,,ASHMEED RALPH,,,sold,,690,USD,Secondary,Secondary,Violin Bow
-,,2005-05-12,118,"Martin, Jean-Joseph",,,,sold,,1150,USD,Primary,Primary,Violin Bow
-,,2005-05-12,119,"Rau, August",,,,sold,,1380,USD,Primary,Primary,Violin Bow
-,,2005-05-12,127,"Colas, Prosper",,,,sold,,690,USD,Primary,Primary,Violin Bow
-,,2005-05-12,132,"Paulus, Günter A.",,,,sold,,978,USD,Primary,Primary,Violin Bow
-,,2005-05-12,139,"Fischer, Herman",,,,sold,,805,USD,Primary,Primary,Violin Bow
-,,2005-05-12,140,"Lotte, François",,,,sold,,1093,USD,Primary,Primary,Violin Bow
-,,2005-05-12,143,"Wanka, Herbert",,,,sold,,1495,USD,Primary,Primary,Violin Bow
-,,2005-05-12,145,"Molineux, Pierre",,,,sold,,2070,USD,Primary,Primary,Violin Bow
-,,2005-05-12,147,"Voirin, François Nicolas",,,,sold,,920,USD,Primary,Primary,Violin Bow
-,,2005-05-12,151,"Morizot, Louis Joseph père",,,,sold,,1150,USD,Primary,Primary,Violin Bow
-,,2005-05-12,152,"Panizzi, Giovanni Battista",,,,sold,,1725,USD,Primary,Primary,Violin Bow
-,,2005-05-12,153,"Morizot, Louis frères",,,,sold,,1495,USD,Primary,Primary,Violin Bow
-,,2005-05-12,154,"Hoyer, Otto A.",,,,sold,,1610,USD,Primary,Primary,Violin Bow
-,,2005-05-12,155,"Hill & Sons, W. E. Firm",,,,sold,,1150,USD,Primary,Primary,Violin Bow
-,,2005-05-12,156,"Hill & Sons, W. E. Firm",,,,sold,,2415,USD,Primary,Primary,Violin Bow
-,,2005-05-12,157,"Hill & Sons, W. E. Firm",,,,sold,,3450,USD,Primary,Primary,Violin Bow
 ,,2005-05-12,158,,BISHOP EDGAR,,,sold,,3737,USD,Secondary,Secondary,Violin Bow
-,,2005-05-12,159,"Pajeot, Louis Simon",,,,sold,,3335,USD,Primary,Primary,Violin Bow
-,,2005-05-12,160,"Fétique, Victor François",,,,sold,,5750,USD,Primary,Primary,Violin Bow
-,,2005-05-12,173,"Vuillaume, Nicolas III",,,,sold,,6900,USD,Primary,Primary,Violin
-,,2005-05-12,175,"Morizot, Louis Joseph père",,,,sold,,748,USD,Primary,Primary,Cello Bow
-,,2005-05-12,176,"Bolander, John Alfred II",,,,sold,,173,USD,Primary,Primary,Viola Bow
-,,2005-05-12,178,"Grünke, Richard",,,,sold,,1035,USD,Primary,Primary,Viola Bow
-,,2005-05-12,180,"Taylor, Malcolm",,,,sold,,1725,USD,Primary,Primary,Viola Bow
-,,2005-05-12,183,"Lapierre, Marcel Charles",,,,sold,,2300,USD,Primary,Primary,Viola Bow
-,,2005-05-12,184,"Lapierre, Marcel Charles",,,,sold,,3450,USD,Primary,Primary,Viola Bow
-,,2005-05-12,187,"Bultitude, Arthur Richard",,,,sold,,4600,USD,Primary,Primary,Viola Bow
 ,,2005-05-12,188,,JOHNSTON WILLIAM GRIEVE,,,sold,,5500,USD,Secondary,Secondary,Viola Bow
-,,2005-05-12,189,"Gaiani, Romano",,,,sold,,1380,USD,Primary,Primary,Viola
-,,2005-05-12,190,"Soelen, J. N. van",,,,sold,,1380,USD,Primary,Primary,Viola
-,,2005-05-12,196,"Coggin, James Radford",,,,sold,,4025,USD,Primary,Primary,Viola
-,,2005-05-12,198,"Richardson, Arthur",,,,sold,,4600,USD,Primary,Primary,Viola
-,,2005-05-12,199,"Walker, John Harold",,,,sold,,5463,USD,Primary,Primary,Viola
-,,2005-05-12,200,"Hanson, H. R.",,,,sold,,4600,USD,Primary,Primary,Viola
 ,,2005-05-12,203,,Otello Bignami,,,sold,,2290,GBP,Secondary,Secondary,Viola
-,,2005-05-12,204,"Lanaro, Umberto",,,,sold,,6325,USD,Primary,Primary,Viola
-,,2005-05-12,206,"Sderci, Luciano",,,,sold,,5463,USD,Primary,Primary,Viola
-,,2005-05-12,208,"Peresson, Sergio",,,,sold,,13800,USD,Primary,Primary,Viola
 ,,2005-05-12,213,"Winkler, Franz",,,,sold,,1150,USD,Primary,Primary,Violin Bow
 ,,2005-05-12,218,"Lotte, Roger François",,,,sold,,1610,USD,Primary,Primary,Violin Bow
 ,,2005-05-12,220,"Thomassin, Victor",,,,sold,,3450,USD,Primary,Primary,Violin Bow

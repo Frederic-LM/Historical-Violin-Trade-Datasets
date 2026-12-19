@@ -28,7 +28,7 @@ order. The Bernard Millant collection sales (own lot numbers) are files of their
 | status | sold; unsold ("NV", no price, "non vendu"); "sold, price not published" ("sur demande"); empty: the lot is in the list or catalogue but not in a results document |
 | hammer | the price where the document gives the hammer ("adjudication", "prix marteau") |
 | price_with_fees | the price where the document gives it with the buyer's fees ("montant net", "TTC") |
-| currency | EUR |
+| currency | FRF (French francs) for the sales up to December 2001, EUR from 2002 |
 
 Each price is in one of the two columns, as the document prints it; a few sales print some days with fees and others
 without (Dec 2020, Nov 2021).
@@ -38,9 +38,11 @@ Buyer's fees, % of the hammer, incl. VAT, from the house's conditions of sale an
 
 | Sales | Buyer's fees |
 |---|---|
-| up to Dec 2013 | 23.92 % (20 % + VAT 19.6 %) |
+| Aug 1995 – Mar 2000 | 10.854 % (9 % + VAT 20.6 % on it; the house's catalogues) |
+| Apr 2000 – Dec 2001 | 10.764 % (9 % + VAT 19.6 % on it) |
+| euro sales up to Dec 2013 | 23.92 % (20 % + VAT 19.6 %) |
 | Jan 2014 – May 2023 | 24 % (20 % + VAT 20 %) |
-| Nov 2023 – June 2026 | 25 % |
+| Nov 2023 – Dec 2026 | 25 % |
 
 Buyers bidding through Interenchères pay its own fee on top (1.5 % + VAT for advance bids; some prices with fees show
 hammer x 1.276, i.e. 3 % + VAT). Seller's commission: 12 % + VAT, the house's terms since the reform of French
@@ -48,6 +50,17 @@ auctions (2002); before, the commissaires-priseurs' state tariff, 7 % + VAT (dec
 
 ## Notes
 Sales with no results document (list or catalogue only): no price, status empty.
+1995-2002: the house's catalogues, from printed copies (typed), in French francs to 2001 (the estimates as printed,
+in the short form of the time: "1.5/2.000" = 1 500 / 2 000 francs). Three sales also have the house's printed price
+list (lot and hammer, in francs; the list does not name the currency): 30 November 1996 (lots 394-601 only, the
+list's first page is missing), 5 December 1998 and 3 June 2000 (Saturday). A catalogue lot within the list's lot
+numbers and not on it says `status` = unsold (not in the house's price list); a lot on the list and not in the typed
+catalogue has no text. 31 May 1997: the hammers written by hand in the copy at the sale (a witness's note,
+`price_source` Secondary). Until December 2026 these files said EUR, gave no price from the price lists and read
+estimates such as "1.5/2.000" as 1 / 5; three files of this folder were other houses' catalogues and are now in
+their own folders (15 May 1994: `Millon-Apollium/`, 27 March 2008: `Giafferi/`, 2 April 2012: `Artcurial/`).
+1 December 2026: the house's sale page on interencheres.com, saved after the sale (233 lots sold, hammer; the 151
+unsold lots are not in the file); no results are held for 2 and 3 December 2026.
 Bernard Millant collections I (29 Nov 2017), II (5 Dec 2018) and III (27 Nov 2019): the house's results documents
 (I: the author's copy; II and III: on interencheres.com, read 9 Nov 2026), `title` = their short line, `description` =
 the catalogue's text. A catalogue lot missing from the results says `status` = unsold (not in the house's results).
@@ -64,7 +77,7 @@ Nov 2017: on 6 lots the price is printed at the end of the lot text; written in 
 
 ## Secondary files (`_snd`)
 `<date>_Vichy-Encheres[_<sale number>]_snd.csv` (and `<date>_Vichy-Encheres_press.csv` for the press): lots of this house that the house's own
-documents do not give (48 files, 879 lots). One file per sale: when we hold the house's own file of a sale, its secondary
+documents do not give (35 files, 515 lots). One file per sale: when we hold the house's own file of a sale, its secondary
 information is in that file (a price on the house's lot, `price_source` Secondary or Cross-checked; a lot the house's
 file lacks as a line with `text_source` Secondary) and there is no `_snd` file for that sale.
 They come from secondary sources, such as published compilations of auction results and the author's notes, and from

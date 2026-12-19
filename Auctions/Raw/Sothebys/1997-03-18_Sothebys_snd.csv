@@ -1,6 +1,6 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
 ,,1997-03-18,2,,"Blondelet, Hugues Emile",,,sold,,1380,GBP,Secondary,Cross-checked,Violin
-,,1997-03-18,5,,"Glass, Franz Johann",,,sold,,1380,GBP,Secondary,Secondary,Violin
+,,1997-03-18,5,,"Glass, Franz Johann",,,sold,,1380,GBP,Secondary,Cross-checked,Violin
 ,,1997-03-18,10,,"Collin-Mézin, Charles Jean-Baptiste III",,,sold,,1840,GBP,Secondary,Cross-checked,Violin
 ,,1997-03-18,11,,"Caussin, François",,,sold,,5290,GBP,Secondary,Cross-checked,Violin
 ,,1997-03-18,12,,"Homolka, Emanuel Adam",,,sold,,4370,GBP,Secondary,Cross-checked,Violin
@@ -10,7 +10,7 @@
 ,,1997-03-18,19,,"Pollastri, Gaetano",,,sold,,8050,GBP,Secondary,Cross-checked,Violin
 ,,1997-03-18,22,,"Hellmer, Johann Georg",,,sold,,1610,GBP,Secondary,Cross-checked,Violin
 ,,1997-03-18,24,,"Kempter, Andreas",,,sold,,2990,GBP,Secondary,Cross-checked,Violin
-,,1997-03-18,26,,"Capela, Antonio",,,sold,,4370,GBP,Secondary,Secondary,Violin
+,,1997-03-18,26,,"Capela, Antonio",,,sold,,4370,GBP,Secondary,Cross-checked,Violin
 ,,1997-03-18,28,,"Giamberini, Simeone",,,sold,,10350,GBP,Secondary,Cross-checked,Violin
 ,,1997-03-18,29,,"Chappuy, Nicolas Augustin",,,sold,,1150,GBP,Secondary,Cross-checked,Violin
 ,,1997-03-18,30,,"Cuypers, Johannes Theodorus",,,sold,,17250,GBP,Secondary,Cross-checked,Violin
@@ -81,7 +81,7 @@
 ,,1997-03-18,212,,"Rau, August",,,sold,,713,GBP,Secondary,Cross-checked,Violin Bow
 ,,1997-03-18,215,,"Hill & Sons, W. E. Firm",,,sold,,1725,GBP,Secondary,Secondary,Violin Bow
 ,,1997-03-18,216,,"Vuillaume, Jean-Baptiste",,,sold,,3795,GBP,Secondary,Cross-checked,Violin Bow
-,,1997-03-18,217,,"Hill & Sons, W. E. Firm",,,sold,,1380,GBP,Secondary,Secondary,Violin Bow
+,,1997-03-18,217,,"Hill & Sons, W. E. Firm",,,sold,,1380,GBP,Secondary,Cross-checked,Violin Bow
 ,,1997-03-18,218,,"Thibouville-Lamy, Jérôme Firm",,,sold,,747,GBP,Secondary,Cross-checked,Violin Bow
 ,,1997-03-18,220,,"Dölling, Heinz",,,sold,,805,GBP,Secondary,Cross-checked,Violin Bow
 ,,1997-03-18,244,,"Tubbs, James",,,sold,,862,GBP,Secondary,Cross-checked,Violin Bow
@@ -92,7 +92,7 @@
 ,,1997-03-18,252,,"Morizot, Louis Joseph père",,,sold,,2300,GBP,Secondary,Cross-checked,Violin Bow
 ,,1997-03-18,254,,"Tubbs, James",,,sold,,4370,GBP,Secondary,Cross-checked,Violin Bow
 ,,1997-03-18,255,,"Nürnberger, Karl Albert II",,,sold,,747,GBP,Secondary,Cross-checked,Violin Bow
-,,1997-03-18,256,,"Hill & Sons, W. E. Firm",,,sold,,1380,GBP,Secondary,Cross-checked,Violin Bow
+,,1997-03-18,256,,"Hill & Sons, W. E. Firm",,,sold,,1380,GBP,Secondary,Secondary,Violin Bow
 ,,1997-03-18,259,,"Pajeot, Louis Simon",,,sold,,920,GBP,Secondary,Cross-checked,Violin Bow
 ,,1997-03-18,263,,"Pfretzschner, Hermann Richard",,,sold,,2070,GBP,Secondary,Cross-checked,Violin Bow
 ,,1997-03-18,264,,"Lafleur, Joseph René",,,sold,,1092,GBP,Secondary,Cross-checked,Violin Bow
@@ -142,7 +142,7 @@
 ,,1997-03-18,428,,"Vuillaume, Jean-Baptiste",,,sold,,32200,GBP,Secondary,Cross-checked,Violin
 ,,1997-03-18,430,,"Dvorak, Jan Baptista",,,sold,,2530,GBP,Secondary,Cross-checked,Violin
 ,,1997-03-18,439,,"Fiorini, Paolo",,,sold,,667,GBP,Secondary,Cross-checked,Violin
-,,1997-03-18,440,,"Capela, Antonio",,,sold,,4370,GBP,Secondary,Cross-checked,Violin
+,,1997-03-18,440,,"Capela, Antonio",,,sold,,4370,GBP,Secondary,Secondary,Violin
 ,,1997-03-18,443,,"Zanoli, Francesco",,,sold,,1495,GBP,Secondary,Cross-checked,Violin
 ,,1997-03-18,444,,"Chipot-Vuillaume, Jean-Baptiste",,,sold,,977,GBP,Secondary,Cross-checked,Violin
 ,,1997-03-18,,,Charles Jean Baptiste Collin,,,sold,,1035,GBP,Secondary,Secondary,Violin

@@ -1,6 +1,6 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
 ,,2008-03-31,3,,"Dollenz, Giovanni",,,sold,,9375,EUR,Secondary,Cross-checked,Violin
-,,2008-03-31,25,,Bazin Family,,,sold,,860,EUR,Secondary,Secondary,Violin Bow
+,,2008-03-31,25,,Bazin Family,,,sold,,860,EUR,Secondary,Cross-checked,Violin Bow
 ,,2008-03-31,27,,"Millant, Jean-Jacques",,,sold,,5313,EUR,Secondary,Cross-checked,Violin Bow
 ,,2008-03-31,40,,"Pfretzschner, Wilhelm August",,,sold,,469,EUR,Secondary,Cross-checked,Violin Bow
 ,,2008-03-31,51,,"Wörle, Johann Paul",,,sold,,4375,EUR,Secondary,Cross-checked,Violin

@@ -1,11 +1,79 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
+,,1993-07-01,2,,FORSTER WILLIAM III,,,sold,,1610,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,4,,GOULDING & CO.,,,sold,,805,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,6,,COLIN JEAN-BAPTISTE,,,sold,,805,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,7,,AUDINOT NESTOR,,,sold,,5405,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,8,,DEGANI GIULIO,,,sold,,12075,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,12,,ROBINSON WILLIAM,,,sold,,1610,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,16,,VUILLAUME JEAN-BAPTISTE,,,sold,,7475,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,17,,PIATTELLINI GASPARO,,,sold,,16100,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,22,,PROKOP LADISLAV II,,,sold,,1285,GBP,Secondary,Secondary,Violin
 ,,1993-07-01,24,,GUEDON-MOUGENOT FELIX,,,sold,,832,GBP,Secondary,Secondary,Violin
-,,1993-07-01,30,,Paul Bailly,,,sold,,2760,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,29,,KLOZ SEBASTIAN II,,,sold,,2415,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,30,,BAILLY PAUL,,,sold,,2760,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,34,,CAPELA ANTONIO,,,sold,,4140,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,40,,CLOTELLE H.,,,sold,,1035,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,44,,COLLIN-MEZIN CHARLES JEAN BAPTISTE,,,sold,,1150,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,45,,BAILLY PAUL,,,sold,,1955,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,59,,MORASSI GIOBATTA,,,sold,,5175,GBP,Secondary,Cross-checked,Viola
+,,1993-07-01,65,,KLOZ GEORG,,,sold,,8050,GBP,Secondary,Cross-checked,Cello
+,,1993-07-01,66,,WITHERS GEORGE & SONS,,,sold,,2530,GBP,Secondary,Cross-checked,Cello
+,,1993-07-01,73,,COLLIN-MEZIN CHARLES JEAN BAPTISTE,,,sold,,1150,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,75,,STEFANINI GIUSEPPE,,,sold,,2760,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,79,,ANTONIAZZI ROMEO,,,sold,,20700,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,80,,POLLASTRI AUGUSTO,,,sold,,17250,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,82,,WILKINSON JOHN,,,sold,,2990,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,85,,AUDINOT NESTOR,,,sold,,6785,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,87,,STEFANINI GIUSEPPE,,,sold,,5290,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,91,,BISIACH LEANDRO I,,,sold,,28750,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,92,,DE ZORZI VALENTINO,,,sold,,6900,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,96,,SPIDLEN FRANTISEK,,,sold,,8280,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,97,,ORNATI GIUSEPPE,,,sold,,23000,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,98,,CANDI CESARE,,,sold,,12650,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,106,,LECHI ANTONIO,,,sold,,1495,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,109,,BISIACH GIACOMO & LEANDRO II,,,sold,,12650,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,110,,HILL W. E. & SONS,,,sold,,529,GBP,Secondary,Cross-checked,Violin Bow
+,,1993-07-01,114,,GAND & BERNARDEL,,,sold,,1610,GBP,Secondary,Cross-checked,Violin Bow
+,,1993-07-01,120,,OUCHARD EMILE AUGUSTE,,,sold,,2070,GBP,Secondary,Cross-checked,Cello Bow
+,,1993-07-01,122,,VOIRIN FRANCOIS NICOLAS,,,sold,,2760,GBP,Secondary,Cross-checked,Violin Bow
+,,1993-07-01,123,,HILL W. E. & SONS,,,sold,,1265,GBP,Secondary,Cross-checked,Cello Bow
+,,1993-07-01,124,,HILL W. E. & SONS,,,sold,,747,GBP,Secondary,Cross-checked,Cello Bow
+,,1993-07-01,126,,SARTORY EUGENE,,,sold,,5750,GBP,Secondary,Cross-checked,Violin Bow
+,,1993-07-01,127,,VIGNERON ANDRE',,,sold,,2415,GBP,Secondary,Cross-checked,Violin Bow
+,,1993-07-01,128,,BAZIN CHARLES,,,sold,,2300,GBP,Secondary,Cross-checked,Violin Bow
+,,1993-07-01,132,,HILL W. E. & SONS,,,sold,,920,GBP,Secondary,Cross-checked,Cello Bow
+,,1993-07-01,134,,HILL W. E. & SONS,,,sold,,1380,GBP,Secondary,Cross-checked,Violin Bow
+,,1993-07-01,135,,THOMA ARTHUR,,,sold,,713,GBP,Secondary,Cross-checked,Cello Bow
+,,1993-07-01,138,,HILL W. E. & SONS,,,sold,,2415,GBP,Secondary,Cross-checked,Violin Bow
+,,1993-07-01,139,,DODD EDWARD,,,sold,,2760,GBP,Secondary,Cross-checked,Violin Bow
 ,,1993-07-01,142,,DODD JAMES,,,sold,,3680,GBP,Secondary,Secondary,Violin Bow
 ,,1993-07-01,143,,CANDI CESARE,,,sold,,2070,GBP,Secondary,Secondary,Violin Bow
+,,1993-07-01,144,,HILL W. E. & SONS,,,sold,,690,GBP,Secondary,Cross-checked,Violin Bow
+,,1993-07-01,145,,VAN DER MEER KAREL,,,sold,,805,GBP,Secondary,Cross-checked,Cello Bow
+,,1993-07-01,147,,HILL W. E. & SONS,,,sold,,2185,GBP,Secondary,Cross-checked,Violin Bow
+,,1993-07-01,148,,REICHEL AUGUST,,,sold,,575,GBP,Secondary,Cross-checked,Viola Bow
 ,,1993-07-01,150,,BRYANT PERCIVAL WILFRED,,,sold,,575,GBP,Secondary,Secondary,Viola Bow
-,,1993-07-01,155,,CLARE HARRY,,,sold,,690,GBP,Secondary,Secondary,Viola
+,,1993-07-01,152,,RUBIO DAVID JOSEPH,,,sold,,2645,GBP,Secondary,Cross-checked,Viola
+,,1993-07-01,155,,CLARE HARRY,,,sold,,690,GBP,Secondary,Cross-checked,Viola
+,,1993-07-01,156,,LAMB JOHN,,,sold,,402,GBP,Secondary,Cross-checked,Viola
+,,1993-07-01,171,,BECKMAN SVEN,,,sold,,1840,GBP,Secondary,Cross-checked,Cello
+,,1993-07-01,177,,NORMAN BARAK,,,sold,,14375,GBP,Secondary,Cross-checked,Cello
+,,1993-07-01,179,,AIRETON EDMUND,,,sold,,8625,GBP,Secondary,Cross-checked,Cello
 ,,1993-07-01,180,,SHAW JOHN,,,sold,,2530,GBP,Secondary,Secondary,Violin
+,,1993-07-01,183,,HEL PIERRE JEAN HENRI,,,sold,,12650,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,185,,VUILLAUME JEAN-BAPTISTE,,,sold,,18400,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,188,,CELIONATUS GIOVANNI FRANCESCO,,,sold,,34500,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,189,,GUADAGNINI GIUSEPPE,,,sold,,91700,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,190,,LUPOT NICOLAS,,,sold,,31050,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,192,,GAGLIANO FERDINANDO,,,sold,,32200,GBP,Secondary,Cross-checked,Violin
+,,1993-07-01,193,,PFRETZSCHNER HERMANN RICHARD,,,sold,,1840,GBP,Secondary,Cross-checked,Violin Bow
+,,1993-07-01,200,,NUERNBERGER FRANZ ALBERT,,,sold,,920,GBP,Secondary,Cross-checked,Violin Bow
 ,,1993-07-01,203,,VUILLAUME JEAN-BAPTISTE,,,sold,,2300,GBP,Secondary,Secondary,Cello Bow
 ,,1993-07-01,204,,PANORMO LOUIS,,,sold,,2185,GBP,Secondary,Secondary,Violin Bow
+,,1993-07-01,205,,REICHEL AUGUST,,,sold,,402,GBP,Secondary,Cross-checked,Violin Bow
+,,1993-07-01,206,,VIGNERON ANDRE',,,sold,,3680,GBP,Secondary,Cross-checked,Violin Bow
+,,1993-07-01,208,,SARTORY EUGENE,,,sold,,4600,GBP,Secondary,Cross-checked,Cello Bow
 ,,1993-07-01,213,,LOTTE FRANCOIS,,,sold,,1265,GBP,Secondary,Secondary,Cello Bow
+,,1993-07-01,217,,SARTORY EUGENE,,,sold,,8050,GBP,Secondary,Cross-checked,Viola Bow
+,,1993-07-01,219,,MAIRE NICOLAS,,,sold,,3220,GBP,Secondary,Cross-checked,Cello Bow
+,,1993-07-01,220,,GAGLIANO GIUSEPPE,,,sold,,28750,GBP,Secondary,Cross-checked,Violin

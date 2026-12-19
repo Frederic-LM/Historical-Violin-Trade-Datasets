@@ -1,4 +1,10 @@
-# Giafferi: secondary files
+# Giafferi (Paris)
+
+## Files
+`2008-03-27_Giafferi.csv`: the house's catalogue of its sale "Instruments de Musique" of Thursday 27 March 2008, from
+a printed copy (typed): every lot of the violin family, the house's text and estimate, in French. No results: the
+house's prices of that sale are not known (`status` and prices empty). Until December 2026 this file was published by
+mistake in the Vichy folder.
 
 
 ## About the house

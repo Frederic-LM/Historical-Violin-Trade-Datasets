@@ -1,0 +1,25 @@
+﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
+,,2000-05-11,OB 2,"Finkel, Siegfried",,,,sold,,1100,USD,Primary,Primary,Violin Bow
+,,2000-05-11,OB 7,"Tubbs, James",,,,sold,,9900,USD,Primary,Primary,Viola Bow
+,,2000-05-11,OB 8,"Finkel, Siegfried",,,,sold,,1320,USD,Primary,Primary,Viola Bow
+,,2000-05-11,OV 13,"Smillie, Alexander",,,,sold,,4400,USD,Primary,Primary,Violin
+,,2000-05-11,OV 14,"Darche, Charles Claude François",,,,sold,,4015,USD,Primary,Primary,Violin
+,,2000-05-11,OV 17,"Dieudonné, Amédée",,,,sold,,4345,USD,Primary,Primary,Violin
+,,2000-05-11,OV 20,"Betts, John I",,,,sold,,2750,USD,Primary,Primary,Violin
+,,2000-05-11,OV 21,"Berger, Karl August",,,,sold,,4125,USD,Primary,Primary,Violin
+,,2000-05-11,OV 23,"Hull, John Justus",,,,sold,,3850,USD,Primary,Primary,Violin
+,,2000-05-11,OV 24,"Roth, Ernst Heinrich",,,,sold,,3795,USD,Primary,Primary,Violin
+,,2000-05-11,OV 28,"Laberte, Marc André Joseph",,,,sold,,2200,USD,Primary,Primary,Violin
+,,2000-05-11,OV 31,"Mougenot, Léon Victor",,,,sold,,2420,USD,Primary,Primary,Violin
+,,2000-05-11,OV 32,"Collin-Mézin, Charles Jean-Baptiste père",,,,sold,,2640,USD,Primary,Primary,Violin
+,,2000-05-11,OV 33,"Beuscher, Paul",,,,sold,,3245,USD,Primary,Primary,Violin
+,,2000-05-11,OV 36,"Collin-Mézin, Charles fils",,,,sold,,1870,USD,Primary,Primary,Violin
+,,2000-05-11,OV 41,"Lavest, Jules",,,,sold,,2530,USD,Primary,Primary,Violin
+,,2000-05-11,OV 42,"Farley, Charles Emery",,,,sold,,1100,USD,Primary,Primary,Violin
+,,2000-05-11,OV 43,"Deblaye, Albert",,,,sold,,1925,USD,Primary,Primary,Violin
+,,2000-05-11,OV 46,"Monnig, Curt",,,,sold,,1705,USD,Primary,Primary,Violin
+,,2000-05-11,OV 47,"Deblaye, Albert",,,,sold,,2200,USD,Primary,Primary,Violin
+,,2000-05-11,OV 48,"Grandjon, Jules Joseph",,,,sold,,990,USD,Primary,Primary,Violin
+,,2000-05-11,OVAC 1,"Banks, James",,,,sold,,6325,USD,Primary,Primary,Viola
+,,2000-05-11,OVAC 2,"Zach, Carl",,,,sold,,4950,USD,Primary,Primary,Viola
+,,2000-05-11,OVAC 4,"Jacquot, Charles",,,,sold,,24200,USD,Primary,Primary,Cello

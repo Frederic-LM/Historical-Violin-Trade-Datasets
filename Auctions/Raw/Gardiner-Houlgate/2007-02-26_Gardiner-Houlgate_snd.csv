@@ -1,7 +1,7 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
 ,,2007-02-26,1,,Neuner & Hornsteiner,,,sold,,306,GBP,Secondary,Cross-checked,Violin
 ,,2007-02-26,10,,"Whitmarsh, Emanuel",,,sold,,2235,GBP,Secondary,Cross-checked,Violin
-,,2007-02-26,12,,"Withers, George Thomas Henry",,,sold,,5411,GBP,Secondary,Secondary,Violin
+,,2007-02-26,12,,"Withers, George Thomas Henry",,,sold,,5411,GBP,Secondary,Cross-checked,Violin
 ,,2007-02-26,17,,"Ardern, Job",,,sold,,1035,GBP,Secondary,Cross-checked,Violin
 ,,2007-02-26,20,,"Pyne, George",,,sold,,800,GBP,Secondary,Cross-checked,Violin
 ,,2007-02-26,30,,Neuner & Hornsteiner,,,sold,,212,GBP,Secondary,Cross-checked,Violin

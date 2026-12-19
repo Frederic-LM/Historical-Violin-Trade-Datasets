@@ -1,113 +1,113 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
-,,1996-11-10,39,,"Degani, Eugenio",,,sold,,59700,USD,Secondary,Cross-checked,Cello
-,,1996-11-10,44,,Emile Auguste Ouchard,,,sold,,6621,GBP,Secondary,Secondary,Cello Bow
-,,1996-11-10,45,,"Piernot, Marie Louis",,,sold,,1725,USD,Secondary,Cross-checked,Cello Bow
-,,1996-11-10,46,,"Nürnberger, Albert",,,sold,,2415,USD,Secondary,Cross-checked,Cello Bow
-,,1996-11-10,50,,"Pfretzschner, Hermann Richard",,,sold,,489,USD,Secondary,Cross-checked,Cello Bow
+,,1996-11-10,39,,DEGANI EUGENIO,,,sold,,59700,USD,Secondary,Cross-checked,Cello
+,,1996-11-10,44,,OUCHARD ÉMILE A.,,,sold,,10925,USD,Secondary,Cross-checked,Cello Bow
+,,1996-11-10,45,,PIERNOT MARIE LOUIS,,,sold,,1725,USD,Secondary,Secondary,Cello Bow
+,,1996-11-10,46,,NÜRNBERGER CARL (ALBERT),,,sold,,2415,USD,Secondary,Secondary,Cello Bow
+,,1996-11-10,50,,PFRETZSCHNER HERMANN RICHARD,,,sold,,489,USD,Secondary,Secondary,Cello Bow
 ,,1996-11-10,52,,WERNER ERNST,,,sold,,1380,USD,Secondary,Cross-checked,Cello Bow
-,,1996-11-10,53,,"Voirin, François Nicolas",,,sold,,7188,USD,Secondary,Cross-checked,Cello Bow
-,,1996-11-10,54,,"Sartory, Eugène Nicolas",,,sold,,21850,USD,Secondary,Cross-checked,Violin Bow
+,,1996-11-10,53,,VOIRIN FRANÇOIS NICOLAS,,,sold,,7187,USD,Secondary,Cross-checked,Cello Bow
+,,1996-11-10,54,,SARTORY EUGÈNE,,,sold,,21850,USD,Secondary,Cross-checked,Violin Bow
 ,,1996-11-10,55,,OUCHARD ÉMILE A.,,,sold,,4887,USD,Secondary,Cross-checked,Violin Bow
 ,,1996-11-10,56,,"Bernardel, Léon",,,sold,,4025,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,58,,"Hill & Sons, W. E. Firm",,,sold,,3335,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,60,,"Vigneron, Joseph Arthur père",,,sold,,10925,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,61,,"Pfretzschner, Hermann Richard",,,sold,,1092,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,65,,"Hill & Sons, W. E. Firm",,,sold,,1380,USD,Secondary,Cross-checked,Cello Bow
-,,1996-11-10,66,,"Sartory, Eugène Nicolas",,,sold,,10925,USD,Secondary,Cross-checked,Cello Bow
+,,1996-11-10,58,,HILL W. E. & SONS,,,sold,,3335,USD,Secondary,Secondary,Violin Bow
+,,1996-11-10,60,,VIGNERON JOSEPH ARTHUR,,,sold,,10925,USD,Secondary,Cross-checked,Violin Bow
+,,1996-11-10,61,,PFRETZSCHNER HERMANN RICHARD,,,sold,,1092,USD,Secondary,Cross-checked,Violin Bow
+,,1996-11-10,65,,HILL W. E. & SONS,,,sold,,1380,USD,Secondary,Cross-checked,Cello Bow
+,,1996-11-10,66,,SARTORY EUGÈNE,,,sold,,10925,USD,Secondary,Secondary,Cello Bow
 ,,1996-11-10,67,,"Darte, Jean-Auguste",,,sold,,2990,USD,Secondary,Cross-checked,Cello Bow
-,,1996-11-10,68,,"Vuillaume, Jean-Baptiste",,,sold,,4312,USD,Secondary,Cross-checked,Cello Bow
-,,1996-11-10,73,,"Bazin, Charles Nicolas",,,sold,,2875,USD,Secondary,Cross-checked,Cello Bow
+,,1996-11-10,68,,VUILLAUME JEAN-BAPTISTE,,,sold,,4312,USD,Secondary,Cross-checked,Cello Bow
+,,1996-11-10,73,,BAZIN CHARLES NICOLAS,,,sold,,2875,USD,Secondary,Cross-checked,Cello Bow
 ,,1996-11-10,77,,"Hel, Pierre Joseph",,,sold,,1092,USD,Secondary,Cross-checked,Cello Bow
-,,1996-11-10,78,,"Wilson, Garner",,,sold,,1150,USD,Secondary,Cross-checked,Cello Bow
-,,1996-11-10,79,,"Penzel, Emil Max",,,sold,,1035,USD,Secondary,Cross-checked,Cello Bow
-,,1996-11-10,80,,"Nürnberger, Albert",,,sold,,805,USD,Secondary,Cross-checked,Cello Bow
-,,1996-11-10,83,,"Muncher, Romedio",,,sold,,6900,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,84,,"Kun, Joseph",,,sold,,2645,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,92,,"Knopf, Heinrich (Henry) Richard",,,sold,,2530,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,93,,"Roth, Ernst Heinrich",,,sold,,3105,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,95,,"Tarr, William",,,sold,,2415,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,97,,"Tecchler, David",,,sold,,10350,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,100,,"Bedocchi, Mario",,,sold,,10350,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,103,,"Knopf, Heinrich (Henry) Richard",,,sold,,1725,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,106,,"Clemens, Robert",,,sold,,1380,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,107,,"Alf, Gregg",,,sold,,9200,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,108,,"Klotz, Georg Karl II",,,sold,,3910,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,108A,,"Geissenhof, Franz",,,sold,,2530,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,109,,"Johnson, John",,,sold,,4025,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,112,,"Stefanini, Giuseppe",,,sold,,6900,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,115,,"Johnson, John",,,sold,,920,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,116,,"Wulme-Hudson, George",,,sold,,7475,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,117,,"Arassi, Enzo",,,sold,,5175,USD,Secondary,Cross-checked,Viola
-,,1996-11-10,119,,"Heberlein, Carl August",,,sold,,2875,USD,Secondary,Cross-checked,Viola
-,,1996-11-10,120,,"Ferroni, Fernandino",,,sold,,3450,USD,Secondary,Cross-checked,Viola
-,,1996-11-10,123,,"Goss, Walter Solon",,,sold,,1955,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,125,,"Amighetti, Claudio",,,sold,,5750,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,126,,"Carcassi, Lorenzo & Tomaso",,,sold,,37950,USD,Secondary,Cross-checked,Small Violin
-,,1996-11-10,131,,"Čermak, Josef Antonin",,,sold,,3220,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,134,,Justin Victor Diter,,,sold,,3833,GBP,Secondary,Secondary,Violin
+,,1996-11-10,78,,WILSON GARNER,,,sold,,1150,USD,Secondary,Cross-checked,Cello Bow
+,,1996-11-10,79,,PENZEL E. M.,,,sold,,1035,USD,Secondary,Cross-checked,Cello Bow
+,,1996-11-10,80,,NÜRNBERGER CARL (ALBERT),,,sold,,805,USD,Secondary,Secondary,Cello Bow
+,,1996-11-10,83,,MUNCHER ROMEDIO,,,sold,,6900,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,84,,KUN JOSEPH,,,sold,,2645,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,92,,KNOPF HENRY RICHARD,,,sold,,2530,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,93,,ROTH ERNST HEINRICH,,,sold,,3105,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,95,,TARR WILLIAM,,,sold,,2415,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,97,,TECCHLER DAVID,,,sold,,10350,USD,Secondary,Secondary,Violin
+,,1996-11-10,100,,BEDOCCHI MARIO,,,sold,,10350,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,103,,KNOPF HENRY RICHARD,,,sold,,1725,USD,Secondary,Secondary,Violin
+,,1996-11-10,106,,CLEMENS ROBERT,,,sold,,1380,USD,Secondary,Secondary,Violin
+,,1996-11-10,107,,ALF GREGG T.,,,sold,,9200,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,108,,KLOZ GEORG,,,sold,,3910,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,108A,,GEISSENHOF FRANZ,,,sold,,2530,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,109,,JOHNSON JOHN,,,sold,,4025,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,112,,STEFANINI GIUSEPPE,,,sold,,6900,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,115,,JOHNSON JOHN,,,sold,,920,USD,Secondary,Secondary,Violin
+,,1996-11-10,116,,WULME-HUDSON GEORGE,,,sold,,7475,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,117,,ARASSI ENZO,,,sold,,5175,USD,Secondary,Cross-checked,Viola
+,,1996-11-10,119,,HEBERLEIN CARL AUGUST,,,sold,,2875,USD,Secondary,Cross-checked,Viola
+,,1996-11-10,120,,FERRONI FERNANDO,,,sold,,3450,USD,Secondary,Cross-checked,Viola
+,,1996-11-10,123,,GOSS WALTER SOLON,,,sold,,1955,USD,Secondary,Secondary,Violin
+,,1996-11-10,125,,AMIGHETTI CLAUDIO,,,sold,,5750,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,126,,CARCASSI LORENZO & TOMMASO,,,sold,,37950,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,131,,CERMAK JOSEF ANTONIN,,,sold,,3220,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,134,,DITER JUSTIN,,,sold,,6325,USD,Secondary,Cross-checked,Violin
 ,,1996-11-10,135,,Kloz Family,,,sold,,1265,USD,Secondary,Secondary,Violin
-,,1996-11-10,136,,"Geissenhof, Franz",,,sold,,3450,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,146,,"Tóth, Johannes (János)",,,sold,,2990,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,136,,GEISSENHOF FRANZ,,,sold,,3450,USD,Secondary,Secondary,Violin
+,,1996-11-10,146,,TOTH JOANNES,,,sold,,2990,USD,Secondary,Cross-checked,Violin
 ,,1996-11-10,148,,OUCHARD ÉMILE A.,,,sold,,5175,USD,Secondary,Cross-checked,Violin Bow
 ,,1996-11-10,151,,Silvestre & Maucotel,,,sold,,1725,USD,Secondary,Cross-checked,Violin Bow
 ,,1996-11-10,152,,"Bernardel, Gustave Adolphe",,,sold,,3680,USD,Secondary,Cross-checked,Violin Bow
 ,,1996-11-10,153,,"Bernardel, Léon",,,sold,,2530,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,155,,"Taylor, Malcolm",,,sold,,805,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,156,,"Schuster, Adolf Curt",,,sold,,978,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,157,,Bazin Family,,,sold,,1955,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,158,,"Nürnberger, Albert",,,sold,,978,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,161,,"Grünke, Richard",,,sold,,1495,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,166,,"Voirin, François Nicolas",,,sold,,5462,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,168,,"Lamy, Alfred dit neveu",,,sold,,5750,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,169,,"Dölling, Heinz",,,sold,,920,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,170,,"Bazin, Charles Louis",,,sold,,2530,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,172,,"Morizot, Louis Joseph père",,,sold,,2875,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,173,,"Nürnberger, Albert",,,sold,,1150,USD,Secondary,Cross-checked,Violin Bow
+,,1996-11-10,155,,TAYLOR MALCOM M.,,,sold,,805,USD,Secondary,Secondary,Violin Bow
+,,1996-11-10,156,,SCHUSTER ADOLF CURT,,,sold,,977,USD,Secondary,Secondary,Violin Bow
+,,1996-11-10,157,,BAZIN CHARLES,,,sold,,1955,USD,Secondary,Cross-checked,Violin Bow
+,,1996-11-10,158,,NÜRNBERGER CARL (ALBERT),,,sold,,977,USD,Secondary,Secondary,Violin Bow
+,,1996-11-10,161,,GRÜNKE RICHARD,,,sold,,1495,USD,Secondary,Secondary,Violin Bow
+,,1996-11-10,166,,VOIRIN FRANÇOIS NICOLAS,,,sold,,5462,USD,Secondary,Secondary,Violin Bow
+,,1996-11-10,168,,LAMY ALFRED JOSEPH,,,sold,,5750,USD,Secondary,Secondary,Violin Bow
+,,1996-11-10,169,,DÖLLING HEINZ,,,sold,,920,USD,Secondary,Secondary,Violin Bow
+,,1996-11-10,170,,BAZIN LOUIS,,,sold,,2530,USD,Secondary,Secondary,Violin Bow
+,,1996-11-10,172,,MORIZOT LOUIS,,,sold,,2875,USD,Secondary,Cross-checked,Violin Bow
+,,1996-11-10,173,,NÜRNBERGER CARL (ALBERT),,,sold,,1150,USD,Secondary,Cross-checked,Violin Bow
 ,,1996-11-10,174,,"Gotz, Conrad",,,sold,,1092,USD,Secondary,Secondary,Violin Bow
-,,1996-11-10,175,,"Weichold, Richard",,,sold,,978,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,178,,"Husson, Charles Claude II",,,sold,,1955,USD,Secondary,Cross-checked,Violin Bow
+,,1996-11-10,175,,WEICHOLD RICHARD,,,sold,,977,USD,Secondary,Cross-checked,Violin Bow
+,,1996-11-10,178,,HUSSON CHARLES CLAUDE,,,sold,,1955,USD,Secondary,Secondary,Violin Bow
 ,,1996-11-10,179,,"Nürnberger, Albert",,,sold,,2975,USD,Secondary,Cross-checked,Viola Bow
 ,,1996-11-10,181,,Hart & Son,,,sold,,1610,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,184,,"Penzel, Emil Max",,,sold,,862,USD,Secondary,Cross-checked,Violin Bow
+,,1996-11-10,184,,PENZEL E. M.,,,sold,,862,USD,Secondary,Secondary,Violin Bow
 ,,1996-11-10,185,,"Langonet, Eugene",,,sold,,1955,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,188,,"Fétique, Victor François",,,sold,,2990,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,189,,"Dodd, John I",,,sold,,1610,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,190,,"Bazin, Charles Nicolas",,,sold,,1610,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,192,,"Morizot, Louis Joseph père",,,sold,,1955,USD,Secondary,Cross-checked,Violin Bow
+,,1996-11-10,188,,FÉTIQUE VICTOR,,,sold,,2990,USD,Secondary,Secondary,Violin Bow
+,,1996-11-10,189,,DODD JOHN,,,sold,,1610,USD,Secondary,Cross-checked,Violin Bow
+,,1996-11-10,190,,BAZIN CHARLES NICOLAS,,,sold,,1610,USD,Secondary,Cross-checked,Violin Bow
+,,1996-11-10,192,,MORIZOT LOUIS,,,sold,,1955,USD,Secondary,Cross-checked,Violin Bow
 ,,1996-11-10,200,,SCHUSTER WILHELM R.,,,sold,,805,USD,Secondary,Secondary,Violin Bow
 ,,1996-11-10,207,,MOINIER A.,,,sold,,1265,USD,Secondary,Cross-checked,Viola Bow
-,,1996-11-10,210,,"Florentin, Nicolas",,,sold,,1380,USD,Secondary,Cross-checked,Viola
-,,1996-11-10,263,,"Lapierre, Marcel Charles",,,sold,,2875,USD,Secondary,Cross-checked,Bass Bow
-,,1996-11-10,265,,"Lapierre, Marcel Charles",,,sold,,1840,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,266,,"Nürnberger, Albert",,,sold,,1265,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,267,,"Weichold, Richard",,,sold,,748,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,269,,"Hoyer, Otto A.",,,sold,,1150,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,273,,"Nürnberger, Albert",,,sold,,1150,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,277,,"Gerome, Roger",,,sold,,1380,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,279,,"Nürnberger, Albert",,,sold,,288,USD,Secondary,Cross-checked,Violin Bow
-,,1996-11-10,300,,"Voigt, Arnold",,,sold,,1610,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,304,,"Cunault, Georges",,,sold,,1840,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,306,,"Juzek, Jan (John)",,,sold,,1840,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,329,,"Friedrich, John",,,sold,,1265,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,210,,FLORENTIN N.,,,sold,,1380,USD,Secondary,Secondary,Viola
+,,1996-11-10,263,,LAPIERRE MARCEL,,,sold,,2875,USD,Secondary,Cross-checked,Bass Bow
+,,1996-11-10,265,,LAPIERRE MARCEL,,,sold,,1840,USD,Secondary,Secondary,Violin Bow
+,,1996-11-10,266,,NÜRNBERGER CARL (ALBERT),,,sold,,1265,USD,Secondary,Cross-checked,Violin Bow
+,,1996-11-10,267,,WEICHOLD RICHARD,,,sold,,747,USD,Secondary,Cross-checked,Violin Bow
+,,1996-11-10,269,,HOYER OTTO A.,,,sold,,1150,USD,Secondary,Secondary,Violin Bow
+,,1996-11-10,273,,NÜRNBERGER CARL (ALBERT),,,sold,,1150,USD,Secondary,Secondary,Violin Bow
+,,1996-11-10,277,,GÉRÔME ROGER,,,sold,,1380,USD,Secondary,Cross-checked,Violin Bow
+,,1996-11-10,279,,NÜRNBERGER CARL (ALBERT),,,sold,,287,USD,Secondary,Secondary,Violin Bow
+,,1996-11-10,290,,WILKANOWSKI W.,,,sold,,460,USD,Secondary,Secondary,Violin
+,,1996-11-10,300,,VOIGHT ARNOLD,,,sold,,1610,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,304,,CUNAULT GEORGES,,,sold,,1840,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,306,,JUZEK JOHN,,,sold,,1840,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,329,,FRIEDRICH JOHN & BROTHERS,,,sold,,1265,USD,Secondary,Cross-checked,Violin
 ,,1996-11-10,335,,HOWARD CLARK,,,sold,,1725,USD,Secondary,Cross-checked,Violin
 ,,1996-11-10,337,,MC COY E.,,,sold,,287,USD,Secondary,Secondary,Violin
-,,1996-11-10,339,,"White, Nehemiah",,,sold,,805,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,344,,"Wilkanowski, William",,,sold,,460,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,346,,"Knedler, Vilmos",,,sold,,920,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,339,,WHITE NEHEMIAH,,,sold,,805,USD,Secondary,Secondary,Violin
+,,1996-11-10,346,,KNEDLER VILMOS,,,sold,,920,USD,Secondary,Secondary,Violin
 ,,1996-11-10,348,,"Friedrich, John",,,sold,,805,USD,Secondary,Secondary,Violin
 ,,1996-11-10,359,,PAULUS BERTHOLD,,,sold,,1092,USD,Secondary,Secondary,Violin
-,,1996-11-10,368,,"Hamm, Johann Gottfried",,,sold,,1150,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,370,,"Roth, Ernst Heinrich",,,sold,,546,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,371,,"Farley, Charles Emery",,,sold,,1265,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,376,,"Ricard, Alexander",,,sold,,920,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,368,,HAMM JOHANN GOTTFRIED,,,sold,,1150,USD,Secondary,Secondary,Violin
+,,1996-11-10,370,,ROTH ERNST HEINRICH,,,sold,,546,USD,Secondary,Secondary,Violin
+,,1996-11-10,371,,FARLEY CHARLES E.,,,sold,,1265,USD,Secondary,Secondary,Violin
+,,1996-11-10,376,,RICARD ALEXANDER,,,sold,,920,USD,Secondary,Secondary,Violin
 ,,1996-11-10,380,,GRANDJON PERE,,,sold,,1495,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,387,,"Conia, Stefano",,,sold,,4600,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,389,,"Franot, Patrix",,,sold,,1380,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,391,,Harold Henderson,,,sold,,1464,GBP,Secondary,Secondary,Violin
-,,1996-11-10,392,,"Tweedale, Charles L.",,,sold,,805,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,393,,"Juzek, Jan (John)",,,sold,,1955,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,402,,"Derazey, Justin Amedée",,,sold,,3220,USD,Secondary,Cross-checked,Violin
-,,1996-11-10,412,,"Carlisle, James Reynold",,,sold,,3450,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,387,,CONIA STEFANO,,,sold,,4600,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,389,,FRANOT PATRIX,,,sold,,1380,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,391,,HENDERSON HARNOLD A.,,,sold,,2415,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,392,,TWEEDAL CHARLES L.,,,sold,,805,USD,Secondary,Secondary,Violin
+,,1996-11-10,393,,JUZEK JOHN,,,sold,,1955,USD,Secondary,Secondary,Violin
+,,1996-11-10,402,,DERAZEY JUSTIN,,,sold,,3220,USD,Secondary,Cross-checked,Violin
+,,1996-11-10,412,,CARLISLE JAMES R.,,,sold,,3450,USD,Secondary,Cross-checked,Violin
 ,,1996-11-10,413,,"Thompson, Charles & Samuel",,,sold,,1495,USD,Secondary,Cross-checked,Violin
 ,,1996-11-10,,,"Tournier, Joseph A.",,,sold,,1955,USD,Secondary,Secondary,Cello Bow
 ,,1996-11-10,,,"Tournier, Joseph Alexis",,,sold,,2530,USD,Secondary,Secondary,Violin Bow

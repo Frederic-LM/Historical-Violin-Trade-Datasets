@@ -33,7 +33,7 @@
 ,,2011-10-04,66,,"Henry, Joseph",,,sold,,30000,GBP,Secondary,Cross-checked,Violin Bow
 ,,2011-10-04,75,,"Landolfi, Carlo Ferdinando",,,sold,,49250,GBP,Secondary,Cross-checked,Viola
 ,,2011-10-04,82,,"Mougenot, Georges",,,sold,,5625,GBP,Secondary,Cross-checked,Violin
-,,2011-10-04,88,,"Fagnola, Annibalotto",,,sold,,46850,GBP,Secondary,Secondary,Violin
+,,2011-10-04,88,,"Fagnola, Annibalotto",,,sold,,46850,GBP,Secondary,Cross-checked,Violin
 ,,2011-10-04,89,,"Derazey, Justin Amedée",,,sold,,3500,GBP,Secondary,Cross-checked,Violin
 ,,2011-10-04,96,,"Silvestre, Pierre",,,sold,,49250,GBP,Secondary,Cross-checked,Violin
 ,,2011-10-04,97,,"Siega, Iginio",,,sold,,7500,GBP,Secondary,Cross-checked,Violin
@@ -43,7 +43,7 @@
 ,,2011-10-04,104,,"Serdet, Paul",,,sold,,6875,GBP,Secondary,Cross-checked,Violin
 ,,2011-10-04,106,,"Parker, Daniel",,,sold,,9375,GBP,Secondary,Cross-checked,Violin
 ,,2011-10-04,107,,"Cortese, Andrea",,,sold,,6875,GBP,Secondary,Cross-checked,Violin
-,,2011-10-04,111,,"Dodd, James II",,,sold,,2750,GBP,Secondary,Secondary,Violin Bow
+,,2011-10-04,111,,"Dodd, James II",,,sold,,2750,GBP,Secondary,Cross-checked,Violin Bow
 ,,2011-10-04,112,,"Dodd, James II",,,sold,,1875,GBP,Secondary,Cross-checked,Violin Bow
 ,,2011-10-04,114,,"Millant, Jean-Jacques",,,sold,,10000,GBP,Secondary,Cross-checked,Violin Bow
 ,,2011-10-04,115,,"Hill & Sons, W. E. Firm",,,sold,,2750,GBP,Secondary,Cross-checked,Violin Bow
@@ -63,7 +63,7 @@
 ,,2011-10-04,165,,"Piccagliani, Armando",,,sold,,18750,GBP,Secondary,Cross-checked,Cello
 ,,2011-10-04,166,,"Kennedy, Thomas",,,sold,,27500,GBP,Secondary,Secondary,Cello
 ,,2011-10-04,167,,"Stadlmann, Michael Ignaz",,,sold,,9375,GBP,Secondary,Cross-checked,Cello
-,,2011-10-04,177,,"Collin-Mézin, Charles Jean-Baptiste père",,,sold,,6875,GBP,Secondary,Secondary,Cello
+,,2011-10-04,177,,"Collin-Mézin, Charles Jean-Baptiste père",,,sold,,6875,GBP,Secondary,Cross-checked,Cello
 ,,2011-10-04,178,,"Hill, Lockey",,,sold,,27500,GBP,Secondary,Cross-checked,Cello
 ,,2011-10-04,180,,"Fendt, Bernard Simon II",,,sold,,18750,GBP,Secondary,Cross-checked,Cello
 ,,2011-10-04,184,,"Grancino, Giovanni Battista I",,,sold,,121250,GBP,Secondary,Cross-checked,Cello
@@ -83,5 +83,5 @@
 ,,2011-10-04,244,,"Carcassi, Vincenzo",,,sold,,9375,GBP,Secondary,Cross-checked,Violin
 ,,2011-10-04,246,,"Gragnani, Antonio",,,sold,,58850,GBP,Secondary,Cross-checked,Violin
 ,,2011-10-04,251,,"Vuillaume, Jean-Baptiste",,,sold,,103250,GBP,Secondary,Cross-checked,Violin
-,,2011-10-04,253,,"Cuypers, Johannes Francis",,,sold,,27500,GBP,Secondary,Secondary,Violin
+,,2011-10-04,253,,"Cuypers, Johannes Francis",,,sold,,27500,GBP,Secondary,Cross-checked,Violin
 ,,2011-10-04,254,,"Rogeri, Giovanni Battista",,,sold,,337250,GBP,Secondary,Cross-checked,Violin

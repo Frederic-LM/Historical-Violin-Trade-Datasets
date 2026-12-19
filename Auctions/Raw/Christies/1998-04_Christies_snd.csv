@@ -1,11 +1,11 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
-,,,2,,"Hill & Sons, W. E. Firm",,,sold,,1380,GBP,Secondary,Secondary,Violin Bow
+,,,2,,"Hill & Sons, W. E. Firm",,,sold,,1380,GBP,Secondary,Cross-checked,Violin Bow
 ,,,3,,"Möller, Max Sr.",,,sold,,1150,GBP,Secondary,Cross-checked,Viola Bow
 ,,,5,,"Nürnberger, Albert",,,sold,,920,GBP,Secondary,Cross-checked,Violin Bow
-,,,9,,"Hill & Sons, W. E. Firm",,,sold,,1380,GBP,Secondary,Cross-checked,Violin Bow
+,,,9,,"Hill & Sons, W. E. Firm",,,sold,,1380,GBP,Secondary,Secondary,Violin Bow
 ,,,16,,"Morizot, Louis Joseph père",,,sold,,977,GBP,Secondary,Secondary,Violin Bow
 ,,,22,,"Tubbs, James",,,sold,,552,GBP,Secondary,Secondary,Viola Bow
-,,,23,,"Fétique, Victor François",,,sold,,805,GBP,Secondary,Secondary,Viola Bow
+,,,23,,"Fétique, Victor François",,,sold,,805,GBP,Secondary,Cross-checked,Viola Bow
 ,,,30,,"Lamy, Alfred dit neveu",,,sold,,2875,GBP,Secondary,Cross-checked,Violin Bow
 ,,,34,,"Watson, William D.",,,sold,,805,GBP,Secondary,Cross-checked,Violin Bow
 ,,,35,,"Morizot, Louis Joseph père",,,sold,,805,GBP,Secondary,Cross-checked,Cello Bow

@@ -1,11 +1,15 @@
 # Artcurial (Paris)
 
-Artcurial, Paris. One sale here: 16 December 2025, a sale of a single lot, the violin by Giuseppe Guarneri "del Gesù",
-circa 1727-1730.
+Artcurial, Paris. Two files here: 16 December 2025, a sale of a single lot, the violin by Giuseppe Guarneri "del Gesù",
+circa 1727-1730; and the catalogue of 2 April 2012.
 
 ## Files
 `2025-12-16_Artcurial.csv`: the lot's heading and text from the house's lot page (in French), and the result the house
 published: EUR 2 314 800, price with fees.
+
+`2012-04-02_Artcurial.csv`: the house's catalogue of its sale of 2 April 2012, from a printed copy (typed): the lots of
+the violin family, text and estimate, in French; no results (`status` and prices empty). Until December 2026 this file
+was published by mistake in the Vichy folder.
 
 ## Fees
 From the catalogue's conditions of sale: buyer's premium 27 % + VAT up to EUR 850 000, 21 % + VAT from EUR 850 001 to

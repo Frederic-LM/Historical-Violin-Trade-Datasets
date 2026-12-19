@@ -50,6 +50,7 @@ Amati,Amati/2026-04-01_Amati.csv,,,2026-04-01,2026-04-01,,United Kingdom,GBP,Eng
 Amati,Amati/2026-06-24_Amati.csv,,,2026-06-24,2026-06-24,,United Kingdom,GBP,English,26,26,0,0,0,price with fees,Primary,Primary,
 Amati,Amati/2026-06-25_Amati.csv,,,2026-06-25,2026-06-25,,United Kingdom,GBP,English,31,31,0,0,0,price with fees,Primary,Primary,
 Amati,Amati/2026-07-29_Amati.csv,,,2026-07-29,2026-07-29,,United Kingdom,GBP,English,2,2,0,0,0,price with fees,Primary,Primary,
+Artcurial,Artcurial/2012-04-02_Artcurial.csv,,,2012-04-02,2012-04-02,,France,EUR,French,28,0,0,0,28,none,Primary,,"27 % + VAT up to EUR 850 000, 21 % + VAT to 6 000 000, 14.5 % + VAT above"
 Artcurial,Artcurial/2025-12-16_Artcurial.csv,,,2025-12-16,2025-12-16,,France,EUR,French,1,1,0,0,0,price with fees,Primary,Primary,"27 % + VAT up to EUR 850 000, 21 % + VAT to 6 000 000, 14.5 % + VAT above"
 Bonhams,Bonhams/2003-02-17_Bonhams_10051.csv,10051,Musical Instruments,2003-02-17,2003-02-17,,United Kingdom,GBP,English,229,159,63,7,0,hammer and price with fees,Primary,Primary,"17.5 % up to GBP 30 000, 10 % above"
 Bonhams,Bonhams/2003-03-10_Bonhams_10087.csv,10087,Fine Musical Instruments,2003-03-10,2003-03-10,,United Kingdom,GBP,English,319,195,118,6,0,hammer and price with fees,Primary,Primary,"17.5 % up to GBP 30 000, 10 % above"
@@ -112,7 +113,7 @@ Christies,Christies/1993-03-17_Christies_catalogue.csv,,Musical Instruments,1993
 Christies,Christies/2002-03-13_Christies_9343_prices.csv,9343,,2002-03-13,2002-03-13,,,GBP,English,144,142,0,2,0,hammer,,Primary,17.5 % (lots up to GBP 30 000)
 Christies,Christies/2007-10-12_Christies_1889.csv,1889,Fine Musical Instruments,2007-10-12,2007-10-12,New York,United States,USD,English,163,163,0,0,0,price with fees,Primary,Primary,"25 % up to USD 20 000, 20 % up to USD 500 000, 12 % above"
 Christies,Christies/2008-04-04_Christies_1982.csv,1982,Fine Musical Instruments,2008-04-04,2008-04-04,New York,United States,USD,English,171,171,0,0,0,price with fees,"Primary, Secondary","Primary, Secondary","25 % up to USD 20 000, 20 % up to USD 500 000, 12 % above"
-Christies,Christies/2008-10-10_Christies_2033.csv,2033,Fine Musical Instruments,2008-10-10,2008-10-10,New York,United States,USD,English,214,214,0,0,0,price with fees,"Primary, Secondary","Primary, Secondary","25 % up to USD 50 000, 20 % up to USD 1 000 000, 12 % above"
+Christies,Christies/2008-10-10_Christies_2033.csv,2033,Fine Musical Instruments,2008-10-10,2008-10-10,New York,United States,USD,English,214,214,0,0,0,price with fees,"Primary, Secondary","Cross-checked, Primary","25 % up to USD 50 000, 20 % up to USD 1 000 000, 12 % above"
 Christies,Christies/2009-04-03_Christies_2152.csv,2152,Fine Musical Instruments,2009-04-03,2009-04-03,New York,United States,USD,English,89,89,0,0,0,price with fees,Primary,Primary,"25 % up to USD 50 000, 20 % up to USD 1 000 000, 12 % above"
 Christies,Christies/2009-10-13_Christies_2204.csv,2204,Fine Musical Instruments,2009-10-13,2009-10-13,New York,United States,USD,English,295,295,0,0,0,price with fees,Primary,Primary,"25 % up to USD 50 000, 20 % up to USD 1 000 000, 12 % above"
 Christies,Christies/2010-04-28_Christies_2298.csv,2298,Fine Musical Instruments,2010-04-28,2010-04-28,New York,United States,USD,English,142,142,0,0,0,price with fees,Primary,Primary,"25 % up to USD 50 000, 20 % up to USD 1 000 000, 12 % above"
@@ -177,6 +178,8 @@ Gardiner-Houlgate,Gardiner-Houlgate/2026-03-31_Gardiner-Houlgate_73.csv,73,Fine 
 Gardiner-Houlgate,Gardiner-Houlgate/2026-06-12_Gardiner-Houlgate_75.csv,75,Musical Instruments,2026-06-12,2026-06-12,,United Kingdom,GBP,English,468,468,0,0,0,hammer,Primary,Primary,22 % + VAT on the premium
 Gardiner-Houlgate,Gardiner-Houlgate/2026-09-04_Gardiner-Houlgate_81.csv,81,The Jacqueline du Pré Collection Part II,2026-09-04,2026-09-04,,United Kingdom,GBP,English,114,114,0,0,0,hammer,Primary,Primary,22 % + VAT on the premium
 Gardiner-Houlgate,Gardiner-Houlgate/2026-09-11_Gardiner-Houlgate_78.csv,78,Musical Instruments,2026-09-11,2026-09-11,,United Kingdom,GBP,English,680,491,0,0,189,hammer,Primary,Primary,22 % + VAT on the premium
+Giafferi,Giafferi/2008-03-27_Giafferi.csv,,,2008-03-27,2008-03-27,,France,EUR,French,210,0,0,0,210,none,Primary,,
+Hotel-des-Ventes-du-Marais,Hotel-des-Ventes-du-Marais/2026-11-27_Hotel-des-Ventes-du-Marais.csv,693815,Instruments Du Quatuor Et Divers,2026-11-27,2026-11-27,,France,EUR,French,79,30,49,0,0,hammer,Primary,Primary,
 Ingles-Hayday,Ingles-Hayday/2020-10_Ingles-Hayday_1016.csv,1016,,2020-10,2020-10,,United Kingdom,GBP,English,188,139,46,0,0,price with fees,Primary,Primary,20 % + VAT on the premium
 Ingles-Hayday,Ingles-Hayday/2021-11_Ingles-Hayday_1018.csv,1018,,2021-11,2021-11,,United Kingdom,GBP,English,139,109,28,0,0,price with fees,Primary,Primary,20 % + VAT on the premium
 Ingles-Hayday,Ingles-Hayday/2022-03_Ingles-Hayday_1019.csv,1019,,2022-03,2022-03,,United Kingdom,GBP,English,150,122,28,0,0,price with fees,Primary,Primary,20 % + VAT on the premium
@@ -190,13 +193,14 @@ Ingles-Hayday,Ingles-Hayday/2025-03_Ingles-Hayday_1026.csv,1026,,2025-03,2025-03
 Ingles-Hayday,Ingles-Hayday/2025-10_Ingles-Hayday_1027.csv,1027,,2025-10,2025-10,,United Kingdom,GBP,English,252,148,103,0,0,price with fees,Primary,Primary,20 % + VAT on the premium
 Ingles-Hayday,Ingles-Hayday/2026-03_Ingles-Hayday_1028.csv,1028,,2026-03,2026-03,,United Kingdom,GBP,English,220,169,50,0,0,price with fees,Primary,Primary,20 % + VAT on the premium
 Ingles-Hayday,Ingles-Hayday/2026-10-27_Ingles-Hayday_1029.csv,1029,,2026-10-27,2026-10-27,,United Kingdom,GBP,English,212,208,0,0,0,price with fees,Primary,Primary,20 % + VAT on the premium
+Millon-Apollium,Millon-Apollium/1994-05-15_Millon-Apollium.csv,,,1994-05-15,1994-05-15,,France,FRF,French,132,15,0,0,117,price with fees,"Primary, Secondary","Cross-checked, Secondary",
 Millon-Apollium,Millon-Apollium/2022-11-30_Millon-Apollium.csv,,Instruments Du Quatuor,2022-11-30,2022-11-30,,France,EUR,French,117,117,0,0,0,hammer,Primary,Primary,
 Millon-Apollium,Millon-Apollium/2023-05-28_Millon-Apollium.csv,,Masters Instruments De Musique - Musicora,2023-05-28,2023-05-28,,France,EUR,French,42,42,0,0,0,hammer,Primary,Primary,
 Millon-Apollium,Millon-Apollium/2024-05-29_Millon-Apollium.csv,,,2024-05-29,2024-05-29,,France,EUR,French,45,45,0,0,0,hammer and price with fees,Primary,"Primary, Secondary",
 Millon-Apollium,Millon-Apollium/2024-12-06_Millon-Apollium.csv,,,2024-12-06,2024-12-06,,France,EUR,French,62,62,0,0,0,hammer,Primary,Primary,
 Millon-Apollium,Millon-Apollium/2025-06-05_Millon-Apollium.csv,,,2025-06-05,2025-06-05,,France,EUR,French,94,90,0,0,4,hammer,Primary,Primary,
 Millon-Apollium,Millon-Apollium/2025-11-25_Millon-Apollium.csv,,,2025-11-25,2025-11-25,,France,EUR,French,97,97,0,0,0,hammer,Primary,Primary,
-Millon-Apollium,Millon-Apollium/2026-05-29_Millon-Apollium.csv,,Instruments & Univers De La Musique,2026-05-29,2026-05-29,,France,EUR,French,117,114,0,0,3,hammer,Primary,Primary,
+Millon-Apollium,Millon-Apollium/2026-05-29_Millon-Apollium.csv,,Instruments & Univers De La Musique,2026-05-29,2026-05-29,,France,"EUR, GBP",French,117,116,0,0,1,hammer and price with fees,Primary,"Primary, Secondary",
 Phillips,Phillips/1975-05-01_Phillips_20239_prices.csv,20239,,1975-05-01,1975-05-01,,United Kingdom,GBP,English,181,181,0,0,0,hammer,,Primary,none: the buyer paid the hammer
 Phillips,Phillips/1975-06-05_Phillips_20278.csv,20278,Musical Instruments,1975-06-05,1975-06-05,,United Kingdom,GBP,English,270,253,2,0,0,hammer,Primary,Primary,none: the buyer paid the hammer
 Phillips,Phillips/1975-07-03_Phillips_20317.csv,20317,Musical Instruments,1975-07-03,1975-07-03,,United Kingdom,GBP,English,322,310,0,0,0,hammer,Primary,Primary,none: the buyer paid the hammer
@@ -264,7 +268,7 @@ Phillips,Phillips/1983-10-13_Phillips_24654.csv,24654,Musical Instruments,1983-1
 Phillips,Phillips/1983-11-17_Phillips_catalogue.csv,,Musical Instruments,1983-11-17,1983-11-17,,United Kingdom,GBP,English,210,1,0,0,209,price with fees,Primary,Secondary,10 % + VAT on the premium
 Phillips,Phillips/1983-12-15_Phillips_24763.csv,24763,Musical Instruments,1983-12-15,1983-12-15,,United Kingdom,GBP,English,202,181,0,0,0,hammer,Primary,Primary,10 % + VAT on the premium
 Phillips,Phillips/1984-01-19_Phillips_24796.csv,24796,Musical Instruments,1984-01-19,1984-01-19,,United Kingdom,GBP,English,209,201,0,0,0,hammer,Primary,Primary,10 % + VAT on the premium
-Phillips,Phillips/1984-03-01_Phillips_catalogue.csv,,Musical Instruments,1984-03-01,1984-03-01,,United Kingdom,GBP,English,180,32,0,0,148,price with fees,Primary,"Cross-checked, Secondary",10 % + VAT on the premium
+Phillips,Phillips/1984-03-01_Phillips_catalogue.csv,,Musical Instruments,1984-03-01,1984-03-01,,United Kingdom,GBP,English,180,42,0,0,138,price with fees,Primary,"Cross-checked, Secondary",10 % + VAT on the premium
 Phillips,Phillips/1984-03-29_Phillips_24905.csv,24905,Musical Instruments,1984-03-29,1984-03-29,,United Kingdom,GBP,English,202,189,0,0,0,hammer,Primary,Primary,10 % + VAT on the premium
 Phillips,Phillips/1984-05-10_Phillips_24967.csv,24967,Musical Instruments,1984-05-10,1984-05-10,,United Kingdom,GBP,English,211,198,0,0,0,hammer,Primary,Primary,10 % + VAT on the premium
 Phillips,Phillips/1984-06-14_Phillips_25019.csv,25019,Musical Instruments,1984-06-14,1984-06-14,,United Kingdom,GBP,English,246,225,0,0,0,hammer,Primary,Primary,10 % + VAT on the premium
@@ -445,11 +449,21 @@ T2-Auctions,T2-Auctions/2022-12-16_T2-Auctions.csv,,,2022-12-16,2022-12-16,,,USD
 T2-Auctions,T2-Auctions/2023-02-10_T2-Auctions.csv,,,2023-02-10,2023-02-10,,,USD,English,2,2,0,0,0,price with fees,Primary,Primary,
 T2-Auctions,T2-Auctions/2023-04-21_T2-Auctions.csv,,,2023-04-21,2023-04-21,,,USD,English,6,6,0,0,0,price with fees,Primary,Primary,
 Tarisio,Tarisio/1999-11-12_Tarisio.csv,,,1999-11-12,1999-11-12,,,USD,English,88,88,0,0,0,price with fees,"Primary, Secondary","Primary, Secondary",
-Tarisio,Tarisio/2000-05-19_Tarisio.csv,,,2000-05-19,2000-05-19,,,USD,English,101,101,0,0,0,price with fees,Primary,Primary,
-Tarisio,Tarisio/2000-11-10_Tarisio.csv,,,2000-11-10,2000-11-10,,,USD,English,96,96,0,0,0,price with fees,Primary,Primary,
-Tarisio,Tarisio/2001-05-11_Tarisio.csv,,,2001-05-11,2001-05-11,,,USD,English,106,106,0,0,0,price with fees,Primary,Primary,
-Tarisio,Tarisio/2001-11-09_Tarisio.csv,,,2001-11-09,2001-11-09,,,USD,English,134,134,0,0,0,price with fees,Primary,Primary,
-Tarisio,Tarisio/2002-06-06_Tarisio.csv,,,2002-06-06,2002-06-06,,,USD,English,131,131,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2000-05-11_Tarisio.csv,,,2000-05-11,2000-05-11,,,USD,English,24,24,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2000-05-12_Tarisio.csv,,,2000-05-12,2000-05-12,,,USD,English,35,35,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2000-05-16_Tarisio.csv,,,2000-05-16,2000-05-16,,,USD,English,30,30,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2000-05-17_Tarisio.csv,,,2000-05-17,2000-05-17,,,USD,English,3,3,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2000-05-18_Tarisio.csv,,,2000-05-18,2000-05-18,,,USD,English,3,3,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2000-05-19_Tarisio.csv,,,2000-05-19,2000-05-19,,,USD,English,6,6,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2000-11-08_Tarisio.csv,,,2000-11-08,2000-11-08,,,USD,English,24,24,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2000-11-09_Tarisio.csv,,,2000-11-09,2000-11-09,,,USD,English,33,33,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2000-11-10_Tarisio.csv,,,2000-11-10,2000-11-10,,,USD,English,33,33,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2000-11-29_Tarisio.csv,,,2000-11-29,2000-11-29,,,USD,English,2,2,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2000-11-30_Tarisio.csv,,,2000-11-30,2000-11-30,,,USD,English,2,2,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2000-12-01_Tarisio.csv,,,2000-12-01,2000-12-01,,,USD,English,2,2,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2001-05-11_Tarisio.csv,,,2001-05-11,2001-05-11,,,USD,English,107,107,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2001-11-09_Tarisio.csv,,,2001-11-09,2001-11-09,,,USD,English,152,152,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2002-06-06_Tarisio.csv,,,2002-06-06,2002-06-06,,,USD,English,149,149,0,0,0,price with fees,Primary,Primary,
 Tarisio,Tarisio/2002-10-24_Tarisio.csv,,,2002-10-24,2002-10-24,,,USD,English,121,121,0,0,0,price with fees,Primary,Primary,
 Tarisio,Tarisio/2003-05-08_Tarisio.csv,,,2003-05-08,2003-05-08,,,USD,English,111,111,0,0,0,price with fees,Primary,Primary,
 Tarisio,Tarisio/2003-10-23_Tarisio.csv,,,2003-10-23,2003-10-23,,,USD,English,143,143,0,0,0,price with fees,Primary,Primary,
@@ -458,18 +472,25 @@ Tarisio,Tarisio/2004-05-06_Tarisio.csv,,,2004-05-06,2004-05-06,,,USD,English,176
 Tarisio,Tarisio/2004-07-29_Tarisio.csv,,,2004-07-29,2004-07-29,,,USD,English,11,11,0,0,0,price with fees,Primary,Primary,
 Tarisio,Tarisio/2004-10-22_Tarisio.csv,,,2004-10-22,2004-10-22,,,USD,English,169,169,0,0,0,price with fees,Primary,Primary,
 Tarisio,Tarisio/2005-02-16_Tarisio.csv,,,2005-02-16,2005-02-16,,,"GBP, USD",English,51,51,0,0,0,price with fees,"Primary, Secondary","Primary, Secondary",
-Tarisio,Tarisio/2005-05-12_Tarisio.csv,,,2005-05-12,2005-05-12,,,"GBP, USD",English,156,156,0,0,0,price with fees,"Primary, Secondary","Primary, Secondary",
+Tarisio,Tarisio/2005-05-11_Tarisio.csv,,,2005-05-11,2005-05-11,,,USD,English,65,65,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2005-05-12_Tarisio.csv,,,2005-05-12,2005-05-12,,,"GBP, USD",English,91,91,0,0,0,price with fees,"Primary, Secondary","Primary, Secondary",
 Tarisio,Tarisio/2005-07-21_Tarisio.csv,,,2005-07-21,2005-07-21,,,USD,English,47,47,0,0,0,price with fees,"Primary, Secondary","Primary, Secondary",
 Tarisio,Tarisio/2005-11-04_Tarisio.csv,,,2005-11-04,2005-11-04,,,USD,English,204,204,0,0,0,price with fees,"Primary, Secondary","Primary, Secondary",
 Tarisio,Tarisio/2006-02-16_Tarisio.csv,,,2006-02-16,2006-02-16,,,USD,English,38,38,0,0,0,price with fees,Primary,Primary,
 Tarisio,Tarisio/2006-05-19_Tarisio.csv,,,2006-05-19,2006-05-19,,,USD,English,178,178,0,0,0,price with fees,Primary,Primary,
 Tarisio,Tarisio/2006-07-15_Tarisio.csv,,,2006-07-15,2006-07-15,,,USD,English,61,61,0,0,0,price with fees,Primary,Primary,
-Tarisio,Tarisio/2006-10-19_Tarisio.csv,,,2006-10-19,2006-10-19,,,USD,English,234,234,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2006-10-18_Tarisio.csv,,,2006-10-18,2006-10-18,,,USD,English,99,99,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2006-10-19_Tarisio.csv,,,2006-10-19,2006-10-19,,,USD,English,106,106,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2006-11-10_Tarisio.csv,,,2006-11-10,2006-11-10,,,USD,English,29,29,0,0,0,price with fees,Primary,Primary,
 Tarisio,Tarisio/2007-02-10_Tarisio.csv,,,2007-02-10,2007-02-10,,,USD,English,58,58,0,0,0,price with fees,Primary,Primary,
-Tarisio,Tarisio/2007-03-02_Tarisio.csv,,,2007-03-02,2007-03-02,,,GBP,English,90,90,0,0,0,price with fees,Primary,Primary,
-Tarisio,Tarisio/2007-05-11_Tarisio.csv,,,2007-05-11,2007-05-11,,,USD,English,186,186,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2007-03-01_Tarisio.csv,,,2007-03-01,2007-03-01,,,GBP,English,54,54,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2007-03-02_Tarisio.csv,,,2007-03-02,2007-03-02,,,GBP,English,36,36,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2007-05-08_Tarisio.csv,,,2007-05-08,2007-05-08,,,USD,English,93,93,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2007-05-09_Tarisio.csv,,,2007-05-09,2007-05-09,,,USD,English,85,85,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2007-05-11_Tarisio.csv,,,2007-05-11,2007-05-11,,,USD,English,8,8,0,0,0,price with fees,Primary,Primary,
 Tarisio,Tarisio/2007-07-25_Tarisio.csv,,,2007-07-25,2007-07-25,,,USD,English,61,61,0,0,0,price with fees,Primary,Primary,
-Tarisio,Tarisio/2007-10-25_Tarisio.csv,,,2007-10-25,2007-10-25,,,USD,English,212,212,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2007-10-24_Tarisio.csv,,,2007-10-24,2007-10-24,,,USD,English,85,85,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2007-10-25_Tarisio.csv,,,2007-10-25,2007-10-25,,,USD,English,127,127,0,0,0,price with fees,Primary,Primary,
 Tarisio,Tarisio/2008-02-20_Tarisio.csv,,,2008-02-20,2008-02-20,,,USD,English,74,74,0,0,0,price with fees,Primary,Primary,
 Tarisio,Tarisio/2008-03-13_Tarisio.csv,,,2008-03-13,2008-03-13,,,USD,English,82,82,0,0,0,price with fees,Primary,Primary,
 Tarisio,Tarisio/2008-05-09_Tarisio.csv,,,2008-05-09,2008-05-09,,,USD,English,153,153,0,0,0,price with fees,Primary,Primary,
@@ -595,20 +616,37 @@ Tarisio,Tarisio/2024-05-31_Tarisio.csv,,,2024-05-31,2024-05-31,,,USD,English,97,
 Tarisio,Tarisio/2024-10-08_Tarisio.csv,,,2024-10-08,2024-10-08,,,"EUR, USD",English,130,130,0,0,0,hammer and price with fees,Primary,Primary,
 Tarisio,Tarisio/2024-10-29_Tarisio.csv,,,2024-10-29,2024-10-29,,,"GBP, USD",English,90,90,0,0,0,hammer and price with fees,Primary,Primary,
 Tarisio,Tarisio/2024-11-15_Tarisio.csv,,,2024-11-15,2024-11-15,,,USD,English,162,162,0,0,0,hammer and price with fees,Primary,Primary,
-Tarisio,Tarisio/2025-03-14_Tarisio.csv,,,2025-03-14,2025-03-14,,,USD,English,90,90,0,0,0,price with fees,Primary,Primary,
-Tarisio,Tarisio/2025-03-25_Tarisio.csv,,,2025-03-25,2025-03-25,,,USD,English,51,51,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2025-03-14_Tarisio.csv,,,2025-03-14,2025-03-14,,,USD,English,112,112,0,0,0,hammer and price with fees,Primary,Primary,
+Tarisio,Tarisio/2025-03-25_Tarisio.csv,,,2025-03-25,2025-03-25,,,"GBP, USD",English,71,71,0,0,0,hammer and price with fees,Primary,Primary,
 Tarisio,Tarisio/2025-05-16_Tarisio.csv,,,2025-05-16,2025-05-16,,,USD,English,103,103,0,0,0,price with fees,"Primary, Secondary","Cross-checked, Primary",
-Tarisio,Tarisio/2025-05-30_Tarisio.csv,,,2025-05-30,2025-05-30,,,USD,English,119,119,0,0,0,price with fees,"Primary, Secondary","Cross-checked, Primary",
+Tarisio,Tarisio/2025-05-30_Tarisio.csv,,,2025-05-30,2025-05-30,,,USD,English,149,149,0,0,0,hammer and price with fees,"Primary, Secondary","Cross-checked, Primary",
 Tarisio,Tarisio/2025-09-26_Tarisio.csv,,,2025-09-26,2025-09-26,,,USD,English,60,60,0,0,0,price with fees,"Primary, Secondary","Cross-checked, Primary",
-Tarisio,Tarisio/2025-10-28_Tarisio.csv,,,2025-10-28,2025-10-28,,,USD,English,67,67,0,0,0,price with fees,"Primary, Secondary","Cross-checked, Primary",
-Tarisio,Tarisio/2025-11-07_Tarisio.csv,,,2025-11-07,2025-11-07,,,USD,English,85,85,0,0,0,price with fees,Primary,Primary,
+Tarisio,Tarisio/2025-10-28_Tarisio.csv,,,2025-10-28,2025-10-28,,,USD,English,66,66,0,0,0,price with fees,"Primary, Secondary","Cross-checked, Primary",
+Tarisio,Tarisio/2025-11-07_Tarisio.csv,,,2025-11-07,2025-11-07,,,USD,English,158,158,0,0,0,hammer and price with fees,Primary,Primary,
 Tarisio,Tarisio/2026-03-06_Tarisio.csv,,,2026-03-06,2026-03-06,,,USD,English,96,96,0,0,0,price with fees,Primary,Primary,
 Tarisio,Tarisio/2026-03-31_Tarisio.csv,,,2026-03-31,2026-03-31,,,USD,English,70,70,0,0,0,price with fees,"Primary, Secondary","Cross-checked, Primary",
 Tarisio,Tarisio/2026-10-02_Tarisio.csv,,,2026-10-02,2026-10-02,,,EUR,English,104,104,0,0,0,hammer and price with fees,Primary,Primary,
 Tarisio,Tarisio/2026-10-27_Tarisio.csv,,,2026-10-27,2026-10-27,,,GBP,English,98,98,0,0,0,hammer and price with fees,Primary,Primary,
 Tarn,Tarn/2017-06-01_Tarn.csv,,Instruments de musique,2017-06-01,2017-06-01,,France,EUR,French,12,12,0,0,0,hammer,Primary,Primary,
 Tarn,Tarn/2017-12-01_Tarn.csv,,Instruments de musique,2017-12-01,2017-12-01,,France,EUR,French,49,49,0,0,0,hammer,Primary,Primary,
-Vichy-Encheres,Vichy-Encheres/1994-05-15_Vichy-Encheres.csv,,,1994-05-15,1994-05-15,,France,EUR,French,131,0,0,0,131,none,Primary,,23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/1995-12-02_Vichy-Encheres.csv,,,1995-12-02,1995-12-02,,France,FRF,French,226,41,0,0,185,price with fees,Primary,"Cross-checked, Secondary",23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/1996-06-01_Vichy-Encheres.csv,,,1996-06-01,1996-06-01,,France,"FRF, USD",French,206,51,0,0,155,price with fees,"Primary, Secondary",Secondary,23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/1996-11-30_Vichy-Encheres.csv,,,1996-11-30,1996-11-30,,France,"FRF, USD",French,466,282,0,0,183,hammer and price with fees,"Primary, Secondary","Primary, Secondary",23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/1997-05-30_Vichy-Encheres.csv,,,1997-05-30,1997-05-30,,France,"FRF, USD",French,221,2,0,0,219,price with fees,"Primary, Secondary",Secondary,23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/1997-05-31_Vichy-Encheres.csv,,,1997-05-31,1997-05-31,,France,"FRF, USD",French,294,19,0,0,275,hammer and price with fees,Primary,Secondary,23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/1997-11-29_Vichy-Encheres.csv,,,1997-11-29,1997-11-29,,France,FRF,French,165,0,0,0,165,none,Primary,,23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/1998-06-05_Vichy-Encheres.csv,,,1998-06-05,1998-06-05,,France,FRF,French,341,0,0,0,341,none,Primary,,23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/1998-06-06_Vichy-Encheres.csv,,,1998-06-06,1998-06-06,,France,"FRF, USD",French,335,2,0,0,333,price with fees,"Primary, Secondary",Secondary,23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/1998-12-04_Vichy-Encheres.csv,,,1998-12-04,1998-12-04,,France,FRF,French,259,0,0,0,259,none,Primary,,23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/1998-12-05_Vichy-Encheres.csv,,,1998-12-05,1998-12-05,,France,"FRF, USD",French,340,296,0,0,0,hammer and price with fees,"Primary, Secondary","Primary, Secondary",23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/1999-06-04_Vichy-Encheres.csv,,,1999-06-04,1999-06-04,,France,FRF,French,288,18,0,0,270,price with fees,Primary,Secondary,23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/1999-06-05_Vichy-Encheres.csv,,,1999-06-05,1999-06-05,,France,"FRF, GBP, USD",French,404,137,0,0,267,price with fees,"Primary, Secondary",Secondary,23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/2000-06-02_Vichy-Encheres.csv,,,2000-06-02,,,France,FRF,French,511,0,0,0,511,none,Primary,,23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/2000-06-03_Vichy-Encheres.csv,,,2000-06-03,2000-06-03,,France,"FRF, USD",French,433,340,0,0,0,hammer and price with fees,"Primary, Secondary","Primary, Secondary",23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/2001-11-30_Vichy-Encheres.csv,,,2001-11-30,2001-11-30,,France,FRF,French,590,0,0,0,590,none,Primary,,23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/2001-12-01_Vichy-Encheres.csv,,,2001-12-01,2001-12-01,,France,"FRF, USD",French,475,3,0,0,472,price with fees,"Primary, Secondary",Secondary,23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/2002-12-04_Vichy-Encheres.csv,,,2002-12-04,2002-12-04,,France,EUR,French,553,0,0,0,553,none,Primary,,23.92 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/2002-12-05_Vichy-Encheres.csv,,,2002-12-05,2002-12-05,,France,"EUR, USD",French,470,3,0,0,467,price with fees,Primary,Secondary,23.92 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2003-12-03_Vichy-Encheres.csv,,,2003-12-03,2003-12-03,,France,EUR,French,506,0,0,0,506,none,Primary,,23.92 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2003-12-04_Vichy-Encheres.csv,,,2003-12-04,2003-12-04,,France,EUR,French,457,0,0,0,457,none,Primary,,23.92 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2004-12-02_Vichy-Encheres.csv,,,2004-12-02,2004-12-02,,France,EUR,French,280,280,0,0,0,hammer,Primary,Primary,23.92 % incl. VAT
@@ -623,7 +661,6 @@ Vichy-Encheres,Vichy-Encheres/2007-06-05_Vichy-Encheres.csv,,,2007-06-05,2007-06
 Vichy-Encheres,Vichy-Encheres/2007-06-06_Vichy-Encheres.csv,,,2007-06-06,2007-06-07,,France,EUR,French,1063,695,366,0,2,hammer,Primary,Primary,23.92 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2007-06-07_Vichy-Encheres.csv,,,2007-06-07,2007-06-07,,France,"EUR, USD",French,505,1,0,0,504,price with fees,"Primary, Secondary",Secondary,23.92 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2007-12-05_Vichy-Encheres.csv,,,2007-12-05,2007-12-06,,France,EUR,French,736,736,0,0,0,hammer,Primary,Primary,23.92 % incl. VAT
-Vichy-Encheres,Vichy-Encheres/2008-03-27_Vichy-Encheres.csv,,,2008-03-27,2008-03-27,,France,EUR,French,209,0,0,0,209,none,Primary,,23.92 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2008-06-04_Vichy-Encheres.csv,,,2008-06-04,2008-06-05,,France,EUR,French,703,703,0,0,0,hammer,Primary,Primary,23.92 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2008-12-03_Vichy-Encheres.csv,,,2008-12-03,2008-12-04,,France,EUR,French,701,701,0,0,0,hammer,Primary,Primary,23.92 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2009-06-03_Vichy-Encheres.csv,,,2009-06-03,2009-06-03,,France,EUR,French,404,404,0,0,0,hammer,Primary,Primary,23.92 % incl. VAT
@@ -642,7 +679,6 @@ Vichy-Encheres,Vichy-Encheres/2011-06-09_Vichy-Encheres.csv,,,2011-06-09,2011-06
 Vichy-Encheres,Vichy-Encheres/2011-12-06_Vichy-Encheres.csv,,,2011-12-06,2011-12-08,,France,EUR,French,864,856,3,0,5,hammer,Primary,Primary,23.92 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2011-12-07_Vichy-Encheres.csv,,,2011-12-07,2011-12-07,,France,EUR,French,534,0,0,0,534,none,Primary,,23.92 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2011-12-08_Vichy-Encheres.csv,,,2011-12-08,2011-12-08,,France,EUR,French,474,0,0,0,474,none,Primary,,23.92 % incl. VAT
-Vichy-Encheres,Vichy-Encheres/2012-04-02_Vichy-Encheres.csv,,,2012-04-02,2012-04-02,,France,EUR,French,28,0,0,0,28,none,Primary,,23.92 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2012-06-05_Vichy-Encheres.csv,,,2012-06-05,2012-06-05,,France,EUR,French,261,198,1,0,62,hammer,Primary,Primary,23.92 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2012-06-06_Vichy-Encheres.csv,,,2012-06-06,2012-06-06,,France,EUR,French,515,429,2,0,84,hammer,Primary,Primary,23.92 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2012-06-07_Vichy-Encheres.csv,,,2012-06-07,2012-06-07,,France,"EUR, GBP",French,506,393,3,0,110,hammer and price with fees,Primary,"Primary, Secondary",23.92 % incl. VAT
@@ -671,7 +707,7 @@ Vichy-Encheres,Vichy-Encheres/2018-03-14_Vichy-Encheres.csv,,,2018-03-14,2018-03
 Vichy-Encheres,Vichy-Encheres/2018-06-05_Vichy-Encheres.csv,,,2018-06-05,2018-06-07,,France,EUR,French,923,913,10,0,0,hammer,Primary,Primary,24 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2018-09-26_Vichy-Encheres.csv,,,2018-09-26,2018-09-27,,France,EUR,French,535,518,17,0,0,hammer,Primary,Primary,24 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2018-12-04_Vichy-Encheres.csv,,,2018-12-04,2018-12-06,,France,EUR,French,732,715,17,0,0,hammer,Primary,Primary,24 % incl. VAT
-Vichy-Encheres,Vichy-Encheres/2018-12-05_Vichy-Encheres_Millant.csv,,Collection Bernard Millant II,2018-12-05,2018-12-05,,France,EUR,French,117,80,27,0,0,price with fees,Primary,Primary,24 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/2018-12-05_Vichy-Encheres_Millant.csv,,Collection Bernard Millant II,2018-12-05,2018-12-05,,France,EUR,French,117,103,4,0,0,price with fees,Primary,Primary,24 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2019-03-19_Vichy-Encheres.csv,,,2019-03-19,2019-03-20,,France,EUR,French,673,651,22,0,0,hammer,Primary,Primary,24 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2019-06-04_Vichy-Encheres.csv,,,2019-06-04,2019-06-06,,France,EUR,French,970,942,26,0,2,hammer and price with fees,Primary,Primary,24 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2019-09-17_Vichy-Encheres.csv,,,2019-09-17,2019-09-17,,France,EUR,French,317,307,10,0,0,hammer,Primary,Primary,24 % incl. VAT
@@ -687,8 +723,9 @@ Vichy-Encheres,Vichy-Encheres/2022-05-31_Vichy-Encheres.csv,,,2022-05-31,,,Franc
 Vichy-Encheres,Vichy-Encheres/2022-11-29_Vichy-Encheres.csv,,,2022-11-29,2022-12-01,,France,EUR,French,851,851,0,0,0,price with fees,Primary,Primary,24 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2023-05-30_Vichy-Encheres.csv,,,2023-05-30,2023-06-01,,France,EUR,French,889,889,0,0,0,price with fees,Primary,Primary,24 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2023-11-27_Vichy-Encheres.csv,,,2023-11-28,2023-11-30,,France,EUR,French,731,731,0,0,0,price with fees,Primary,Primary,25 % incl. VAT
-Vichy-Encheres,Vichy-Encheres/2024-06-03_Vichy-Encheres_126.csv,126,,2024-06-03,2024-06-06,,France,EUR,French,1362,981,3,0,378,price with fees,Primary,Primary,25 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/2024-06-03_Vichy-Encheres_126.csv,126,,2024-06-03,2024-06-06,,France,EUR,French,1362,984,0,0,378,price with fees,Primary,Primary,25 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2024-12-02_Vichy-Encheres_128.csv,128,,2024-12-03,2024-12-05,,France,EUR,French,751,751,0,0,0,price with fees,Primary,Primary,25 % incl. VAT
 Vichy-Encheres,Vichy-Encheres/2025-06-02_Vichy-Encheres_131.csv,131,,2025-06-02,2025-06-05,,France,EUR,French,1079,906,0,0,173,price with fees,Primary,Primary,25 % incl. VAT
-Vichy-Encheres,Vichy-Encheres/2025-12-01_Vichy-Encheres_133.csv,133,,2025-12-01,2025-12-04,,France,EUR,French,1098,1095,3,0,0,price with fees,Primary,Primary,25 % incl. VAT
-Vichy-Encheres,Vichy-Encheres/2026-06-01_Vichy-Encheres.csv,,,2026-06-01,2026-06-04,,France,EUR,French,1047,1024,23,0,0,hammer and price with fees,Primary,Primary,25 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/2025-12-01_Vichy-Encheres_133.csv,133,,2025-12-01,2025-12-04,,France,EUR,French,1098,1098,0,0,0,price with fees,Primary,Primary,25 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/2026-06-01_Vichy-Encheres.csv,,,2026-06-01,2026-06-04,,France,EUR,French,1047,1047,0,0,0,hammer and price with fees,Primary,Primary,25 % incl. VAT
+Vichy-Encheres,Vichy-Encheres/2026-12-01_Vichy-Encheres.csv,,,2026-12-01,2026-12-01,,France,EUR,French,233,233,0,0,0,hammer,Primary,Primary,25 % incl. VAT

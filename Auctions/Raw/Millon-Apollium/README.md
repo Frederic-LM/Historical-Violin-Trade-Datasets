@@ -14,6 +14,12 @@ House files, one per sale, `<sale day>_Millon-Apollium.csv`: from the house's ow
 the musical-instrument department), 7 sales from 30 November 2022 to 29 May 2026. Every lot of the violin family and its
 bows, the text as the page prints it (in French; the site cuts long texts: '...').
 
+`1994-05-15_Millon-Apollium.csv`: the catalogue of the sale of Sunday 15 May 1994 at the Palais des Congrès, Evian,
+from a printed copy (typed): text and estimate, in French francs. The catalogue prints no house name; the published
+compilations of auction results give the sale as Millon's (15 of 15 of their lots: the same lot number and maker).
+No price list: prices only where a compilation gives the lot's price (`price_source` Secondary or Cross-checked).
+Until December 2026 this file was published by mistake in the Vichy folder.
+
 A lot shown with its estimate and no result has an empty `status`: its result may be missing from the page. Where a
 published compilation of auction results gives that lot's price, it is filled in (`price_source` Secondary).
 
@@ -23,7 +29,7 @@ published compilation of auction results gives that lot's price, it is filled in
 
 ## Secondary files (`_snd`)
 `<date>_Millon-Apollium[_<sale number>]_snd.csv` (and `<date>_Millon-Apollium_press.csv` for the press): lots of this house that the house's own
-documents do not give (70 files, 921 lots).
+documents do not give (70 files, 906 lots).
 They come from secondary sources, such as published compilations of auction results and the author's notes, and from
 the press (`Press`). The columns are the same as in the house files; `description` is the maker's name as the source
 writes it, and `type` the source's own category.

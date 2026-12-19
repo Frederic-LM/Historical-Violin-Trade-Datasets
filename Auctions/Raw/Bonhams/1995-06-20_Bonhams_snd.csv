@@ -1,24 +1,24 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
 ,,1995-06-20,11,,HENRY EUGÈNE,,,sold,,1265,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,15,,AMIGHETTI CLAUDIO,,,sold,,1035,GBP,Secondary,Cross-checked,Violin
-,,1995-06-20,17,,Nicolas Augustin Chappuy,,,sold,,1150,GBP,Secondary,Cross-checked,Violin
+,,1995-06-20,17,,CHAPPUY NICOLAS AUGUSTIN,,,sold,,1150,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,22,,HESKETH THOMAS EARLE,,,sold,,2300,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,26,,WOLFF BROS.,,,sold,,483,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,28,,MOUGENOT LÉON,,,sold,,1150,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,30,,COLIN JEAN BAPTISTE,,,sold,,1265,GBP,Secondary,Cross-checked,Violin
-,,1995-06-20,32,,Johann Baptist Bubenik,,,sold,,1380,GBP,Secondary,Cross-checked,Violin
+,,1995-06-20,32,,BUBENIK JOHANN,,,sold,,1380,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,32A,,NEUDORFER KARL,,,sold,,1150,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,36,,CRASKE GEORGE,,,sold,,3220,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,39,,BAUR MARTIN,,,sold,,920,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,40,,GAIBISSO GIOVANNI BATTISTA,,,sold,,1150,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,41A,,CUNAULT GEORGES,,,sold,,3680,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,42,,LAMBERT JEAN NICOLAS,,,sold,,1725,GBP,Secondary,Cross-checked,Violin
-,,1995-06-20,44,,Sivori,,,sold,,632,GBP,Secondary,Cross-checked,Violin
+,,1995-06-20,44,,SIVORI,,,sold,,632,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,46,,BERNARDEL LEON,,,sold,,2530,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,47,,BARNBURNS A. F.,,,sold,,1092,GBP,Secondary,Secondary,Violin
 ,,1995-06-20,48,,JOLY LOUIS,,,sold,,1265,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,52,,HILL JOSEPH,,,sold,,8970,GBP,Secondary,Cross-checked,Cello
-,,1995-06-20,53,,"Vuillaume, Jean-Baptiste",,,sold,,66000,GBP,Secondary,Cross-checked,Cello
+,,1995-06-20,53,,VUILLAUME JEAN BAPTISTE,,,sold,,67500,GBP,Secondary,Cross-checked,Cello
 ,,1995-06-20,55,,HILL W. E. & SONS,,,sold,,1035,GBP,Secondary,Cross-checked,Violin Bow
 ,,1995-06-20,56,,BAZIN CHARLES,,,sold,,862,GBP,Secondary,Cross-checked,Violin Bow
 ,,1995-06-20,57,,SCHWARZ,,,sold,,161,GBP,Secondary,Secondary,Violin Bow
@@ -30,7 +30,7 @@
 ,,1995-06-20,68,,VIGNERON ANDRÉ,,,sold,,2875,GBP,Secondary,Cross-checked,Violin Bow
 ,,1995-06-20,70,,MORIZOT LOUIS,,,sold,,575,GBP,Secondary,Cross-checked,Violin Bow
 ,,1995-06-20,73,,LAPIERRE MARCEL,,,sold,,977,GBP,Secondary,Cross-checked,Viola Bow
-,,1995-06-20,75,,Thibouville-Lamy,,,sold,,862,GBP,Secondary,Cross-checked,Cello Bow
+,,1995-06-20,75,,THIBOUVILLE-LAMY JÉRÔME,,,sold,,862,GBP,Secondary,Cross-checked,Cello Bow
 ,,1995-06-20,77A,,VOIRIN FRANÇOIS NICOLAS,,,sold,,977,GBP,Secondary,Cross-checked,Violin Bow
 ,,1995-06-20,78,,CLUTTERBUCK JOHN,,,sold,,690,GBP,Secondary,Cross-checked,Cello Bow
 ,,1995-06-20,79,,FÉTIQUE VICTOR,,,sold,,3220,GBP,Secondary,Cross-checked,Violin Bow
@@ -58,7 +58,6 @@
 ,,1995-06-20,136,,CANDI CESARE,,,sold,,13800,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,137,,GARIMBERTI FERDINANDO,,,sold,,25300,GBP,Secondary,Cross-checked,Violin
 ,,1995-06-20,141,,LANDOLFI CARLO FERDINANDO,,,sold,,40000,GBP,Secondary,Cross-checked,Violin
-,,1995-06-20,,,"Gauche, Leon Mongenot",,,sold,1610,,USD,Secondary,Secondary,Violin
 ,,1995-06-20,,,"Dodd,",,,sold,3864,,USD,Secondary,Secondary,Cello Bow
 ,,1995-06-20,,,"Ouchard, Emile A",,,sold,1771,,USD,Secondary,Secondary,Violin Bow
 ,,1995-06-20,,,"Pajeot,",,,sold,5152,,USD,Secondary,Secondary,Violin Bow

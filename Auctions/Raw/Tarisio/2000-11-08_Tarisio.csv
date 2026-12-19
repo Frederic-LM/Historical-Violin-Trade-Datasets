@@ -1,0 +1,25 @@
+﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
+,,2000-11-08,OB 2,"Gerome, Roger",,,,sold,,1788,USD,Primary,Primary,Violin Bow
+,,2000-11-08,OB 6,"Fischer Inc., Carl",,,,sold,,501,USD,Primary,Primary,Violin Bow
+,,2000-11-08,OB 9,"Bellafontana, Lorenzo",,,,sold,,275,USD,Primary,Primary,Viola Bow
+,,2000-11-08,OV 11,"Darte, Jean-Auguste",,,,sold,,4538,USD,Primary,Primary,Violin
+,,2000-11-08,OV 12,"Erician, Martin",,,,sold,,4675,USD,Primary,Primary,Violin
+,,2000-11-08,OV 18,"Laberte, Marc André Joseph",,,,sold,,2118,USD,Primary,Primary,Violin
+,,2000-11-08,OV 22,"Apparut, Georges",,,,sold,,3080,USD,Primary,Primary,Violin
+,,2000-11-08,OV 24,"Chappuy, Nicolas Augustin",,,,sold,,4070,USD,Primary,Primary,Violin
+,,2000-11-08,OV 25,"Deloger, Marcel",,,,sold,,4125,USD,Primary,Primary,Violin
+,,2000-11-08,OV 26,"Apparut, Georges",,,,sold,,2310,USD,Primary,Primary,Violin
+,,2000-11-08,OV 28,"Gautie, Bernard",,,,sold,,3575,USD,Primary,Primary,Violin
+,,2000-11-08,OV 29,"Collin-Mézin, Charles Jean-Baptiste père",,,,sold,,2310,USD,Primary,Primary,Violin
+,,2000-11-08,OV 34,"Collin-Mézin, Charles fils",,,,sold,,1760,USD,Primary,Primary,Violin
+,,2000-11-08,OV 35,"Vuillaume, Nicolas III",,,,sold,,1980,USD,Primary,Primary,Violin
+,,2000-11-08,OV 39,"Nicolas, Didier l'aîné",,,,sold,,1898,USD,Primary,Primary,Violin
+,,2000-11-08,OV 42,"Collin-Mézin, Charles fils",,,,sold,,1320,USD,Primary,Primary,Violin
+,,2000-11-08,OV 48,"Grandjon, Jules Joseph",,,,sold,,990,USD,Primary,Primary,Violin
+,,2000-11-08,OV 54,"Grandjon, Jules Joseph",,,,sold,,880,USD,Primary,Primary,Violin
+,,2000-11-08,OV 56,"Neuner, S.",,,,sold,,578,USD,Primary,Primary,Violin
+,,2000-11-08,OV 57,"Thibouville-Lamy, Jérôme Firm",,,,sold,,770,USD,Primary,Primary,Violin
+,,2000-11-08,OVAC 1,"Schellenberger, Joseph H.",,,,sold,,3300,USD,Primary,Primary,Viola
+,,2000-11-08,OVAC 5,"Kaul, Paul",,,,sold,,19250,USD,Primary,Primary,Cello
+,,2000-11-08,OVAC 6,"Challard, J.",,,,sold,,8250,USD,Primary,Primary,Cello
+,,2000-11-08,OVAC 7,"Colin, Jean Baptiste",,,,sold,,6985,USD,Primary,Primary,Cello

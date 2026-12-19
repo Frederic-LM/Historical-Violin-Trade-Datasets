@@ -1,0 +1,67 @@
+﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
+,,1999-11-07,47,,JUZEK JOHN,,,sold,2100,2415,USD,Secondary,Primary,Cello
+,,1999-11-07,48,,JUZEK JOHN,,,sold,1100,1265,USD,Secondary,Primary,Cello
+,,1999-11-07,55,,JUZEK JOHN,,,sold,1200,1380,USD,Secondary,Primary,Cello
+,,1999-11-07,60,,MIREMONT CLAUDE AUGUSTIN,,,sold,13000,14950,USD,Secondary,Primary,Violin
+,,1999-11-07,62,,VINACCIA GENNARO,,,sold,24000,27600,USD,Secondary,Primary,Violin
+,,1999-11-07,64,,LONGIARU GIOVANNI,,,sold,2300,2645,USD,Secondary,Primary,Violin
+,,1999-11-07,67,,ECKLAND DON,,,sold,3300,3795,USD,Secondary,Primary,Violin
+,,1999-11-07,69,,LOVERI BROTHERS,,,sold,3000,3450,USD,Secondary,Primary,Viola
+,,1999-11-07,70,,GAGLIANO ALESSANDRO,,,sold,180000,200500,USD,Secondary,Primary,Violin
+,,1999-11-07,75,,SANNINO VINCENZO,,,sold,22000,25300,USD,Secondary,Primary,Violin
+,,1999-11-07,84,,BERNARDEL LÉON,,,sold,3700,4255,USD,Secondary,Primary,Violin
+,,1999-11-07,86,,RAVIZZA CARLO,,,sold,3700,4255,USD,Secondary,Primary,Violin
+,,1999-11-07,88,,BRIGGS JAMES W.,,,sold,4600,5290,USD,Secondary,Primary,Viola
+,,1999-11-07,90,,ANTONIAZZI ROMEO,,,sold,30000,34500,USD,Secondary,Primary,Viola
+,,1999-11-07,91,,EBERLE TOMMASO,,,sold,20000,23000,USD,Secondary,Primary,Violin
+,,1999-11-07,93,,MARTIN JEAN JOSEPH,,,sold,4300,4945,USD,Secondary,Primary,Cello Bow
+,,1999-11-07,97,,SARTORY EUGÈNE,,,sold,10000,11500,USD,Secondary,Primary,Cello Bow
+,,1999-11-07,99,,WERNER KARL,,,sold,900,1035,USD,Secondary,Primary,Cello Bow
+,,1999-11-07,100,,STOSS R. ARNOLD,,,sold,1000,1150,USD,Secondary,Primary,Violin Bow
+,,1999-11-07,102,,HILL W. E. & SONS,,,sold,4000,4600,USD,Secondary,Primary,Cello Bow
+,,1999-11-07,106,,SARTORY EUGÈNE,,,sold,12000,13800,USD,Secondary,Primary,Cello Bow
+,,1999-11-07,107,,NÜRNBERGER ALBERT,,,sold,1000,1150,USD,Secondary,Primary,Violin Bow
+,,1999-11-07,110,,TUBBS THOMAS,,,sold,1700,1955,USD,Secondary,Primary,Violin Bow
+,,1999-11-07,115,,BERNARDEL GUSTAVE,,,sold,1500,1725,USD,Secondary,Primary,Cello Bow
+,,1999-11-07,123,,PRELL HERMANN WILHELM,,,sold,500,575,USD,Secondary,Primary,Violin Bow
+,,1999-11-07,124,,PERSOIS JEAN-PIERRE MARIE,,,sold,43000,49450,USD,Secondary,Primary,Violin Bow
+,,1999-11-07,132,,BALINT GEZA,,,sold,400,460,USD,Secondary,Primary,Viola Bow
+,,1999-11-07,141,,HENRY JOSEPH,,,sold,11000,12650,USD,Secondary,Primary,Violin Bow
+,,1999-11-07,142,,VOIRIN FRANÇOIS NICOLAS,,,sold,6000,6900,USD,Secondary,Primary,Violin Bow
+,,1999-11-07,143,,BULTITUDE ARTHUR RICHARD,,,sold,1800,2070,USD,Secondary,Primary,Violin Bow
+,,1999-11-07,146,,NORWOOD LEE JOHN,,,sold,600,690,USD,Secondary,Primary,Viola Bow
+,,1999-11-07,147,,ENGLISH CHRIS,,,sold,450,517.5,USD,Secondary,Primary,Viola Bow
+,,1999-11-07,152,,WEICHOLD RICHARD,,,sold,750,862.5,USD,Secondary,Primary,Violin Bow
+,,1999-11-07,154,,LOTTE FRANÇOIS,,,sold,650,747.5,USD,Secondary,Primary,Cello Bow
+,,1999-11-07,157A,,VOIRIN FRANÇOIS NICOLAS,,,sold,6500,7475,USD,Secondary,Primary,Violin Bow
+,,1999-11-07,159,,KARON JAN,,,sold,600,690,USD,Secondary,Primary,Violin Bow
+,,1999-11-07,162,,CALLIER FRANK J.,,,sold,250,287.5,USD,Secondary,Primary,Violin Bow
+,,1999-11-07,169,,"Hoyer, Otto A.",,,sold,500,575,USD,Secondary,Primary,Violin Bow
+,,1999-11-07,201,,ROSSI STELIO,,,sold,4400,5060,USD,Secondary,Primary,Viola
+,,1999-11-07,203,,BERTOLAZZI GIACINTO,,,sold,2300,2645,USD,Secondary,Primary,Viola
+,,1999-11-07,205,,BRYANT GEORGE E.,,,sold,2400,2760,USD,Secondary,Primary,Viola
+,,1999-11-07,207,,NEBEL MARTIN,,,sold,1200,1380,USD,Secondary,Primary,Viola
+,,1999-11-07,213,,WOOD WILLIAM HOWARD,,,sold,850,977.5,USD,Secondary,Primary,Viola
+,,1999-11-07,222,,HURE HARRY,,,sold,600,690,USD,Secondary,Primary,Violin
+,,1999-11-07,227,,GLAESEL EDMUND,,,sold,1900,2185,USD,Secondary,Primary,Violin
+,,1999-11-07,238,,ROTH ERNST HEINRICH,,,sold,2200,2530,USD,Secondary,Primary,Violin
+,,1999-11-07,251,,MAYSON WALTER H.,,,sold,1300,1495,USD,Secondary,Primary,Violin
+,,1999-11-07,265,,FARLEY CHARLES E.,,,sold,400,460,USD,Secondary,Primary,Violin
+,,1999-11-07,276,,HOFFMAN EDWARD,,,sold,800,920,USD,Secondary,Primary,Violin
+,,1999-11-07,279,,GUINDON H.,,,sold,225,258.75,USD,Secondary,Primary,Violin
+,,1999-11-07,292,,ALBERT J.,,,sold,500,575,USD,Secondary,Primary,Violin
+,,1999-11-07,294,,WOULDHAVE JOHN,,,sold,550,632.5,USD,Secondary,Primary,Violin
+,,1999-11-07,295,,SCHONFELDER JOHANN GEORG,,,sold,800,920,USD,Secondary,Primary,Violin
+,,1999-11-07,308,,GIBSON COMPANY,,,sold,600,690,USD,Secondary,Primary,Violin
+,,1999-11-07,337,,Kloz Family,,,sold,1000,1150,USD,Secondary,Primary,Violin
+,,1999-11-07,338,,SHEARER THOMAS,,,sold,500,575,USD,Secondary,Primary,Violin
+,,1999-11-07,340,,DERACHE PAUL,,,sold,950,1092.5,USD,Secondary,Primary,Viola
+,,1999-11-07,343,,LANGONET EUGENE,,,sold,2800,3220,USD,Secondary,Primary,Violin
+,,1999-11-07,355,,MALAGUTTI ERMINIO,,,sold,2600,2990,USD,Secondary,Primary,Violin
+,,1999-11-07,377,,KLOTZ AEGIDIUS,,,sold,4000,4600,USD,Secondary,Primary,Viola
+,,1999-11-07,378,,SANAVIA LEONE,,,sold,5750,6612.5,USD,Secondary,Primary,Viola
+,,1999-11-07,379,,PILÁT PÁL,,,sold,9000,10350,USD,Secondary,Primary,Violin
+,,1999-11-07,380,,FICKER JOHANN CHRISTIAN,,,sold,3000,3450,USD,Secondary,Primary,Violin
+,,1999-11-07,381,,BAILLY PAUL,,,sold,6000,6900,USD,Secondary,Primary,Violin
+,,1999-11-07,382,,ROTH ERNST HEINRICH,,,sold,3000,3450,USD,Secondary,Primary,Violin
+,,1999-11-07,385,,Kloz Family,,,sold,3000,3450,USD,Secondary,Primary,Viola

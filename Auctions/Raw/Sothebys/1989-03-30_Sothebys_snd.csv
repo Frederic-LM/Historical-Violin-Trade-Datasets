@@ -1,6 +1,6 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
 ,,1989-03-30,6,,"Melegari, Enrico Clodoveo",,,sold,,8800,GBP,Secondary,Cross-checked,Violin
-,,1989-03-30,9,,"Chardon, Joseph Marie",,,sold,,2420,GBP,Secondary,Secondary,Violin
+,,1989-03-30,9,,"Chardon, Joseph Marie",,,sold,,2420,GBP,Secondary,Cross-checked,Violin
 ,,1989-03-30,14,,"Widhalm, Martin Leopold (Leopold II)",,,sold,,5720,GBP,Secondary,Secondary,Violin
 ,,1989-03-30,15,,"Collin-Mézin, Charles Jean-Baptiste III",,,sold,,1980,GBP,Secondary,Secondary,Violin
 ,,1989-03-30,16,,"Guadagnini, Giovanni Battista",,,sold,,90200,GBP,Secondary,Cross-checked,Violin
@@ -28,7 +28,7 @@
 ,,1989-03-30,84,,"Preston, James",,,sold,,1980,GBP,Secondary,Cross-checked,Violin
 ,,1989-03-30,85,,"Dieudonné, Amédée",,,sold,,2750,GBP,Secondary,Secondary,Violin
 ,,1989-03-30,87,,"Pierray, Claude",,,sold,,6600,GBP,Secondary,Cross-checked,Violin
-,,1989-03-30,88,,"Lagetto, Louis",,,sold,,2750,GBP,Secondary,Secondary,Violin
+,,1989-03-30,88,,"Lagetto, Louis",,,sold,,2750,GBP,Secondary,Cross-checked,Violin
 ,,1989-03-30,89,,"Hardie, Matthew",,,sold,,3630,GBP,Secondary,Cross-checked,Violin
 ,,1989-03-30,90,,"Silvestre, Hippolyte Chrétien",,,sold,,9020,GBP,Secondary,Cross-checked,Violin
 ,,1989-03-30,91,,"Moya, Hidalgo",,,sold,,1320,GBP,Secondary,Cross-checked,Violin
@@ -44,7 +44,7 @@
 ,,1989-03-30,112,,"Holder, Thomas Jacques",,,sold,,2530,GBP,Secondary,Cross-checked,Violin
 ,,1989-03-30,114,,"Vuillaume, Jean-Baptiste",,,sold,,22000,GBP,Secondary,Secondary,Violin
 ,,1989-03-30,117,,"Salomon, Jean Baptiste Deshayes",,,sold,,1430,GBP,Secondary,Cross-checked,Violin
-,,1989-03-30,119,,"Testore, Paolo Antonio",,,sold,,15400,GBP,Secondary,Secondary,Violin
+,,1989-03-30,119,,"Testore, Paolo Antonio",,,sold,,15400,GBP,Secondary,Cross-checked,Violin
 ,,1989-03-30,120,,"Amati, Antonio & Girolamo",,,sold,,12100,GBP,Secondary,Cross-checked,Violin
 ,,1989-03-30,121,,"Sartory, Eugène Nicolas",,,sold,,3520,GBP,Secondary,Secondary,Violin Bow
 ,,1989-03-30,124,,"Tubbs, James",,,sold,,1870,GBP,Secondary,Secondary,Violin Bow
@@ -148,7 +148,7 @@
 ,,1989-03-30,404,,"Hill & Sons, W. E. Firm",,,sold,,825,GBP,Secondary,Secondary,Cello Bow
 ,,1989-03-30,406,,"Lamy, Alfred dit neveu",,,sold,,2200,GBP,Secondary,Secondary,Violin Bow
 ,,1989-03-30,408,,"Hill & Sons, W. E. Firm",,,sold,,1320,GBP,Secondary,Secondary,Violin Bow
-,,1989-03-30,409,,Moinel & Cherpitel Firm,,,sold,,715,GBP,Secondary,Secondary,Viola Bow
+,,1989-03-30,409,,Moinel & Cherpitel Firm,,,sold,,715,GBP,Secondary,Cross-checked,Viola Bow
 ,,1989-03-30,410,,"Lapierre, Marcel Charles",,,sold,,1320,GBP,Secondary,Secondary,Viola Bow
 ,,1989-03-30,411,,"Vuillaume, Jean-Baptiste",,,sold,,3080,GBP,Secondary,Secondary,Cello Bow
 ,,1989-03-30,412,,"Nürnberger, Albert",,,sold,,1320,GBP,Secondary,Secondary,Cello Bow
@@ -157,7 +157,7 @@
 ,,1989-03-30,419,,"Nürnberger, Albert",,,sold,,1100,GBP,Secondary,Secondary,Violin Bow
 ,,1989-03-30,422,,"Hill & Sons, W. E. Firm",,,sold,,550,GBP,Secondary,Secondary,Cello Bow
 ,,1989-03-30,423,,"Hill & Sons, W. E. Firm",,,sold,,990,GBP,Secondary,Secondary,Violin Bow
-,,1989-03-30,425,,"Byrom, George",,,sold,,220,GBP,Secondary,Secondary,Violin Bow
+,,1989-03-30,425,,"Byrom, George",,,sold,,220,GBP,Secondary,Cross-checked,Violin Bow
 ,,1989-03-30,428,,"Hill & Sons, W. E. Firm",,,sold,,2200,GBP,Secondary,Secondary,Violin Bow
 ,,1989-03-30,429,,"Tubbs, James",,,sold,,1210,GBP,Secondary,Secondary,Violin Bow
 ,,1989-03-30,430,,"Wilson, Garner",,,sold,,660,GBP,Secondary,Secondary,Viola Bow

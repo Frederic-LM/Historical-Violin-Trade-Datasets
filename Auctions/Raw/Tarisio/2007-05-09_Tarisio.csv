@@ -1,0 +1,86 @@
+﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
+,,2007-05-09,209,"Blondelet, Hugues Emile",,,,sold,,1725,USD,Primary,Primary,Violin
+,,2007-05-09,210,"Vuillaume, Nicolas III",,,,sold,,2875,USD,Primary,Primary,Violin
+,,2007-05-09,215,"Omond, James",,,,sold,,1840,USD,Primary,Primary,Violin
+,,2007-05-09,218,"Prokop, Ladislav",,,,sold,,1610,USD,Primary,Primary,Violin
+,,2007-05-09,223,"Laberte, Marc André Joseph",,,,sold,,2530,USD,Primary,Primary,Violin
+,,2007-05-09,227,"Glier, Robert C. I",,,,sold,,1150,USD,Primary,Primary,Violin
+,,2007-05-09,232,"Claudot, Charles I",,,,sold,,1380,USD,Primary,Primary,Violin
+,,2007-05-09,234,"Methfessel, Gustave",,,,sold,,3450,USD,Primary,Primary,Violin
+,,2007-05-09,235,"Langonet, Eugene",,,,sold,,3163,USD,Primary,Primary,Violin
+,,2007-05-09,238,Laberte-Humbert Frères Firm,,,,sold,,2875,USD,Primary,Primary,Violin
+,,2007-05-09,241,"Striebig, Jean",,,,sold,,2760,USD,Primary,Primary,Violin
+,,2007-05-09,243,"Blondelet, Hugues Emile",,,,sold,,1725,USD,Primary,Primary,Violin
+,,2007-05-09,244,"Neuner, Mathias II",,,,sold,,1725,USD,Primary,Primary,Violin
+,,2007-05-09,247,"Roth, Ernst Heinrich",,,,sold,,2185,USD,Primary,Primary,Violin
+,,2007-05-09,248,Chenantais & Le Lyonnais Firm,,,,sold,,6325,USD,Primary,Primary,Violin
+,,2007-05-09,252,"Bryant, L. D.",,,,sold,,1725,USD,Primary,Primary,Violin
+,,2007-05-09,254,"Erician, Martin",,,,sold,,2875,USD,Primary,Primary,Violin
+,,2007-05-09,257,"Bucher, Ignaz Johann I",,,,sold,,2415,USD,Primary,Primary,Violin
+,,2007-05-09,258,"Whedbee, William Harvey",,,,sold,,2530,USD,Primary,Primary,Violin
+,,2007-05-09,261,"Roth, Ernst Heinrich",,,,sold,,4025,USD,Primary,Primary,Violin
+,,2007-05-09,262,"Andina, Francesco",,,,sold,,1955,USD,Primary,Primary,Violin
+,,2007-05-09,264,"Vavra, Josef",,,,sold,,2300,USD,Primary,Primary,Violin
+,,2007-05-09,266,"Merighi, Luigi",,,,sold,,4025,USD,Primary,Primary,Violin
+,,2007-05-09,271,"Hunnicut, Charles",,,,sold,,2070,USD,Primary,Primary,Violin
+,,2007-05-09,274,"Rosadoni, Giovanni",,,,sold,,3450,USD,Primary,Primary,Violin
+,,2007-05-09,280,"Mougenot, Léon Victor",,,,sold,,2875,USD,Primary,Primary,Violin
+,,2007-05-09,281,Bottali-Roth-Pelitti Firm,,,,sold,,4313,USD,Primary,Primary,Violin
+,,2007-05-09,282,"Heberlein, Heinrich Theodore Jr.",,,,sold,,5175,USD,Primary,Primary,Violin
+,,2007-05-09,283,"Dieudonné, Amédée",,,,sold,,2875,USD,Primary,Primary,Violin
+,,2007-05-09,287,"Wahl, Eugen",,,,sold,,4025,USD,Primary,Primary,Violin
+,,2007-05-09,288,"Lanini, Alfred Eugene",,,,sold,,3450,USD,Primary,Primary,Violin
+,,2007-05-09,289,"Lanini, Alfred Eugene",,,,sold,,2875,USD,Primary,Primary,Violin
+,,2007-05-09,294,"Apparut, Georges",,,,sold,,5463,USD,Primary,Primary,Violin
+,,2007-05-09,297,"Mougenot, Léon Victor",,,,sold,,3450,USD,Primary,Primary,Violin
+,,2007-05-09,302,"Bergonzi, Riccardo",,,,sold,,6900,USD,Primary,Primary,Violin
+,,2007-05-09,303,"Roth, Ernst Heinrich",,,,sold,,5463,USD,Primary,Primary,Violin
+,,2007-05-09,307,"White, Asa Warren",,,,sold,,5175,USD,Primary,Primary,Violin
+,,2007-05-09,312,"Vautrin, Joseph",,,,sold,,4025,USD,Primary,Primary,Violin
+,,2007-05-09,319,"Mougenot, Léon Victor",,,,sold,,4600,USD,Primary,Primary,Violin
+,,2007-05-09,321,"Bryant, Ole H.",,,,sold,,4600,USD,Primary,Primary,Violin
+,,2007-05-09,323,"Lutz, Ignaz Anton",,,,sold,,9775,USD,Primary,Primary,Violin
+,,2007-05-09,325,"Barbieri, Enzo",,,,sold,,5463,USD,Primary,Primary,Violin
+,,2007-05-09,328,"Kaul, Paul",,,,sold,,9200,USD,Primary,Primary,Violin
+,,2007-05-09,330,"Montevecchi, Luigi",,,,sold,,4313,USD,Primary,Primary,Violin
+,,2007-05-09,332,"Mennesson, Emile",,,,sold,,6325,USD,Primary,Primary,Violin
+,,2007-05-09,334,"Voigt, Paul",,,,sold,,7475,USD,Primary,Primary,Violin
+,,2007-05-09,337,"Celani, Constantino",,,,sold,,6900,USD,Primary,Primary,Violin
+,,2007-05-09,339,"Hesketh, Thomas Earle",,,,sold,,10925,USD,Primary,Primary,Violin
+,,2007-05-09,341,"Saccani, Benigno",,,,sold,,5750,USD,Primary,Primary,Violin
+,,2007-05-09,343,"Rosenthal, Samuel 'Luthier'",,,,sold,,4888,USD,Primary,Primary,Violin
+,,2007-05-09,345,"Leoni, Guido",,,,sold,,4600,USD,Primary,Primary,Violin
+,,2007-05-09,346,"Gemünder, August Martin",,,,sold,,10350,USD,Primary,Primary,Violin
+,,2007-05-09,351,"Varagnolo, Ferruccio",,,,sold,,14950,USD,Primary,Primary,Violin
+,,2007-05-09,352,"Hubicka, Julius A.",,,,sold,,5750,USD,Primary,Primary,Violin
+,,2007-05-09,353,"Dileo, Camillo",,,,sold,,7475,USD,Primary,Primary,Violin
+,,2007-05-09,355,"Leidolff, Joseph Ferdinand",,,,sold,,6000,USD,Primary,Primary,Violin
+,,2007-05-09,357,"Spiegel, János",,,,sold,,5463,USD,Primary,Primary,Violin
+,,2007-05-09,358,"Piccagliani, Armando",,,,sold,,18400,USD,Primary,Primary,Violin
+,,2007-05-09,359,"Banks, Benjamin",,,,sold,,11500,USD,Primary,Primary,Violin
+,,2007-05-09,360,"Bailly, Paul",,,,sold,,14950,USD,Primary,Primary,Violin
+,,2007-05-09,365,"Cavani, Vincenzo",,,,sold,,17250,USD,Primary,Primary,Violin
+,,2007-05-09,366,"Contino, Alfredo",,,,sold,,12650,USD,Primary,Primary,Violin
+,,2007-05-09,367,"Contino, Alfredo",,,,sold,,20700,USD,Primary,Primary,Violin
+,,2007-05-09,369,"Gemünder, George I",,,,sold,,16100,USD,Primary,Primary,Violin
+,,2007-05-09,370,"Forster, William III",,,,sold,,13225,USD,Primary,Primary,Violin
+,,2007-05-09,372,"Sderci, Igino",,,,sold,,19550,USD,Primary,Primary,Violin
+,,2007-05-09,373,"Pevere, Ernesto",,,,sold,,17250,USD,Primary,Primary,Violin
+,,2007-05-09,378,"Pellacani, Giuseppe",,,,sold,,9200,USD,Primary,Primary,Violin
+,,2007-05-09,380,"Trusardi, Paolo",,,,sold,,9200,USD,Primary,Primary,Violin
+,,2007-05-09,382,"Bedocchi, Mario",,,,sold,,9200,USD,Primary,Primary,Violin
+,,2007-05-09,383,"Carletti, Carlo",,,,sold,,13800,USD,Primary,Primary,Violin
+,,2007-05-09,385,"Ullmann, Georg",,,,sold,,17250,USD,Primary,Primary,Violin
+,,2007-05-09,386,"Bellarosa, Vittorio",,,,sold,,17250,USD,Primary,Primary,Violin
+,,2007-05-09,389,"Voller, William, Charles & Alfred",,,,sold,,21850,USD,Primary,Primary,Violin
+,,2007-05-09,390,"Bisiach, Giacomo & Leandro",,,,sold,,28750,USD,Primary,Primary,Violin
+,,2007-05-09,392,"Candi, Cesare",,,,sold,,20700,USD,Primary,Primary,Violin
+,,2007-05-09,394,"Balestrieri, Tommaso",,,,sold,,31625,USD,Primary,Primary,Violin
+,,2007-05-09,395,"Sgarabotto, Pietro",,,,sold,,34500,USD,Primary,Primary,Violin
+,,2007-05-09,399,"Vuillaume, Jean-Baptiste",,,,sold,,46000,USD,Primary,Primary,Violin
+,,2007-05-09,400,"Pistucci, Giovanni",,,,sold,,27600,USD,Primary,Primary,Violin
+,,2007-05-09,401,"Antoniazzi, Gaetano",,,,sold,,34500,USD,Primary,Primary,Violin
+,,2007-05-09,403,"Rogeri, Giovanni Battista",,,,sold,,46000,USD,Primary,Primary,Violin
+,,2007-05-09,405,"Fagnola, Annibale",,,,sold,,71875,USD,Primary,Primary,Violin
+,,2007-05-09,406,"Gagliano, Ferdinando",,,,sold,,97750,USD,Primary,Primary,Violin
+,,2007-05-09,407,"Ceruti, Giovanni Battista",,,,sold,,92000,USD,Primary,Primary,Violin

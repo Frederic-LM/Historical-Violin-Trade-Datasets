@@ -1,34 +1,34 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
 ,,1999-02-16,24,,DOBBIE WILLIAM,,,sold,,575,GBP,Secondary,Secondary,Violin
-,,1999-02-16,39,,"Bird, Richmond Henry",,,sold,,1093,GBP,Secondary,Cross-checked,Violin
-,,1999-02-16,40,,"Robinson, William",,,sold,,920,GBP,Secondary,Cross-checked,Violin
-,,1999-02-16,42,,"Chipot-Vuillaume, Jean-Baptiste",,,sold,,943,GBP,Secondary,Cross-checked,Violin
-,,1999-02-16,45,,Thibouville-Lamy,,,sold,,750,GBP,Secondary,Secondary,Violin
-,,1999-02-16,78,,Neuner & Hornsteiner,,,sold,,598,GBP,Secondary,Cross-checked,Violin
+,,1999-02-16,39,,BIRD RICHMOND HENRY,,,sold,,1092,GBP,Secondary,Cross-checked,Violin
+,,1999-02-16,40,,ROBINSON WILLIAM,,,sold,,920,GBP,Secondary,Cross-checked,Violin
+,,1999-02-16,42,,CHIPOT-VUILLAUME PAUL J. B.,,,sold,,943,GBP,Secondary,Cross-checked,Violin
+,,1999-02-16,45,,THIBOUVILLE-LAMY JÉRÔME,,,sold,,862,GBP,Secondary,Secondary,Violin
+,,1999-02-16,78,,NEUNER & HORNSTEINER,,,sold,,598,GBP,Secondary,Cross-checked,Violin
 ,,1999-02-16,80,,STYLES HAROLD LESTER,,,sold,,299,GBP,Secondary,Secondary,Viola
-,,1999-02-16,81,,Goulding & Co.,,,sold,,598,GBP,Secondary,Cross-checked,Violin
-,,1999-02-16,94,,"Bazin, Charles Louis",,,sold,,690,GBP,Secondary,Cross-checked,Violin Bow
-,,1999-02-16,97,,"Hill & Sons, W. E. Firm",,,sold,,437,GBP,Secondary,Cross-checked,Cello Bow
-,,1999-02-16,102,,Thibouville-Lamy,,,sold,,650,GBP,Secondary,Secondary,Viola Bow
+,,1999-02-16,81,,GOULDING,,,sold,,598,GBP,Secondary,Cross-checked,Violin
+,,1999-02-16,94,,BAZIN LOUIS,,,sold,,690,GBP,Secondary,Cross-checked,Violin Bow
+,,1999-02-16,97,,HILL W. E. & SONS,,,sold,,437,GBP,Secondary,Cross-checked,Cello Bow
+,,1999-02-16,102,,THIBOUVILLE-LAMY JÉRÔME,,,sold,,747,GBP,Secondary,Secondary,Viola Bow
 ,,1999-02-16,109,,HAWKES & SON,,,sold,,184,GBP,Secondary,Secondary,Violin Bow
-,,1999-02-16,111,,"Laberte, Marc André Joseph",,,sold,,690,GBP,Secondary,Cross-checked,Violin Bow
-,,1999-02-16,116,,"Withers, Edward I",,,sold,,299,GBP,Secondary,Cross-checked,Cello Bow
+,,1999-02-16,111,,LABERTE MARC,,,sold,,690,GBP,Secondary,Cross-checked,Violin Bow
+,,1999-02-16,116,,WITHERS GEORGE & SONS,,,sold,,299,GBP,Secondary,Cross-checked,Cello Bow
 ,,1999-02-16,125,,VICKERS J. E.,,,sold,,149,GBP,Secondary,Secondary,Violin Bow
-,,1999-02-16,141,,"Thibouville-Lamy, Jérôme Firm",,,sold,,575,GBP,Secondary,Cross-checked,Cello
-,,1999-02-16,142,,Neuner & Hornsteiner,,,sold,,1800,GBP,Secondary,Cross-checked,Cello
-,,1999-02-16,143D,,E. M. Pollmann,,,sold,,3800,GBP,Secondary,Secondary,Bass
-,,1999-02-16,143M,,E. M. Pollmann,,,sold,,3800,GBP,Secondary,Secondary,Bass
-,,1999-02-16,144,,Neuner & Hornsteiner,,,sold,,460,GBP,Secondary,Cross-checked,Violin
-,,1999-02-16,156,,"Voigt, Arnold",,,sold,,621,GBP,Secondary,Cross-checked,Violin
-,,1999-02-16,157,,Thomas Jamieson,,,sold,,420,GBP,Secondary,Secondary,Violin
-,,1999-02-16,159,,Thibouville-Lamy,,,sold,,600,GBP,Secondary,Secondary,Violin
-,,1999-02-16,163,,Longman & Broderip Firm,,,sold,,2013,GBP,Secondary,Cross-checked,Violin
+,,1999-02-16,141,,THIBOUVILLE-LAMY JÉRÔME,,,sold,,575,GBP,Secondary,Cross-checked,Cello
+,,1999-02-16,142,,NEUNER & HORNSTEINER,,,sold,,2070,GBP,Secondary,Cross-checked,Cello
+,,1999-02-16,143D,,POLLMANN E. M.,,,sold,,4370,GBP,Secondary,Secondary,Bass
+,,1999-02-16,143M,,POLLMANN E. M.,,,sold,,4370,GBP,Secondary,Secondary,Bass
+,,1999-02-16,144,,NEUNER & HORNSTEINER,,,sold,,460,GBP,Secondary,Cross-checked,Violin
+,,1999-02-16,156,,VOIGT ARNOLD,,,sold,,621,GBP,Secondary,Cross-checked,Violin
+,,1999-02-16,157,,JAMIESON,,,sold,,483,GBP,Secondary,Secondary,Violin
+,,1999-02-16,159,,THIBOUVILLE-LAMY JÉRÔME,,,sold,,690,GBP,Secondary,Secondary,Violin
+,,1999-02-16,163,,LONGMAN & BRODERIP,,,sold,,2012,GBP,Secondary,Cross-checked,Violin
 ,,1999-02-16,166,,THIBOUVILLE-LAMY JÉRÔME,,,sold,,575,GBP,Secondary,Secondary,Violin
-,,1999-02-16,176,,"Thompson, Charles & Samuel",,,sold,,207,GBP,Secondary,Cross-checked,Violin
-,,1999-02-16,184,,"Wolff, Brothers",,,sold,,437,GBP,Secondary,Cross-checked,Violin
-,,1999-02-16,188,,"Vickers, J.E.",,,sold,,230,GBP,Secondary,Cross-checked,Violin
-,,1999-02-16,200,,"Barton, George",,,sold,,368,GBP,Secondary,Cross-checked,Violin
+,,1999-02-16,176,,THOMPSON CHARLES & SAMUEL,,,sold,,207,GBP,Secondary,Cross-checked,Violin
+,,1999-02-16,184,,WOLFF BROTHERS,,,sold,,437,GBP,Secondary,Cross-checked,Violin
+,,1999-02-16,188,,VICKERS J. E.,,,sold,,230,GBP,Secondary,Cross-checked,Violin
+,,1999-02-16,200,,BARTON G.,,,sold,,368,GBP,Secondary,Cross-checked,Violin
 ,,1999-02-16,203,,LOWENDALL,,,sold,,322,GBP,Secondary,Secondary,Violin
 ,,1999-02-16,207,,EWAN D.,,,sold,,138,GBP,Secondary,Secondary,Violin
-,,1999-02-16,211,,"Anderson, A.",,,sold,,184,GBP,Secondary,Cross-checked,Violin
+,,1999-02-16,211,,ANDERSON A.,,,sold,,184,GBP,Secondary,Cross-checked,Violin
 ,,1999-02-16,214,,THIBOUVILLE-LAMY JÉRÔME,,,sold,,149,GBP,Secondary,Secondary,Violin

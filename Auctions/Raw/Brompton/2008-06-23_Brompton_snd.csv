@@ -2,8 +2,8 @@
 ,,2008-06-23,1,,"Fétique, Victor François",,,sold,,4891,GBP,Secondary,Cross-checked,Violin Bow
 ,,2008-06-23,2,,"Vigneron, André 'Vigneron fils'",,,sold,,4742,GBP,Secondary,Cross-checked,Violin Bow
 ,,2008-06-23,4,,"Fétique, Victor François",,,sold,,963,GBP,Secondary,Cross-checked,Violin Bow
-,,2008-06-23,9,,"Bazin, Charles Nicolas",,,sold,,2371,GBP,Secondary,Secondary,Violin Bow
-,,2008-06-23,10,,Bazin Family,,,sold,,445,GBP,Secondary,Secondary,Violin Bow
+,,2008-06-23,9,,"Bazin, Charles Nicolas",,,sold,,2371,GBP,Secondary,Cross-checked,Violin Bow
+,,2008-06-23,10,,Bazin Family,,,sold,,445,GBP,Secondary,Cross-checked,Violin Bow
 ,,2008-06-23,11,,"Pfretzschner, Hermann Richard",,,sold,,296,GBP,Secondary,Cross-checked,Violin Bow
 ,,2008-06-23,12,,"Prell, Hermann Wilhelm",,,sold,,445,GBP,Secondary,Secondary,Violin Bow
 ,,2008-06-23,14,,"Taylor, Malcolm",,,sold,,1112,GBP,Secondary,Secondary,Cello Bow
@@ -43,7 +43,7 @@
 ,,2008-06-23,110,,"Nürnberger, Albert",,,sold,,919,GBP,Secondary,Cross-checked,Violin Bow
 ,,2008-06-23,118,,Dodd Family,,,sold,,741,GBP,Secondary,Cross-checked,Violin Bow
 ,,2008-06-23,119,,Dodd Family,,,sold,,667,GBP,Secondary,Cross-checked,Violin Bow
-,,2008-06-23,123,,"Bausch, Ludwig Christian August",,,sold,,1927,GBP,Secondary,Secondary,Violin Bow
+,,2008-06-23,123,,"Bausch, Ludwig Christian August",,,sold,,1927,GBP,Secondary,Cross-checked,Violin Bow
 ,,2008-06-23,125,,"Knopf, Heinrich (Henry) Richard",,,sold,,771,GBP,Secondary,Cross-checked,Violin Bow
 ,,2008-06-23,129,,"Lamy, Alfred dit neveu",,,sold,,1186,GBP,Secondary,Cross-checked,Violin Bow
 ,,2008-06-23,131,,"Prager, Gustav Adolf",,,sold,,222,GBP,Secondary,Cross-checked,Violin Bow
@@ -52,7 +52,7 @@
 ,,2008-06-23,140,,"Hill & Sons, W. E. Firm",,,sold,,3260,GBP,Secondary,Cross-checked,Violin Bow
 ,,2008-06-23,143,,"Pfretzschner, Hermann Richard",,,sold,,385,GBP,Secondary,Cross-checked,Violin Bow
 ,,2008-06-23,155,,"Hel, Pierre Jean Henri",,,sold,,5187,GBP,Secondary,Secondary,Violin
-,,2008-06-23,158,,"Amati, Nicolò",,,sold,,5632,GBP,Secondary,Secondary,Violin
+,,2008-06-23,158,,"Amati, Nicolò",,,sold,,5632,GBP,Secondary,Cross-checked,Violin
 ,,2008-06-23,164,,"Degani, Giulio Ettore",,,sold,,16302,GBP,Secondary,Cross-checked,Violin
 ,,2008-06-23,165,,"Bossi, Giuseppe",,,sold,,2668,GBP,Secondary,Cross-checked,Violin
 ,,2008-06-23,166,,"Roth, Ernst Heinrich",,,sold,,1037,GBP,Secondary,Cross-checked,Violin
@@ -67,9 +67,5 @@
 ,,2008-06-23,216,,"Heinicke, Mathias",,,sold,,1186,GBP,Secondary,Cross-checked,Violin
 ,,2008-06-23,220,,"Lowendall, Louis",,,sold,,1037,GBP,Secondary,Cross-checked,Violin
 ,,2008-06-23,224,,"Eberle, Tomaso",,,sold,,8892,GBP,Secondary,Cross-checked,Violin
-,,2008-06-23,,,"Pallotta, Pietro",,,sold,,13200,GBP,Secondary,Secondary,Violin
-,,2008-06-23,,,"Schweitzer, Johann Baptist",,,sold,,24000,GBP,Secondary,Secondary,Cello
-,,2008-06-23,,,"Degani, Giulio Ettore",,,sold,,13200,GBP,Secondary,Secondary,Violin
-,,2008-06-23,,,"Eberle, Tomaso",,,sold,,7200,GBP,Secondary,Secondary,Violin
 ,,2008-06-23,,,"Gagliano, Antonio II",,,sold,,30000,GBP,Secondary,Secondary,Violin
-,,2008-06-23,,,"Gagliano, Raffaele & Antonio",,,sold,,16200,GBP,Secondary,Secondary,Violin
+,,2008-06-23,,,"Pallotta, Pietro",,,sold,,13200,GBP,Secondary,Secondary,Violin

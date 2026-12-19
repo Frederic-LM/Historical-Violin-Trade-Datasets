@@ -1,6 +1,6 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
 ,,1992-11-19,52,,"Colin, Jean Baptiste",,,sold,,1681,GBP,Secondary,Secondary,Violin
-,,1992-11-19,53,,"Wolff, Brothers",,,sold,,595,GBP,Secondary,Secondary,Small Violin
+,,1992-11-19,53,,"Wolff, Brothers",,,sold,,595,GBP,Secondary,Cross-checked,Small Violin
 ,,1992-11-19,63,,"Lowendall, Louis",,,sold,,396,GBP,Secondary,Secondary,Violin
 ,,1992-11-19,71,,"Hornsteiner, Franz",,,sold,,660,GBP,Secondary,Cross-checked,Small Violin
 ,,1992-11-19,76,,"Apparut, Georges",,,sold,,1426,GBP,Secondary,Cross-checked,Violin
@@ -19,7 +19,7 @@
 ,,1992-11-19,136,,"Aubry, Joseph",,,sold,,2068,GBP,Secondary,Cross-checked,Violin
 ,,1992-11-19,137,,"Striebig, Jean",,,sold,,1551,GBP,Secondary,Cross-checked,Violin
 ,,1992-11-19,141,,"Thomassin, Claude Auguste",,,sold,,660,GBP,Secondary,Secondary,Violin Bow
-,,1992-11-19,144,,"Wolff, Brothers",,,sold,,595,GBP,Secondary,Cross-checked,Violin
+,,1992-11-19,144,,"Wolff, Brothers",,,sold,,595,GBP,Secondary,Secondary,Violin
 ,,1992-11-19,151,,"Morizot, René",,,sold,,2068,GBP,Secondary,Cross-checked,Violin
 ,,1992-11-19,152,,"Dieudonné, Amédée",,,sold,,2844,GBP,Secondary,Cross-checked,Violin
 ,,1992-11-19,154,,"Guadagnini, Lorenzo",,,sold,,198000,GBP,Secondary,Cross-checked,Violin
@@ -52,9 +52,9 @@
 ,,1992-11-19,210,,"Barzoni, François",,,sold,,715,GBP,Secondary,Secondary,Violin
 ,,1992-11-19,211,,"Thibouville-Lamy, Jérôme Firm",,,sold,,337,GBP,Secondary,Secondary,Violin
 ,,1992-11-19,219,,Longman & Broderip Firm,,,sold,,715,GBP,Secondary,Cross-checked,Violin
-,,1992-11-19,220,,"Hill, William Ebsworth",,,sold,,5280,GBP,Secondary,Secondary,Violin
+,,1992-11-19,220,,"Hill, William Ebsworth",,,sold,,5280,GBP,Secondary,Cross-checked,Violin
 ,,1992-11-19,225,,"Thibouville-Lamy, Jérôme Firm",,,sold,,465,GBP,Secondary,Secondary,Violin
-,,1992-11-19,228,,"Remy, Jean Mathurin",,,sold,,935,GBP,Secondary,Secondary,Viola
+,,1992-11-19,228,,"Remy, Jean Mathurin",,,sold,,935,GBP,Secondary,Cross-checked,Viola
 ,,1992-11-19,229,,"Atkinson, William",,,sold,,1100,GBP,Secondary,Cross-checked,Violin
 ,,1992-11-19,234,,"Thouvenel, Nicolas Henry dit Paganini",,,sold,,969,GBP,Secondary,Cross-checked,Violin
 ,,1992-11-19,235,,"Heaton, William",,,sold,,330,GBP,Secondary,Cross-checked,Violin
@@ -69,7 +69,7 @@
 ,,1992-11-19,266,,"Morizot, Louis Joseph père",,,sold,,1320,GBP,Secondary,Secondary,Violin Bow
 ,,1992-11-19,267,,"Morizot, Louis Joseph père",,,sold,,792,GBP,Secondary,Secondary,Violin Bow
 ,,1992-11-19,268,,"Enel, Charles",,,sold,,308,GBP,Secondary,Cross-checked,Violin Bow
-,,1992-11-19,269,,Bazin Family,,,sold,,1320,GBP,Secondary,Secondary,Violin Bow
+,,1992-11-19,269,,Bazin Family,,,sold,,1320,GBP,Secondary,Cross-checked,Violin Bow
 ,,1992-11-19,270,,"Hill & Sons, W. E. Firm",,,sold,,1320,GBP,Secondary,Secondary,Violin Bow
 ,,1992-11-19,271,,"Hill & Sons, W. E. Firm",,,sold,,1320,GBP,Secondary,Secondary,Violin Bow
 ,,1992-11-19,272,,"Hill & Sons, W. E. Firm",,,sold,,1045,GBP,Secondary,Secondary,Violin Bow
@@ -81,12 +81,12 @@
 ,,1992-11-19,288,,"Villaume, Gustave",,,sold,,462,GBP,Secondary,Cross-checked,Violin Bow
 ,,1992-11-19,289,,"Enel, Charles",,,sold,,1210,GBP,Secondary,Cross-checked,Violin Bow
 ,,1992-11-19,291,,"Prager, Gustav Adolf",,,sold,,418,GBP,Secondary,Cross-checked,Violin Bow
-,,1992-11-19,292,,Bazin Family,,,sold,,1320,GBP,Secondary,Cross-checked,Violin Bow
+,,1992-11-19,292,,Bazin Family,,,sold,,1320,GBP,Secondary,Secondary,Violin Bow
 ,,1992-11-19,296,,"Prell, Hermann Wilhelm",,,sold,,572,GBP,Secondary,Cross-checked,Violin Bow
 ,,1992-11-19,299,,"Withers, George Thomas Henry",,,sold,,286,GBP,Secondary,Secondary,Cello Bow
 ,,1992-11-19,300,,"Winkler, Franz",,,sold,,220,GBP,Secondary,Cross-checked,Violin Bow
 ,,1992-11-19,302,,"Hill & Sons, W. E. Firm",,,sold,,1430,GBP,Secondary,Secondary,Cello Bow
-,,1992-11-19,310,,"Forster, William II or Sr",,,sold,,20900,GBP,Secondary,Secondary,Cello
+,,1992-11-19,310,,"Forster, William II or Sr",,,sold,,20900,GBP,Secondary,Cross-checked,Cello
 ,,1992-11-19,311,,"Collin-Mézin, Charles Jean-Baptiste III",,,sold,,7150,GBP,Secondary,Cross-checked,Cello
 ,,1992-11-19,315,,"Withers, George Thomas Henry",,,sold,,1650,GBP,Secondary,Cross-checked,Cello Bow
 ,,1992-11-19,349,,"Barnes, Barnes & Mullins",,,sold,,264,GBP,Secondary,Cross-checked,Violin

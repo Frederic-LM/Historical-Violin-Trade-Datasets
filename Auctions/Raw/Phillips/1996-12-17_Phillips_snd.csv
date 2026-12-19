@@ -1,28 +1,28 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
 ,,1996-12-17,27,,ARMBRUSTER ADOLF,,,sold,,437,GBP,Secondary,Secondary,Violin
-,,1996-12-17,33,,"Wolff, Brothers",,,sold,,437,GBP,Secondary,Cross-checked,Violin
-,,1996-12-17,38,,"Liessem, Remerus",,,sold,,2875,GBP,Secondary,Cross-checked,Violin
-,,1996-12-17,40,,"Hudson, George",,,sold,,1127,GBP,Secondary,Cross-checked,Violin
-,,1996-12-17,46,,"Murray, Thomas",,,sold,,862,GBP,Secondary,Cross-checked,Violin
-,,1996-12-17,71,,Walter H. Mayson,,,sold,,621,GBP,Secondary,Cross-checked,Violin
-,,1996-12-17,72,,"Howell, T.",,,sold,,667,GBP,Secondary,Cross-checked,Small Violin
-,,1996-12-17,76,,"Thompson, Charles & Samuel",,,sold,,713,GBP,Secondary,Cross-checked,Violin
+,,1996-12-17,33,,WOLFF BROTHERS,,,sold,,437,GBP,Secondary,Cross-checked,Violin
+,,1996-12-17,38,,LIESSEM REMERUS,,,sold,,2875,GBP,Secondary,Cross-checked,Violin
+,,1996-12-17,40,,HUDSON GEORGE,,,sold,,1127,GBP,Secondary,Cross-checked,Violin
+,,1996-12-17,46,,MURRAY THOMAS,,,sold,,862,GBP,Secondary,Cross-checked,Violin
+,,1996-12-17,71,,MAYSON WALTER H.,,,sold,,621,GBP,Secondary,Cross-checked,Violin
+,,1996-12-17,72,,HOWELL T.,,,sold,,667,GBP,Secondary,Cross-checked,Violin
+,,1996-12-17,76,,THOMPSON CHARLES & SAMUEL,,,sold,,713,GBP,Secondary,Cross-checked,Violin
 ,,1996-12-17,79,,"Hawkes, Hawkes & Sons",,,sold,,414,GBP,Secondary,Cross-checked,Violin
-,,1996-12-17,84,,"Sanderson, D.M.",,,sold,,690,GBP,Secondary,Cross-checked,Viola
-,,1996-12-17,92,,"Hill & Sons, W. E. Firm",,,sold,,1725,GBP,Secondary,Cross-checked,Violin Bow
-,,1996-12-17,93,,"Tubbs, James",,,sold,,2300,GBP,Secondary,Cross-checked,Violin Bow
-,,1996-12-17,95,,"Hill & Sons, W. E. Firm",,,sold,,897,GBP,Secondary,Cross-checked,Violin Bow
-,,1996-12-17,105,,"Hill & Sons, W. E. Firm",,,sold,,805,GBP,Secondary,Cross-checked,Violin Bow
-,,1996-12-17,115,,"Hoyer, Otto A.",,,sold,,402,GBP,Secondary,Cross-checked,Violin Bow
-,,1996-12-17,117,,"Durrschmidt, Otto Carl",,,sold,,299,GBP,Secondary,Cross-checked,Violin Bow
+,,1996-12-17,84,,SANDERSON DEREK M.,,,sold,,690,GBP,Secondary,Cross-checked,Viola
+,,1996-12-17,92,,HILL W. E. & SONS,,,sold,,1725,GBP,Secondary,Cross-checked,Violin Bow
+,,1996-12-17,93,,TUBBS JAMES,,,sold,,2300,GBP,Secondary,Cross-checked,Violin Bow
+,,1996-12-17,95,,HILL W. E. & SONS,,,sold,,897,GBP,Secondary,Cross-checked,Violin Bow
+,,1996-12-17,105,,HILL W. E. & SONS,,,sold,,805,GBP,Secondary,Cross-checked,Violin Bow
+,,1996-12-17,115,,HOYER OTTO A.,,,sold,,402,GBP,Secondary,Cross-checked,Violin Bow
+,,1996-12-17,117,,DÜRRSCHMIDT OTTO,,,sold,,299,GBP,Secondary,Cross-checked,Violin Bow
 ,,1996-12-17,135,,"Hornsteiner, Joseph",,,sold,,8050,GBP,Secondary,Secondary,Cello
-,,1996-12-17,165,,"Tauscher, Eduard",,,sold,,299,GBP,Secondary,Cross-checked,Violin
-,,1996-12-17,170,,"Lowendall, Louis",,,sold,,633,GBP,Secondary,Cross-checked,Violin
+,,1996-12-17,165,,TAUSCHER ERLBACH EDUARD,,,sold,,299,GBP,Secondary,Cross-checked,Violin
+,,1996-12-17,170,,LOWENDALL LOUIS,,,sold,,632,GBP,Secondary,Cross-checked,Violin
 ,,1996-12-17,181,,SIMS BARRY,,,sold,,414,GBP,Secondary,Secondary,Violin
-,,1996-12-17,183,,Neuner & Hornsteiner,,,sold,,299,GBP,Secondary,Cross-checked,Small Violin
+,,1996-12-17,183,,NEUNER & HORNSTEINER,,,sold,,299,GBP,Secondary,Cross-checked,Violin
 ,,1996-12-17,190,,THIBOUVILLE-LAMY JÉRÔME,,,sold,,414,GBP,Secondary,Secondary,Violin
 ,,1996-12-17,206,,THIBOUVILLE-LAMY JÉRÔME,,,sold,,299,GBP,Secondary,Secondary,Violin
-,,1996-12-17,232,,Perry & Wilkinson Firm,,,sold,,552,GBP,Secondary,Cross-checked,Violin
+,,1996-12-17,232,,PERRY & WILKINSON,,,sold,,552,GBP,Secondary,Cross-checked,Violin
 ,,1996-12-17,259,,THIBOUVILLE-LAMY JÉRÔME,,,sold,,172,GBP,Secondary,Secondary,Violin
-,,1996-12-17,283,,"Duerer, Wilhelm",,,sold,,92,GBP,Secondary,Cross-checked,Violin
+,,1996-12-17,283,,DUERER WILHELM,,,sold,,92,GBP,Secondary,Cross-checked,Violin
 ,,1996-12-17,,,"Liessem, Remerus",,,sold,4125,,USD,Secondary,Secondary,Violin

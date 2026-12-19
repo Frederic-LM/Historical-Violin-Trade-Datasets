@@ -1,12 +1,12 @@
 ﻿sale_number,sale_title,sale_date,lot,title,description,estimate_low,estimate_high,status,hammer,price_with_fees,currency,text_source,price_source,type
 ,,1988-06-22,1,,"Degani, Eugenio",,,sold,,6820,GBP,Secondary,Secondary,Violin
 ,,1988-06-22,2,,"Jacquot, Fernand",,,sold,,2860,GBP,Secondary,Cross-checked,Violin
-,,1988-06-22,4,,"Carcassi, Lorenzo & Tomaso",,,sold,,5060,GBP,Secondary,Secondary,Violin
+,,1988-06-22,4,,"Carcassi, Lorenzo & Tomaso",,,sold,,5060,GBP,Secondary,Cross-checked,Violin
 ,,1988-06-22,8,,"Derazey, Honoré (Jean-Joseph)",,,sold,,2750,GBP,Secondary,Secondary,Violin
 ,,1988-06-22,9,,"Fabris, Luigi",,,sold,,4400,GBP,Secondary,Cross-checked,Violin
 ,,1988-06-22,10,,"Castello, Paolo",,,sold,,7920,GBP,Secondary,Cross-checked,Violin
 ,,1988-06-22,12,,"Marchetti, Edoardo",,,sold,,4840,GBP,Secondary,Cross-checked,Violin
-,,1988-06-22,16,,"Carcassi, Lorenzo & Tomaso",,,sold,,5060,GBP,Secondary,Cross-checked,Violin
+,,1988-06-22,16,,"Carcassi, Lorenzo & Tomaso",,,sold,,5060,GBP,Secondary,Secondary,Violin
 ,,1988-06-22,17,,"Orlando, Salvatore",,,sold,,1320,GBP,Secondary,Secondary,Violin
 ,,1988-06-22,22,,"Landolfi, Carlo Ferdinando",,,sold,,16500,GBP,Secondary,Cross-checked,Violin
 ,,1988-06-22,24,,"Guidanti, Giovanni",,,sold,,17600,GBP,Secondary,Cross-checked,Violin
@@ -28,7 +28,7 @@
 ,,1988-06-22,51,,"Gadda, Mario",,,sold,,5280,GBP,Secondary,Cross-checked,Cello
 ,,1988-06-22,55,,"Stradivari, Antonio",,,sold,,682000,GBP,Secondary,Cross-checked,Cello
 ,,1988-06-22,56,,"Guerra, Evasio Emilio",,,sold,,11000,GBP,Secondary,Cross-checked,Cello
-,,1988-06-22,57,,"Amati, Girolamo I",,,sold,,99000,GBP,Secondary,Secondary,Cello
+,,1988-06-22,57,,"Amati, Girolamo I",,,sold,,99000,GBP,Secondary,Cross-checked,Cello
 ,,1988-06-22,58,,"Morrison, John",,,sold,,5720,GBP,Secondary,Cross-checked,Cello
 ,,1988-06-22,59,,"Dodd, Thomas I",,,sold,,4400,GBP,Secondary,Cross-checked,Cello
 ,,1988-06-22,61,,"Pedrazzini, Giuseppe",,,sold,,9350,GBP,Secondary,Cross-checked,Cello
@@ -88,7 +88,7 @@
 ,,1988-06-22,186,,"Nicolas, Didier l'aîné",,,sold,,770,GBP,Secondary,Secondary,Violin
 ,,1988-06-22,187,,"Briggs, James William",,,sold,,990,GBP,Secondary,Secondary,Violin
 ,,1988-06-22,191,,"Thibouville-Lamy, Jérôme Firm",,,sold,,880,GBP,Secondary,Secondary,Violin
-,,1988-06-22,192,,"Hopf, David Christian",,,sold,,990,GBP,Secondary,Secondary,Violin
+,,1988-06-22,192,,"Hopf, David Christian",,,sold,,990,GBP,Secondary,Cross-checked,Violin
 ,,1988-06-22,194,,"Herrmann, Lothar Edwin",,,sold,,660,GBP,Secondary,Secondary,Cello Bow
 ,,1988-06-22,195,,"Tubbs, James",,,sold,,550,GBP,Secondary,Secondary,Violin Bow
 ,,1988-06-22,197,,"Hill & Sons, W. E. Firm",,,sold,,990,GBP,Secondary,Secondary,Violin Bow
@@ -117,7 +117,7 @@
 ,,1988-06-22,238,,"Bargelli, Giuseppe (di Saladino)",,,sold,,1100,GBP,Secondary,Cross-checked,Viola
 ,,1988-06-22,243,,"Kudanowski, Jan",,,sold,,880,GBP,Secondary,Secondary,Viola
 ,,1988-06-22,245,,"Stadlmann, Johann Josef",,,sold,,4180,GBP,Secondary,Cross-checked,Viola
-,,1988-06-22,252,,"Perry, Thomas II",,,sold,,1540,GBP,Secondary,Secondary,Cello
+,,1988-06-22,252,,"Perry, Thomas II",,,sold,,1540,GBP,Secondary,Cross-checked,Cello
 ,,1988-06-22,255,,"Briggs, James William",,,sold,,3080,GBP,Secondary,Secondary,Cello
 ,,1988-06-22,266,,"Hill & Sons, W. E. Firm",,,sold,,1870,GBP,Secondary,Secondary,Viola Bow
 ,,1988-06-22,267,,"Hill & Sons, W. E. Firm",,,sold,,880,GBP,Secondary,Secondary,Violin Bow
@@ -149,7 +149,7 @@
 ,,1988-06-22,334,,"Barzoni, François",,,sold,,770,GBP,Secondary,Secondary,Violin
 ,,1988-06-22,335,,"Haxton, George",,,sold,,660,GBP,Secondary,Cross-checked,Violin
 ,,1988-06-22,336,,"Werro, Jean",,,sold,,1100,GBP,Secondary,Cross-checked,Violin
-,,1988-06-22,339,,"Dearlove, Mark William",,,sold,,715,GBP,Secondary,Secondary,Violin
+,,1988-06-22,339,,"Dearlove, Mark William",,,sold,,715,GBP,Secondary,Cross-checked,Violin
 ,,1988-06-22,343,,"Chevrier, Claude",,,sold,,1980,GBP,Secondary,Cross-checked,Violin
 ,,1988-06-22,344,,"Thibouville-Lamy, Jérôme Firm",,,sold,,286,GBP,Secondary,Secondary,Small Violin
 ,,1988-06-22,345,,"Dolling, Hermann Moritz I",,,sold,,330,GBP,Secondary,Secondary,Small Violin
