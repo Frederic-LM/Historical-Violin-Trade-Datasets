@@ -4,8 +4,7 @@ The American makers listed with prices in 1942, coded by status and matched to t
 
 This folder holds the data. The study built on it (who is still traded today, and at what real return) is in the
 analysis repository: [Violin Auction Trends Analytics, `fairfield_1942/`](https://github.com/Frederic-LM/Violin-Auction-Trends-Analytics/tree/main/fairfield_1942),
-with the scripts, the outcomes per maker and the results. It accompanies Section 7.3 of Levi Mazloum, F. (2026),
-*The verdict never rendered* (manuscript under review).
+with the scripts, the outcomes per maker and the results.
 
 ## Source
 
